@@ -67,9 +67,9 @@ export async function ArtCard({
 }
 
 /** 同伴横幅，16:9。 */
-export async function SceneImage({ slug, alt }: { slug: string; alt: string }) {
+export async function SceneImage({ slug, alt, sizes = '(max-width: 700px) 100vw, 300px' }: { slug: string; alt: string; sizes?: string }) {
   const { default: art } = await import(`../assets/scenes/${slug}.jpg`)
-  return <Image className="companion__scene" src={art} alt={alt} sizes="(max-width: 700px) 100vw, 300px" />
+  return <Image className="companion__scene" src={art} alt={alt} sizes={sizes} />
 }
 
 /** 技能 / 部队属性的图标。file 是 export-codex 挑进 assets/icons/ 的文件名。 */

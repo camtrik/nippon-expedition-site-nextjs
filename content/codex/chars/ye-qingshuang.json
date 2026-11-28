@@ -1,0 +1,502 @@
+{
+  "slug": "ye-qingshuang",
+  "rank": "legendary-hero",
+  "name": {
+    "zh": "叶清霜",
+    "en": "Ye Qingshuang"
+  },
+  "epithet": {
+    "zh": "雪墨剑仙",
+    "en": "Sword Immortal of Snow and Ink"
+  },
+  "rankLabel": {
+    "zh": "传奇英雄 · 近战战士",
+    "en": "Legendary Hero · Melee Champion"
+  },
+  "looks": [
+    {
+      "key": "ye-qingshuang"
+    }
+  ],
+  "unit": "cth_npex_ye_qingshuang",
+  "identity": [
+    {
+      "k": {
+        "zh": "招募方式",
+        "en": "Recruitment"
+      },
+      "v": {
+        "zh": "玉海舰队占领隆尾，或派军队、英雄进入隆尾地区，开启「瘴海清霜」后从远征同伴面板召集，费用为 0 名望。",
+        "en": "As the Jade Sea Fleet, capture Long Vi or send an army or hero into the region. Once Frost over the Miasma begins, muster her from the Expedition Companions panel for 0 Renown."
+      }
+    },
+    {
+      "k": {
+        "zh": "专属装备",
+        "en": "Unique equipment"
+      },
+      "v": {
+        "zh": "照雪在 7 级自动获得，黎山剑印在 10 级自动获得，黎山辟邪幡由第一章奖励。",
+        "en": "Snowglint arrives automatically at rank 7 and the Sword Seal of Mount Li at rank 10. Chapter I awards the Warding Banner of Mount Li."
+      }
+    }
+  ],
+  "stats": {
+    "forms": [
+      {
+        "zh": "徒步",
+        "en": "On foot"
+      }
+    ],
+    "rows": [
+      {
+        "k": {
+          "zh": "护甲",
+          "en": "Armour"
+        },
+        "v": [
+          "50"
+        ]
+      },
+      {
+        "k": {
+          "zh": "近战攻击",
+          "en": "Melee attack"
+        },
+        "v": [
+          "70"
+        ]
+      },
+      {
+        "k": {
+          "zh": "近战防御",
+          "en": "Melee defence"
+        },
+        "v": [
+          "62"
+        ]
+      },
+      {
+        "k": {
+          "zh": "武器威力（基础／破甲）",
+          "en": "Weapon strength (base / AP)"
+        },
+        "v": [
+          "200／350"
+        ]
+      },
+      {
+        "k": {
+          "zh": "冲锋加成",
+          "en": "Charge bonus"
+        },
+        "v": [
+          "45"
+        ]
+      },
+      {
+        "k": {
+          "zh": "生命值",
+          "en": "Health"
+        },
+        "v": [
+          "5588"
+        ]
+      },
+      {
+        "k": {
+          "zh": "领导力",
+          "en": "Leadership"
+        },
+        "v": [
+          "90"
+        ]
+      },
+      {
+        "k": {
+          "zh": "速度",
+          "en": "Speed"
+        },
+        "v": [
+          "75"
+        ]
+      },
+      {
+        "k": {
+          "zh": "物理抗性",
+          "en": "Physical resistance"
+        },
+        "v": [
+          "20%"
+        ]
+      },
+      {
+        "k": {
+          "zh": "法术抗性",
+          "en": "Spell resistance"
+        },
+        "v": [
+          "35%"
+        ]
+      }
+    ]
+  },
+  "weapons": [
+    {
+      "k": {
+        "zh": "照雪",
+        "en": "Snowglint"
+      },
+      "v": {
+        "zh": "以魔法攻击造成高破甲伤害，对大型目标额外伤害 +25。",
+        "en": "A magical, armour-piercing blade with +25 bonus versus large."
+      }
+    },
+    {
+      "k": {
+        "zh": "黎山辟邪幡",
+        "en": "Warding Banner of Mount Li"
+      },
+      "v": {
+        "zh": "战前指派给一支部队，使其获得魔法攻击及近战防御 +5。",
+        "en": "Assign before battle to give one unit magical attacks and +5 melee defence."
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "k": {
+        "zh": "剑意凛然・极",
+        "en": "Resolute Blade Ascendant"
+      },
+      "v": {
+        "zh": "近战接敌时，基础与破甲武器伤害各 +25%，近战攻击 +8。脱离近战 5 秒后消退。",
+        "en": "While in melee: +25% base and armour-piercing weapon damage and +8 melee attack. Lingers for 5 seconds after leaving melee."
+      },
+      "form": {
+        "zh": "被动",
+        "en": "Passive"
+      }
+    },
+    {
+      "k": {
+        "zh": "轻纱绝尘・极",
+        "en": "Dustless Veil Ascendant"
+      },
+      "v": {
+        "zh": "未陷入近战时，远程抗性 +25%、移动速度 +15%，每秒回复最大生命值的 0.10%。",
+        "en": "While out of melee: +25 percentage points of missile resistance, +15% speed and recovery of 0.10% maximum health per second."
+      },
+      "form": {
+        "zh": "被动",
+        "en": "Passive"
+      }
+    },
+    {
+      "k": {
+        "zh": "万剑倾霄",
+        "en": "Myriad Swords From Heaven"
+      },
+      "v": {
+        "zh": "向 200 米内指定区域落下剑雨，每战 5 次。",
+        "en": "Calls down a rain of swords on a targeted area within 200 m. Five uses per battle."
+      },
+      "form": {
+        "zh": "主动 · 7 级解锁",
+        "en": "Active · rank 7"
+      }
+    },
+    {
+      "k": {
+        "zh": "雪墨飞霜",
+        "en": "Flight of Ink and Frost"
+      },
+      "v": {
+        "zh": "十二柄飞剑分六对追击 180 米内的一支敌军，每战 3 次。",
+        "en": "Twelve flying swords pursue an enemy unit within 180 m. Three uses per battle."
+      },
+      "form": {
+        "zh": "主动 · 10 级解锁",
+        "en": "Active · rank 10"
+      }
+    }
+  ],
+  "attrs": [
+    {
+      "k": {
+        "zh": "跨步者",
+        "en": "Strider"
+      },
+      "v": {
+        "zh": "无视地形带来的移动与近战惩罚。",
+        "en": "Ignores terrain penalties to movement and melee."
+      }
+    },
+    {
+      "k": {
+        "zh": "精力充沛",
+        "en": "Perfect Vigour"
+      },
+      "v": {
+        "zh": "战斗中免疫疲劳。",
+        "en": "Immune to fatigue in battle."
+      }
+    },
+    {
+      "k": {
+        "zh": "免疫心理",
+        "en": "Immune to Psychology"
+      },
+      "v": {
+        "zh": "免疫恐惧与惊骇。",
+        "en": "Immune to fear and terror."
+      }
+    },
+    {
+      "k": {
+        "zh": "激励友军",
+        "en": "Encourage"
+      },
+      "v": {
+        "zh": "为邻近友军提供领导力光环。",
+        "en": "Grants nearby allies a leadership aura."
+      }
+    },
+    {
+      "k": {
+        "zh": "于森林中隐蔽",
+        "en": "Hide (Forest)"
+      },
+      "v": {
+        "zh": "可在森林中隐蔽。",
+        "en": "Can conceal herself in forests."
+      }
+    }
+  ],
+  "tree": {
+    "subject": "ye-qingshuang",
+    "branches": [
+      {
+        "indent": 1,
+        "label": {
+          "zh": "雪墨剑诀",
+          "en": "Sword Art of Snow and Ink"
+        },
+        "sub": {
+          "zh": "12 级开启，学完四个并行节点后可点出终点。",
+          "en": "Opens at rank 12. Learn all four parallel skills to reach the final node."
+        }
+      },
+      {
+        "indent": 3,
+        "label": {
+          "zh": "御剑战技",
+          "en": "Flying Sword Techniques"
+        }
+      },
+      {
+        "indent": 2,
+        "label": {
+          "zh": "近战线",
+          "en": "Melee"
+        }
+      },
+      {
+        "indent": 0,
+        "label": {
+          "zh": "通用线",
+          "en": "General"
+        }
+      },
+      {
+        "indent": 5,
+        "label": {
+          "zh": "英雄行动",
+          "en": "Hero Actions"
+        }
+      }
+    ]
+  },
+  "companion": {
+    "trait": {
+      "zh": "斩秽",
+      "en": "Bane of Corruption"
+    },
+    "tiers": [
+      {
+        "name": {
+          "zh": "斩秽（结缘）",
+          "en": "Bane of Corruption (Bound)"
+        },
+        "desc": {
+          "zh": "剑仙所驻扎之处，瘴疠与邪术已难近军营。",
+          "en": "Where the Sword Immortal makes camp, miasma and dark sorcery can scarcely draw near."
+        },
+        "rewards": [
+          {
+            "zh": "获得「黎山辟邪幡」",
+            "en": "Warding Banner of Mount Li"
+          },
+          {
+            "zh": "提督名望：+5",
+            "en": "Admiral's Renown: +5"
+          },
+          {
+            "zh": "获得特性「斩秽」",
+            "en": "Trait: Bane of Corruption"
+          },
+          {
+            "zh": "解锁在岸上与舰上招募黎山弟子",
+            "en": "Unlocks recruitment of Disciples of Mount Li on land and at sea"
+          }
+        ],
+        "chapter": {
+          "title": {
+            "zh": "瘴海清霜",
+            "en": "Frost over the Miasma"
+          },
+          "objective": {
+            "zh": "在远征同伴面板召集叶清霜。",
+            "en": "Muster Ye Qingshuang from the Expedition Companions panel."
+          },
+          "art": "ye-qingshuang"
+        }
+      },
+      {
+        "name": {
+          "zh": "斩秽（信任）",
+          "en": "Bane of Corruption (Trusted)"
+        },
+        "desc": {
+          "zh": "几番联手扫除南疆邪祟之后，将士们渐渐习惯了有她坐镇营中的安稳。",
+          "en": "After fighting beside her time and again to rid the southern marches of fiends, the soldiers grow used to the peace of mind her presence brings."
+        },
+        "rewards": [
+          {
+            "zh": "解锁黎山弟子（单剑）",
+            "en": "Unlocks Disciples of Mount Li (Swords)"
+          },
+          {
+            "zh": "「斩秽」提升至「信任」",
+            "en": "\"Bane of Corruption\" advances to \"Trusted\""
+          }
+        ],
+        "chapter": {
+          "title": {
+            "zh": "黎山旧影",
+            "en": "Shadows of Mount Li"
+          },
+          "objective": {
+            "zh": "击败色孽、纳垢或混沌勇士的军队，共 3 次。",
+            "en": "Defeat three armies belonging to Slaanesh, Nurgle or the Warriors of Chaos."
+          },
+          "art": "ye-qingshuang-chapter-2"
+        }
+      },
+      {
+        "name": {
+          "zh": "斩秽（托付）",
+          "en": "Bane of Corruption (Sworn)"
+        },
+        "desc": {
+          "zh": "亭中一盏热茶解开心结，师徒再无芥蒂，剑仙灵气护持全军左右。",
+          "en": "A cup of hot tea in a pavilion lays old grievances to rest. With nothing left between master and pupil, the Sword Immortal's spiritual power shields the whole army."
+        },
+        "rewards": [
+          {
+            "zh": "黎山弟子（单剑）容量 +3",
+            "en": "Disciples of Mount Li (Swords) capacity +3"
+          },
+          {
+            "zh": "解锁黎山弟子（双剑）",
+            "en": "Unlocks Disciples of Mount Li (Dual Swords)"
+          },
+          {
+            "zh": "「斩秽」提升至「托付」",
+            "en": "\"Bane of Corruption\" advances to \"Sworn\""
+          },
+          {
+            "zh": "赠送 1 队黎山弟子（单剑）至同伴池",
+            "en": "Add one unit of Disciples of Mount Li (Swords) to the companion pool"
+          }
+        ],
+        "chapter": {
+          "title": {
+            "zh": "剑意如初",
+            "en": "The Sword Remembers"
+          },
+          "objective": {
+            "zh": "沈长风与叶清霜在战斗中合计击杀 1,500 名敌人。",
+            "en": "Kill a combined 1,500 enemies in battle with Shen Changfeng and Ye Qingshuang."
+          },
+          "art": "ye-qingshuang-chapter-3"
+        }
+      },
+      {
+        "name": {
+          "zh": "斩秽（生死之交）",
+          "en": "Bane of Corruption (Devoted)"
+        },
+        "desc": {
+          "zh": "再无保留地立于大军之前，剑气所及之处，诸般腐化与邪祟无处遁形。",
+          "en": "She now stands at the head of the army without reserve. Wherever her sword qi reaches, corruption and fiends have nowhere to hide."
+        },
+        "rewards": [
+          {
+            "zh": "黎山弟子（单剑）容量 +1",
+            "en": "Disciples of Mount Li (Swords) capacity +1"
+          },
+          {
+            "zh": "黎山弟子（双剑）容量 +3",
+            "en": "Disciples of Mount Li (Dual Swords) capacity +3"
+          },
+          {
+            "zh": "「斩秽」提升至「生死之交」",
+            "en": "\"Bane of Corruption\" advances to \"Devoted\""
+          },
+          {
+            "zh": "获得 5,000 金币",
+            "en": "Gain 5,000 gold"
+          },
+          {
+            "zh": "赠送 1 队黎山弟子（双剑）至同伴池",
+            "en": "Add one unit of Disciples of Mount Li (Dual Swords) to the companion pool"
+          }
+        ],
+        "chapter": {
+          "title": {
+            "zh": "斩妄除秽",
+            "en": "Sever the Root of Corruption"
+          },
+          "objective": {
+            "zh": "消灭「折磨者」派系。",
+            "en": "Destroy the Tormentors faction."
+          },
+          "art": "ye-qingshuang-chapter-4"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "k": {
+          "zh": "所在行省腐蚀",
+          "en": "Corruption in her province"
+        },
+        "v": {
+          "zh": "随羁绊阶段依次 −2／−4／−6／−8。",
+          "en": "−2 / −4 / −6 / −8 by bond tier."
+        }
+      },
+      {
+        "k": {
+          "zh": "所在军队法术抗性",
+          "en": "Spell resistance for her army"
+        },
+        "v": {
+          "zh": "四档均为 +10 个百分点。",
+          "en": "+10 percentage points at every tier."
+        }
+      }
+    ]
+  }
+}

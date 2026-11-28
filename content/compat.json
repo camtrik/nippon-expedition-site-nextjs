@@ -359,10 +359,27 @@
         "en": "Voice Pack"
       },
       "note": {
-        "zh": "目前支持沈长风和纱代的配音，纱代可以在 MCT 里随时切换中文和日语。与「震旦天朝全中文配音」同时启用时，还需要订阅配音兼容包。",
-        "en": "Currently voices Shen Changfeng and Sayo; Sayo can switch between Chinese and Japanese at any time in MCT. If you also use Grand Cathay – Full Mandarin Chinese Voice-Over, subscribe to the voice compatibility patch as well."
+        "zh": "工坊版为沈长风和纱代配音，纱代可在 MCT 切换中文或日语。开发版新增叶清霜中文语音，以及巫女、直虎、伊吹和琉華的日语语音，并接入月后使臣配音兼容。与「震旦天朝全中文配音」同开时需要配音兼容包。",
+        "en": "The Workshop pack voices Shen Changfeng and Sayo, with Chinese and Japanese options for Sayo in MCT. The development build adds Mandarin for Ye Qingshuang and Japanese for the Miko, Naotora, Ibuki and Ryuka, plus voice compatibility with the Emissary of the Moon. Use the voice patch when also running Grand Cathay – Full Mandarin Chinese Voice-Over."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3821219934"
+    },
+    {
+      "key": "standalone_fleet",
+      "group": "conflict",
+      "name": {
+        "zh": "玉海舰队单位包",
+        "en": "Jade Sea Fleet Unit Pack"
+      },
+      "short": {
+        "zh": "独立单位包",
+        "en": "Standalone Unit Pack"
+      },
+      "note": {
+        "zh": "独立兵种与角色包，需要 MIXER，无需 IEE。和远征尼朋主模组二选一。",
+        "en": "A standalone unit and character pack for players using MIXER without IEE. Choose either this pack or the main Nippon Expedition mod."
+      },
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831125635"
     },
     {
       "key": "mixer_slot",

@@ -32,6 +32,8 @@
   "logViewsLabel": "Which entries to show",
   "logMain": "Main mod",
   "logSubmod": "Submods",
+  "logLatestPublished": "Latest Workshop release",
+  "logUnreleased": "Unreleased",
   "types": {
     "release": "Release",
     "content": "Content",

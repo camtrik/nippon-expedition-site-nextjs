@@ -21,8 +21,8 @@
               "en": "Shen Changfeng, Admiral of the Jade Sea"
             },
             "body": {
-              "zh": "剑盾近战领主，拥有个人专属技能树、三段可成长的战场技能以及深渊系法术「海潮之唤」。",
-              "en": "Sword-and-shield melee lord with a unique skill tree, a three-stage battlefield ability, and the Lore of the Deep spell Tidecall."
+              "zh": "擅长近战，精通阳系与深渊系法术。25 级可学习召唤飞行旗舰「云帆号」。",
+              "en": "A melee fighter with spells from the Lores of Yang and the Deep. At rank 25 she can learn to summon her flying flagship, Cloud Sail."
             }
           },
           {
@@ -65,8 +65,8 @@
           {
             "rank": "legendary",
             "kind": {
-              "zh": "四位传奇英雄",
-              "en": "Four Legendary Heroes"
+              "zh": "五位传奇英雄",
+              "en": "Five Legendary Heroes"
             },
             "people": [
               {
@@ -96,11 +96,18 @@
                   "zh": "伊吹",
                   "en": "Ibuki"
                 }
+              },
+              {
+                "slug": "ye-qingshuang",
+                "name": {
+                  "zh": "叶清霜",
+                  "en": "Ye Qingshuang"
+                }
               }
             ],
             "body": {
-              "zh": "可通过远征同伴系统招募，满羁绊后可在人物详情面板转任领主。",
-              "en": "Recruited through the Expedition Companions system; at max Bond tier they may also convert to Lords."
+              "zh": "通过远征同伴系统招募。立花直虎、纱代、瑟兰娜和伊吹在羁绊满级后可转任领主。",
+              "en": "Recruited through Expedition Companions. Tachibana Naotora, Sayo, Serena and Ibuki can become Lords at the highest bond tier."
             }
           }
         ]

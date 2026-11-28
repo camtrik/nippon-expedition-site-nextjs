@@ -1,0 +1,1206 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 按 content/codex/chars 里的 tree.branches 从 data/vanilla/skills 生成。",
+  "subject": "ye-qingshuang",
+  "branches": [
+    {
+      "indent": 1,
+      "nodes": [
+        {
+          "key": "cth_npex_yqs_skill_jianxin_rushui",
+          "name": {
+            "zh": "剑心如水",
+            "en": "Stillwater Swordheart"
+          },
+          "desc": {
+            "zh": "心神如止水般澄明，生死皆不足以乱其心志。",
+            "en": "Her mind is as clear as still water. Even life and death cannot disturb her resolve."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "近战防御：+5",
+                  "en": "Melee defence: +5"
+                },
+                {
+                  "zh": "物理抗性：10%",
+                  "en": "Physical resistance: 10%"
+                },
+                {
+                  "zh": "解锁属性：永不战败",
+                  "en": "Attribute: Unbreakable"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_jianxin_rushui.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 12 解锁",
+            "en": "Unlocks at rank 12"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_yqs_skill_lishan_chuanjian",
+          "name": {
+            "zh": "黎山剑脉",
+            "en": "Sword Lineage of Mount Li"
+          },
+          "desc": {
+            "zh": "黎山一脉的剑路与轻盈身法在各种流派中独树一帜。",
+            "en": "The sword forms and light footwork of Mount Li set its disciples apart from all other schools."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "近战攻击：+4（黎山弟子）（英雄所在军队）",
+                  "en": "Melee attack: +4 for Disciples of Mount Li (Hero's army)"
+                },
+                {
+                  "zh": "近战防御：+4（黎山弟子）（英雄所在军队）",
+                  "en": "Melee defence: +4 for Disciples of Mount Li (Hero's army)"
+                },
+                {
+                  "zh": "远程抗性：+10%（黎山弟子）（英雄所在军队）",
+                  "en": "Missile resistance: +10% for Disciples of Mount Li (Hero's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_lishan_chuanjian.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：剑心如水",
+            "en": "Requires Stillwater Swordheart"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_yqs_skill_tongmen_hezhen",
+          "name": {
+            "zh": "同门合阵",
+            "en": "Disciples in Formation"
+          },
+          "desc": {
+            "zh": "同门弟子彼此熟悉路数。在战场上也能分担身旁的刀剑之险。",
+            "en": "Fellow disciples know each other's moves. On the battlefield, they share the danger of blades falling upon those beside them."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "先锋部署（黎山弟子：单剑与双剑）（英雄所在军队）",
+                  "en": "Vanguard Deployment for Disciples of Mount Li (Swords and Dual Swords) (Hero's army)"
+                },
+                {
+                  "zh": "捍卫者（黎山弟子：单剑与双剑）（英雄所在军队）",
+                  "en": "Guardian for Disciples of Mount Li (Swords and Dual Swords) (Hero's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_tongmen_hezhen.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：剑心如水",
+            "en": "Requires Stillwater Swordheart"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_yqs_skill_yujian_huixi",
+          "name": {
+            "zh": "御剑回息",
+            "en": "Breath of the Sword"
+          },
+          "desc": {
+            "zh": "只要心息不乱，漫天剑影便不会轻易停歇。",
+            "en": "As long as her breath and mind stay steady, the blades that fill the sky will scarcely relent."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "冷却速率：『万剑倾霄』-25%（英雄所在军队）",
+                  "en": "Cooldown: -25% to \"Myriad Swords From Heaven\" (Hero's army)"
+                },
+                {
+                  "zh": "技能可用次数：『万剑倾霄』+1（英雄所在军队）",
+                  "en": "Ability number of uses: +1 for \"Myriad Swords From Heaven\" (Hero's army)"
+                },
+                {
+                  "zh": "冷却速率：『雪墨飞霜』-25%（英雄所在军队）",
+                  "en": "Cooldown: -25% to \"Flight of Ink and Frost\" (Hero's army)"
+                },
+                {
+                  "zh": "技能可用次数：『雪墨飞霜』+1（英雄所在军队）",
+                  "en": "Ability number of uses: +1 for \"Flight of Ink and Frost\" (Hero's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_yujian_huixi.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：剑心如水",
+            "en": "Requires Stillwater Swordheart"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_yqs_skill_xiehui_buqin",
+          "name": {
+            "zh": "邪秽不侵",
+            "en": "Untouched by Corruption"
+          },
+          "desc": {
+            "zh": "修剑亦修心，世间诸般浊气与阴寒邪术皆难近其身。",
+            "en": "To master the sword is also to master the mind. Corruption and baleful sorcery can scarcely touch her."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "特殊保护：+5%",
+                  "en": "Ward save: +5%"
+                },
+                {
+                  "zh": "解锁属性：免疫接触效果",
+                  "en": "Attribute: Immune to Contact Effects"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_xiehui_buqin.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：剑心如水",
+            "en": "Requires Stillwater Swordheart"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_yqs_skill_jiefeng_huzhen",
+          "name": {
+            "zh": "截锋护阵",
+            "en": "Guard the Line"
+          },
+          "desc": {
+            "zh": "剑仙平时不喜近旁人，但在战场上却往往率先挡在士兵面前。",
+            "en": "The Sword Immortal usually keeps her distance. In battle, she is often the first to stand between the soldiers and the enemy."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "溅射击飞力度：+50%",
+                  "en": "Splash attack power: +50%"
+                },
+                {
+                  "zh": "被动技能：『截锋护阵』",
+                  "en": "Passive ability: \"Guard the Line\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_jiefeng_huzhen.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：黎山剑脉、同门合阵、邪秽不侵、御剑回息",
+            "en": "Requires Sword Lineage of Mount Li, Disciples in Formation, Untouched by Corruption, Breath of the Sword"
+          },
+          "hub": {
+            "zh": "需 4/4",
+            "en": "4 of 4"
+          }
+        }
+      ]
+    },
+    {
+      "indent": 3,
+      "nodes": [
+        {
+          "key": "cth_npex_yqs_skill_wanjian_qingxiao",
+          "name": {
+            "zh": "万剑倾霄",
+            "en": "Myriad Swords From Heaven"
+          },
+          "desc": {
+            "zh": "漫天灵气凝作飞剑悬于云端，随即如骤雨般倾泻而下。",
+            "en": "The spiritual power that fills the sky gathers into blades that hang among the clouds, then pour down like a sudden rainstorm."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『万剑倾霄』",
+                  "en": "Ability: \"Myriad Swords From Heaven\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_wanjian_qingxiao.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 7 解锁",
+            "en": "Unlocks at rank 7"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_yqs_skill_xuemo_feishuang",
+          "name": {
+            "zh": "雪墨飞霜",
+            "en": "Flight of Ink and Frost"
+          },
+          "desc": {
+            "zh": "凌空起势之际，雪墨飞剑循环列阵，准备贯穿所指之敌。",
+            "en": "As she takes her stance in midair, blades of ink and frost circle into formation, ready to pierce the foe she points to."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『雪墨飞霜』",
+                  "en": "Ability: \"Flight of Ink and Frost\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_yqs_skill_xuemo_feishuang.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 10 解锁",
+            "en": "Unlocks at rank 10"
+          },
+          "hub": null
+        }
+      ]
+    },
+    {
+      "indent": 2,
+      "nodes": [
+        {
+          "key": "wh_main_skill_all_all_self_blade_master_starter",
+          "name": {
+            "zh": "剑术大师",
+            "en": "Blade Master"
+          },
+          "desc": {
+            "zh": "这名战士倚剑而生，利剑便是其手臂的延伸，这使其成为了战场上一股不容忽视的力量",
+            "en": "This warrior is one with their blade; it is an extension of their will, making them a worthy foe in combat."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "近战攻击：+5",
+                  "en": "Melee attack: +5"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_blade_master_starter.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_all_self_devastating_charge",
+          "name": {
+            "zh": "致命冲锋",
+            "en": "Devastating Charge"
+          },
+          "desc": {
+            "zh": "有些生物非常擅长将满腔的怒火灌注到冲锋中去，就连周遭的大地都会在其足下颤动不已！",
+            "en": "Some creatures charge home with such fury that the very ground shakes beneath their feet."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "冲锋加成：+6",
+                  "en": "Charge bonus: +6"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "冲锋加成：+16",
+                  "en": "Charge bonus: +16"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "冲锋加成：+30",
+                  "en": "Charge bonus: +30"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_devastating_charge.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：剑术大师",
+            "en": "Requires Blade Master"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_lord_self_full_plate_armour_2",
+          "name": {
+            "zh": "全身板甲",
+            "en": "Full Plate Armour"
+          },
+          "desc": {
+            "zh": "全身板甲可将穿戴者从头到尾包裹得严严实实，有许多板甲都曾受过祝福或是拥有奥术之力",
+            "en": "Full-plate armour protects the wearer from head-to-foot. Many such suits are blessed or imbued with arcane abilities."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "护甲强度：+3",
+                  "en": "Armour: +3"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "护甲强度：+8",
+                  "en": "Armour: +8"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "护甲强度：+15",
+                  "en": "Armour: +15"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_lord_self_full_plate_armour_2.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：剑术大师",
+            "en": "Requires Blade Master"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_all_self_hard_to_hit",
+          "name": {
+            "zh": "躲闪腾挪",
+            "en": "Hard to Hit"
+          },
+          "desc": {
+            "zh": "一对一的肉搏战自是一场劈砍与挑刺技术的生死对决。然而，诸如格挡回避等防御性动作也会为你赢得生存的机会",
+            "en": "Hand-to-hand combat is a lethal match of cut and thrust. However, it’s not all about offensive strikes; parries and other defensive moves can also win the day."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "近战防御：+3",
+                  "en": "Melee defence: +3"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "近战防御：+7",
+                  "en": "Melee defence: +7"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "近战防御：+12",
+                  "en": "Melee defence: +12"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_hard_to_hit.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：剑术大师",
+            "en": "Requires Blade Master"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_all_self_deadly_blade",
+          "name": {
+            "zh": "人斩之剑",
+            "en": "Deadly Blade"
+          },
+          "desc": {
+            "zh": "当使用者是一名真正的杀手与屠夫时，人斩之剑将成为真正致命的神兵！",
+            "en": "A deadly blade is especially lethal when in the hands of this master death-maker, killer and slaughterer!"
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "近战攻击：+3",
+                  "en": "Melee attack: +3"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "近战攻击：+7",
+                  "en": "Melee attack: +7"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "近战攻击：+12",
+                  "en": "Melee attack: +12"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_deadly_blade.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：剑术大师",
+            "en": "Requires Blade Master"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_all_self_foe-seeker",
+          "name": {
+            "zh": "索敌者",
+            "en": "Foe-Seeker"
+          },
+          "desc": {
+            "zh": "眼前的敌人倒下，鲜血四溅，他随即锁定下一个猎物",
+            "en": "From one bloodied, lifeless corpse to the next, this one is always looking for the next adversary to best."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『索敌者』",
+                  "en": "Ability: \"Foe-Seeker\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_foe-seeker.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：致命冲锋、全身板甲、躲闪腾挪、人斩之剑",
+            "en": "Requires Devastating Charge, Full Plate Armour, Hard to Hit, Deadly Blade"
+          },
+          "hub": {
+            "zh": "需 4/4",
+            "en": "4 of 4"
+          }
+        },
+        {
+          "key": "wh_main_skill_all_all_self_wound-maker",
+          "name": {
+            "zh": "杀伤猛士",
+            "en": "Wound-Maker"
+          },
+          "desc": {
+            "zh": "杀伤猛士力大无穷、凶狠残暴，会将一切敌人彻底地撕碎、蹂躏、践踏，直至战场上只剩下他自己为止！",
+            "en": "Such is their power and ferocity, a wound-maker will ravage the foe, cutting and pulverising until there is only one exit - death."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "武器威力：+5%",
+                  "en": "Weapon strength: +5%"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "武器威力：+12%",
+                  "en": "Weapon strength: +12%"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "武器威力：+20%",
+                  "en": "Weapon strength: +20%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_wound-maker.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：索敌者",
+            "en": "Requires Foe-Seeker"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_all_self_scarred_veteran_2",
+          "name": {
+            "zh": "疤面老兵",
+            "en": "Scarred Veteran"
+          },
+          "desc": {
+            "zh": "这名历战老兵身上的累累伤痕是多场战斗遗留下的记忆，逃脱死神魔爪是此人的家常便饭，因此他值得众人的尊重与畏惧",
+            "en": "The scars on this storied warrior reveal a veteran of many battles, a being not easy to kill and one worthy of respect and fear."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "生命值：+3%",
+                  "en": "Hit points: +3%"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "生命值：+8%",
+                  "en": "Hit points: +8%"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "生命值：+15%",
+                  "en": "Hit points: +15%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_scarred_veteran_2.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：索敌者",
+            "en": "Requires Foe-Seeker"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh2_dlc11_skill_all_lord_self_fleet-footed",
+          "name": {
+            "zh": "快如疾风",
+            "en": "Fleet-Footed"
+          },
+          "desc": {
+            "zh": "那些跑得特别快的家伙会更快地到达敌军那里",
+            "en": "Those who are fleet of foot can reach the enemy faster."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "移动速度：+7%",
+                  "en": "Speed: +7%"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "移动速度：+15%",
+                  "en": "Speed: +15%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_dlc11_skill_all_lord_self_fleet-footed.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：索敌者",
+            "en": "Requires Foe-Seeker"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_all_self_blade_shield",
+          "name": {
+            "zh": "刃之盾",
+            "en": "Blade Shield"
+          },
+          "desc": {
+            "zh": "在防御战中，一把灵活运转的利剑绝不会让自己的主人被轻易刺穿",
+            "en": "A blade that sings in defence will not let its wielder be penetrated."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "近战防御：+3",
+                  "en": "Melee defence: +3"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "近战防御：+7",
+                  "en": "Melee defence: +7"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "近战防御：+12",
+                  "en": "Melee defence: +12"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_all_self_blade_shield.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：索敌者",
+            "en": "Requires Foe-Seeker"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+          "name": {
+            "zh": "英武必杀",
+            "en": "Heroic Killing Blow"
+          },
+          "desc": {
+            "zh": "这些强大的战士，简直强到了仅用一击就能斩掉龙首，或是仅用一剑便可刺入狮鹫的心脏",
+            "en": "There are powerful beings who can decapitate a dragon or plunge a sword into the heart of a griffon in one mighty strike."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『英武必杀』",
+                  "en": "Ability: \"Heroic Killing Blow\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：杀伤猛士、疤面老兵、快如疾风、刃之盾",
+            "en": "Requires Wound-Maker, Scarred Veteran, Fleet-Footed, Blade Shield"
+          },
+          "hub": {
+            "zh": "需 4/4",
+            "en": "4 of 4"
+          }
+        }
+      ]
+    },
+    {
+      "indent": 0,
+      "nodes": [
+        {
+          "key": "wh3_main_skill_cth_all_unique_magic_resist",
+          "name": {
+            "zh": "宁和之风",
+            "en": "Wind Harmony"
+          },
+          "desc": {
+            "zh": "对于身处惊涛骇浪，犹弄潮儿的人来说，狂暴的魔法之风也无非如此而已",
+            "en": "The turbulent Winds of Magic can do little harm to those who have found harmony amidst its raging currents."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术抗性：10%",
+                  "en": "Spell resistance: 10%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_cth_all_unique_magic_resist.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "角色等级 7 解锁",
+            "en": "Unlocks at rank 7"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh3_main_skill_cth_all_unique_missile_resist",
+          "name": {
+            "zh": "不动如山",
+            "en": "Ranged Discipline"
+          },
+          "desc": {
+            "zh": "秩序、纪律和一排坚固的盾牌，这就是击垮混沌远程火力的不二法门",
+            "en": "The best way to repel the chaotic flurry of missile fire is to meet it with order, discipline, and a stalwart row of shields."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "远程抗性：10%",
+                  "en": "Missile resistance: 10%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_cth_all_unique_missile_resist.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "角色等级 7 解锁",
+            "en": "Unlocks at rank 7"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh3_main_skill_all_mentor_hero",
+          "name": {
+            "zh": "导师",
+            "en": "Mentor"
+          },
+          "desc": {
+            "zh": "在多年的服役中，此人学到了很多东西，现在他将精力放在了培训其他同僚身上",
+            "en": "Having learned much in their long years of service, this character now turns their attention to training others."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "人物会将获取的+15%经验值分给所有其它可用的同类型英雄",
+                  "en": "Character will share +15% of experience earned between all other active Heroes of the same type"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "人物会将获取的+30%经验值分给所有其它可用的同类型英雄",
+                  "en": "Character will share +30% of experience earned between all other active Heroes of the same type"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "人物会将获取的+50%经验值分给所有其它可用的同类型英雄",
+                  "en": "Character will share +50% of experience earned between all other active Heroes of the same type"
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_all_mentor_hero.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "角色等级 30 解锁",
+            "en": "Unlocks at rank 30"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_dump",
+          "name": {
+            "zh": "登峰造极",
+            "en": "Beyond the Summit"
+          },
+          "desc": {
+            "zh": "武艺已臻极境，再多的历练也只能化入筋骨。专为存放多余的技能点而设。",
+            "en": "Their art has reached its peak; any further training can only harden the body. A sink for surplus skill points."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "生命值：+1%",
+                  "en": "Hit points: +1%"
+                }
+              ]
+            },
+            {
+              "level": 100,
+              "lines": [
+                {
+                  "zh": "生命值：+100%",
+                  "en": "Hit points: +100%"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_dump.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 36 解锁",
+            "en": "Unlocks at rank 36"
+          },
+          "hub": null
+        }
+      ]
+    },
+    {
+      "indent": 5,
+      "nodes": [
+        {
+          "key": "wh2_main_skill_all_hero_assist_army_training",
+          "name": {
+            "zh": "军事训练",
+            "en": "Training"
+          },
+          "desc": {
+            "zh": "该勇士崇尚军纪，害怕走上战场的同时却又害怕远离战场",
+            "en": "This champion extols discipline and fear away from the battlefield as much as on it."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "军事训练行动：部队经验增量额外增加10%",
+                  "en": "Training action: Unit experience gain is increased by an additional 10%"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "军事训练行动：部队经验增量额外增加20%",
+                  "en": "Training action: Unit experience gain is increased by an additional 20%"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "军事训练行动：部队经验增量额外增加30%",
+                  "en": "Training action: Unit experience gain is increased by an additional 30%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_all_hero_assist_army_training.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh2_main_skill_all_hero_passive_spread_public_order",
+          "name": {
+            "zh": "散播掌控力",
+            "en": "Spread Control"
+          },
+          "desc": {
+            "zh": "这名战士一旦出现，其外貌、内涵甚至恶名，都将起到安定军心的效果",
+            "en": "The sight of this warrior, their stature, import or infamy, can have a calming effect."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "掌控力：-1（当地敌方行省）",
+                  "en": "Control: -1 (local enemy province)"
+                },
+                {
+                  "zh": "掌控力：+1（所在行省）",
+                  "en": "Control: +1 (local province)"
+                },
+                {
+                  "zh": "散播掌控力行动：掌控力额外变更1",
+                  "en": "Spread Control action: Control is modified by an additional 1"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "掌控力：-2（当地敌方行省）",
+                  "en": "Control: -2 (local enemy province)"
+                },
+                {
+                  "zh": "掌控力：+2（所在行省）",
+                  "en": "Control: +2 (local province)"
+                },
+                {
+                  "zh": "散播掌控力行动：掌控力额外变更2",
+                  "en": "Spread Control action: Control is modified by an additional 2"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "掌控力：-3（当地敌方行省）",
+                  "en": "Control: -3 (local enemy province)"
+                },
+                {
+                  "zh": "掌控力：+3（所在行省）",
+                  "en": "Control: +3 (local province)"
+                },
+                {
+                  "zh": "散播掌控力行动：掌控力额外变更3",
+                  "en": "Spread Control action: Control is modified by an additional 3"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_all_hero_passive_spread_public_order.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh2_main_skill_all_hero_hinder_settlement_assault_garrison",
+          "name": {
+            "zh": "袭击驻军",
+            "en": "Assault Garrison"
+          },
+          "desc": {
+            "zh": "『若敌人发现我的到来，那就最好不过了！』",
+            "en": "\"If they know I'm coming then more's the better!\""
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "袭击驻军行动：造成伤亡额外增加5%",
+                  "en": "Assault Garrison action: Additional 5% casualties inflicted"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "袭击驻军行动：造成伤亡额外增加15%",
+                  "en": "Assault Garrison action: Additional 15% casualties inflicted"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "袭击驻军行动：造成伤亡额外增加30%",
+                  "en": "Assault Garrison action: Additional 30% casualties inflicted"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_all_hero_hinder_settlement_assault_garrison.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh2_main_skill_all_hero_hinder_agent_wound",
+          "name": {
+            "zh": "击伤人员",
+            "en": "Wound"
+          },
+          "desc": {
+            "zh": "这名冠军勇士从不知屈服为何物，只懂得以领主之名陷阵厮杀",
+            "en": "Such a champion will not bend or break, but slay in their Lord's name."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "击伤人员行动：击伤目标概率额外变更5%",
+                  "en": "Wound action: Additional 5% chance of wounding target"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "击伤人员行动：击伤目标概率额外变更12%",
+                  "en": "Wound action: Additional 12% chance of wounding target"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "击伤人员行动：击伤目标概率额外变更21%",
+                  "en": "Wound action: Additional 21% chance of wounding target"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_all_hero_hinder_agent_wound.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh2_main_skill_all_hero_hinder_army_assault_units",
+          "name": {
+            "zh": "袭击全队",
+            "en": "Assault Units"
+          },
+          "desc": {
+            "zh": "等待需要的是经验与耐心，这样才能在最出其不意时发动突袭",
+            "en": "Lying in wait, experienced and patient, striking when the foe least expects."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "袭击全队行动：造成伤亡额外增加3%",
+                  "en": "Assault Units action: Additional 3% casualties inflicted"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "袭击全队行动：造成伤亡额外增加8%",
+                  "en": "Assault Units action: Additional 8% casualties inflicted"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "袭击全队行动：造成伤亡额外增加15%",
+                  "en": "Assault Units action: Additional 15% casualties inflicted"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_all_hero_hinder_army_assault_units.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh2_main_skill_all_hero_reduce_action_cost",
+          "name": {
+            "zh": "行家里手",
+            "en": "Specialist"
+          },
+          "desc": {
+            "zh": "这名英雄技艺超群，熟知各种常见错误，并知道如何才能避免犯错",
+            "en": "An expert in their craft, this Hero knows all the mistakes that can be made and how to best avoid making them."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "英雄行动成本：-10%",
+                  "en": "Hero action cost: -10%"
+                },
+                {
+                  "zh": "英雄行动成功率：+1%",
+                  "en": "Hero action success chance: +1%"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "英雄行动成本：-20%",
+                  "en": "Hero action cost: -20%"
+                },
+                {
+                  "zh": "英雄行动成功率：+3%",
+                  "en": "Hero action success chance: +3%"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "英雄行动成本：-40%",
+                  "en": "Hero action cost: -40%"
+                },
+                {
+                  "zh": "英雄行动成功率：+6%",
+                  "en": "Hero action success chance: +6%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_main_skill_all_hero_reduce_action_cost.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        }
+      ]
+    }
+  ]
+}

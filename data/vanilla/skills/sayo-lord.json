@@ -5,8 +5,8 @@
   "set_key": "cth_npex_skill_set_sayo_lord",
   "agent_type": "general",
   "agent_subtype": "cth_npex_sayo",
-  "node_count": 53,
-  "vanilla_skill_count": 31,
+  "node_count": 54,
+  "vanilla_skill_count": 32,
   "nodes": [
     {
       "node": "cth_npex_lord_sayo_cth_npex_skill_node_sayo_mount_goshinme",
@@ -856,6 +856,17 @@
           "link_type": "SUBSET_REQUIRED"
         }
       ]
+    },
+    {
+      "node": "wh3_dlc24_skill_node_all_mentor_lord",
+      "node_source": "vanilla",
+      "skill": "wh3_main_skill_all_mentor_lord",
+      "tier": 30,
+      "indent": 0,
+      "points_on_creation": "0",
+      "required_num_parents": "0",
+      "visible_in_ui": true,
+      "parents": []
     },
     {
       "node": "cth_npex_lord_sayo_cth_npex_skill_node_dump",

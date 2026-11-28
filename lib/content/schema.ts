@@ -203,7 +203,7 @@ const KV = obj({ k: Bilingual, v: Bilingual })
 /** 设计书表格的一行。form 是「生效形态」那一列（全形态就不写）。 */
 const Row = obj({ k: Bilingual, v: Bilingual, form: Bilingual.optional() })
 
-export const UNIT_GROUPS = ['fleet', 'nippon', 'akatsuki'] as const
+export const UNIT_GROUPS = ['fleet', 'nippon', 'akatsuki', 'lishan'] as const
 /** 图鉴索引的分组，照游戏里 main_units.caste 归：近战步兵 / 远程步兵与火炮 / 怪物、战兽、怪物步兵与怪物骑兵 */
 export const UNIT_KINDS = ['melee', 'ranged', 'monster'] as const
 
@@ -236,6 +236,7 @@ export const CodexUnit = obj({
   unit: z.string(),
   group: z.enum(UNIT_GROUPS),
   kind: z.enum(UNIT_KINDS),
+  summonOnly: z.boolean().optional(),
   /** 战场定位，标题上方那一行 */
   role: Bilingual,
   /** 设计书「兵种类型」表里给玩家看的那几行（兵种类别、武器配置、护甲与盾牌、训练等级） */
@@ -303,7 +304,12 @@ export const CodexChar = obj({
       都照 loc（cth_npex_companions）原文；effects 是同伴特性本身的数值（设计书「同伴特性」） */
   companion: obj({
     trait: Bilingual,
-    tiers: z.array(obj({ name: Bilingual, desc: Bilingual, rewards: z.array(Bilingual) })).length(4),
+    tiers: z.array(obj({
+      name: Bilingual,
+      desc: Bilingual,
+      rewards: z.array(Bilingual),
+      chapter: obj({ title: Bilingual, objective: Bilingual, art: z.string() }).optional(),
+    })).length(4),
     effects: z.array(KV),
   }).optional(),
 })

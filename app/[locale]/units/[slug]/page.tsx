@@ -60,17 +60,18 @@ function UnitDetail({ u, full }: { u: Unit; full: Awaited<ReturnType<typeof load
             <div className="detail__art detail__art--unit">
               <Image src={full} alt={pick(u.name, locale)} sizes="(max-width: 700px) 60vw, 320px" priority />
             </div>
-            {/* 招募费 / 维持费取 DB（generated stats），不手写 */}
-            <dl className="detail__cost">
-              <div>
-                <dt className="eyebrow">{t('detail.costRecruit')}</dt>
-                <dd>{u.cost.recruit}</dd>
-              </div>
-              <div>
-                <dt className="eyebrow">{t('detail.costUpkeep')}</dt>
-                <dd>{u.cost.upkeep}</dd>
-              </div>
-            </dl>
+            {!u.summonOnly && (
+              <dl className="detail__cost">
+                <div>
+                  <dt className="eyebrow">{t('detail.costRecruit')}</dt>
+                  <dd>{u.cost.recruit}</dd>
+                </div>
+                <div>
+                  <dt className="eyebrow">{t('detail.costUpkeep')}</dt>
+                  <dd>{u.cost.upkeep}</dd>
+                </div>
+              </dl>
+            )}
           </aside>
 
           <div className="detail__main">

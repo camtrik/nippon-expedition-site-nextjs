@@ -110,21 +110,21 @@
           },
           "answer": [
             {
-              "zh": "不能。要自己占领对应城市并完成任务，合邦不传递这个资格。",
-              "en": "No. You have to own the settlement and complete the mission yourself; confederation does not carry the unlock over."
+              "zh": "合邦不会自动解锁。完成对应任务时，自己、军事盟友或附庸持有目标城镇即可。",
+              "en": "Confederation does not automatically unlock recruitment. For the relevant mission, the target settlement can be held by you, a military ally or a vassal."
             }
           ]
         },
         {
           "slug": "ai-heroes",
           "question": {
-            "zh": "玩其他派系时，AI 沈长风会有那四位传奇英雄吗？合邦之后能拿到吗？",
-            "en": "When I play another faction, does the AI Shen Changfeng get her four legendary heroes, and do they come with a confederation?"
+            "zh": "玩其他派系时，AI 玉海舰队什么时候获得远征同伴？合邦后能拿到吗？",
+            "en": "When does the AI Jade Sea Fleet gain its companions, and do they come across when confederated?"
           },
           "answer": [
             {
-              "zh": "AI 的玉海舰队会在第 2、3、4、5 回合自动获得四位传奇英雄，合邦时会随之一起过来。",
-              "en": "The AI Jade Sea Fleet is given all four legendary heroes on turns 2, 3, 4 and 5, and they come across with the confederation."
+              "zh": "从第 2 至第 7 回合，AI 玉海舰队依次获得瑟兰娜、立花直虎、纱代、伊吹、琉華和叶清霜。已加入的同伴会随派系一同合邦。",
+              "en": "From turns 2 through 7, the AI Jade Sea Fleet gains Serena, Tachibana Naotora, Sayo, Ibuki, Ryuka and Ye Qingshuang, in that order. Companions who have already joined come across when you confederate the faction."
             }
           ]
         }

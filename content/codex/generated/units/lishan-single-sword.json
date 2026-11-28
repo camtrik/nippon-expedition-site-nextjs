@@ -1,0 +1,66 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
+  "unit": "cth_npex_lishan_single_sword",
+  "name": {
+    "zh": "黎山弟子（单剑）",
+    "en": "Disciples of Mount Li (Swords)"
+  },
+  "desc": {
+    "zh": "剑仙门下的精锐剑客。手执蕴灵长剑，身法轻盈而出手沉稳。",
+    "en": "Elite swordsmen trained by the Sword Immortal. They wield spirit-infused longswords with light footwork and steady hands."
+  },
+  "story": [
+    {
+      "zh": "能拜入雪墨剑仙门下的弟子往往本身就有极高的剑道天赋。在震旦东南部，只有在凡世道场取得不俗成就者，方能受人引荐前往黎山求艺。其中有人学成之后参军报国或是浪迹天涯，而更多的是留在剑仙左右继续隐世修行，追求剑道的更高境界。",
+      "en": "Those accepted as pupils of the Sword Immortal of Snow and Ink usually have a gift for the sword to begin with. In southeastern Cathay, only those who have distinguished themselves at a worldly sword school earn a recommendation to study on Mount Li. Some go on to serve in the army or wander the world. Most stay by the Sword Immortal's side in seclusion, training in pursuit of a higher mastery of the sword."
+    }
+  ],
+  "abilities": [
+    {
+      "key": "cth_npex_yqs_ningshuang_yishi",
+      "source": "npex",
+      "name": {
+        "zh": "凝霜抑势",
+        "en": "Frostbind"
+      },
+      "desc": {
+        "zh": "敛息压剑，一缕寒意循锋落向敌阵，如霜雪封住其势。",
+        "en": "She quiets her breath and lowers her sword. A thread of cold follows the edge into the enemy ranks, checking their advance like ice and snow."
+      },
+      "icon": "cth_npex_yqs_ningshuang_yishi.png"
+    },
+    {
+      "key": "cth_npex_yqs_qingsha_juechen",
+      "source": "npex",
+      "name": {
+        "zh": "轻纱绝尘",
+        "en": "Dustless Veil"
+      },
+      "desc": {
+        "zh": "衣袂拂过尘泥而不染，踏风而行之际，身形如云雾般飘渺难测。",
+        "en": "Her robes brush the mud and come away clean. Riding the wind, her form is as elusive as mist."
+      },
+      "icon": "cth_npex_yqs_qingsha_juechen.png"
+    }
+  ],
+  "attrs": [],
+  "stats": {
+    "recruit_cost": 1500,
+    "upkeep_cost": 375,
+    "num_men": 32,
+    "melee_attack": 50,
+    "melee_defence": 61,
+    "charge_bonus": 28,
+    "leadership": 72,
+    "armour": 50,
+    "hp": 310,
+    "bonus_hp": 302,
+    "speed": 46,
+    "melee_damage": [
+      35,
+      45
+    ],
+    "melee_interval": 4,
+    "resist_physical": 20
+  }
+}

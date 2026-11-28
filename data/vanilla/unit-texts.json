@@ -659,6 +659,34 @@
         "en": "Few have ever seen a living Leviathan, and most who did never escaped to tell of it, so little is recorded of the beast. With her innate dragon's presence and masterful art of beast-taming, Yin Ling brought one to heel amid the raging waves of the Southern Sea, and had artisans fit its heavy shell with armour and a lookout deck. When this monster of the abyss storms up the beach, its terrible claws and unstoppable bulk will grind to dust any battle line that stands between it and the Cathayan navy."
       }
     },
+    "cth_npex_lishan_dual_swords": {
+      "name": {
+        "zh": "黎山弟子（双剑）",
+        "en": "Disciples of Mount Li (Dual Swords)"
+      },
+      "desc": {
+        "zh": "双持利剑而战的黎山弟子，步法凌厉，招招致命。",
+        "en": "Disciples of Mount Li who fight with a blade in each hand, their footwork swift and every strike deadly."
+      },
+      "story": {
+        "zh": "能拜入雪墨剑仙门下的弟子往往本身就有极高的剑道天赋。在震旦东南部，只有在凡世道场取得不俗成就者，方能受人引荐前往黎山求艺。其中有人学成之后参军报国或是浪迹天涯，而更多的是留在剑仙左右继续隐世修行，追求剑道的更高境界。",
+        "en": "Those accepted as pupils of the Sword Immortal of Snow and Ink usually have a gift for the sword to begin with. In southeastern Cathay, only those who have distinguished themselves at a worldly sword school earn a recommendation to study on Mount Li. Some go on to serve in the army or wander the world. Most stay by the Sword Immortal's side in seclusion, training in pursuit of a higher mastery of the sword."
+      }
+    },
+    "cth_npex_lishan_single_sword": {
+      "name": {
+        "zh": "黎山弟子（单剑）",
+        "en": "Disciples of Mount Li (Swords)"
+      },
+      "desc": {
+        "zh": "剑仙门下的精锐剑客。手执蕴灵长剑，身法轻盈而出手沉稳。",
+        "en": "Elite swordsmen trained by the Sword Immortal. They wield spirit-infused longswords with light footwork and steady hands."
+      },
+      "story": {
+        "zh": "能拜入雪墨剑仙门下的弟子往往本身就有极高的剑道天赋。在震旦东南部，只有在凡世道场取得不俗成就者，方能受人引荐前往黎山求艺。其中有人学成之后参军报国或是浪迹天涯，而更多的是留在剑仙左右继续隐世修行，追求剑道的更高境界。",
+        "en": "Those accepted as pupils of the Sword Immortal of Snow and Ink usually have a gift for the sword to begin with. In southeastern Cathay, only those who have distinguished themselves at a worldly sword school earn a recommendation to study on Mount Li. Some go on to serve in the army or wander the world. Most stay by the Sword Immortal's side in seclusion, training in pursuit of a higher mastery of the sword."
+      }
+    },
     "cth_npex_matchlock_ashigaru_0": {
       "name": {
         "zh": "铁炮足轻",
@@ -1037,6 +1065,20 @@
         "en": "The warrior sets great store by the name he bears through this one life, and holds defeat the deepest shame. Keepers of a stern code of honour, such men spend their last strength without reserve to win a name unstained after death. From youth the warriors of Nippon are tempered in the way of blade and bow, day upon day, until flesh and blood are forged into instruments of slaughter beyond the common lot. Upon the field each keeps his station: some draw the bow as light troops, some bear the blade in heavy armour, some ride swift horses in the charge, and not a few answer the foe with the teppo. Yet the belief in destiny is rooted deep in such men. It is said that one warrior in ten counts death in battle the highest glory, and would gladly be made one with the divine wind. Thus, when two hosts close, though beset before and behind, the samurai have no thought of retreat: to fall back is to see one's name broken; to die is to see it endure forever."
       }
     },
+    "cth_npex_ye_qingshuang": {
+      "name": {
+        "zh": "『雪墨剑仙』叶清霜",
+        "en": "Ye Qingshuang, the Sword Immortal of Snow and Ink"
+      },
+      "desc": {
+        "zh": "隐居在黎山的剑道宗师，「雪墨剑仙」之名流传甚广。",
+        "en": "A swordmaster who lives in seclusion on Mount Li, widely known as the Sword Immortal of Snow and Ink."
+      },
+      "story": {
+        "zh": "在震旦东南部百姓眼中，叶清霜是传说中的隐世仙人，也是高不可攀、令人敬畏的剑道宗师。她久居云雾深处，不涉朝堂政务，唯潜心修剑，偶择良才授艺。其剑道融寒霜灵气与御剑之法于一体，出手无半分冗余，挥锋间剑气如泼墨凝霜、万剑成阵。世人鲜少见过她的真容，只知妖邪犯境之时，偶有白衣身影现身除秽，过处只留霜寒墨影。",
+        "en": "To the people of southeastern Cathay, Ye Qingshuang is a reclusive immortal of legend and a swordmaster who inspires awe from afar. She dwells deep among the clouds, taking no part in court affairs and devoting herself to the sword, though she sometimes takes a gifted pupil. She brings the power of frost to the art of guiding blades through the air. There is no wasted motion in her swordplay. At a stroke, sword qi gathers like ink freezing to frost, and a myriad blades take formation. Few have seen her face. All they know is that when fiends cross the border, a figure in white sometimes appears to purge them, leaving only bitter frost and traces of ink."
+      }
+    },
     "cth_npex_yin_ling_0": {
       "name": {
         "zh": "『御兽提督』殷翎",
@@ -1119,6 +1161,20 @@
       "story": {
         "zh": "殷翎深受溟龙胤隐的宠爱，她身上流淌着真龙之血，也如一些龙子一样性格乖张。传闻她年轻时跟随胤隐的巨龙舰队远下南洋。舰队在浓雾弥漫的库里什海峡遭遇了一头体型堪比三桅楼船的深海巨兽。狂风卷起十丈巨浪，军中诸将皆主张依托龙骧舟师的炮火结阵防守，唯独年方弱冠的殷翎两眼放光，未等中军帅令传达，便率三艘快行先锋舰脱离本阵，逆浪疾驰。\\\\n\\\\n当溟龙的主力舰队赶到时，风暴已经平息。殷翎一手漫不经心地挽着散落的发丝，一手正悠闲地拍打着已被驯服伏首的巨兽之颅。胤隐见之大笑，没有追究她孤军深入之罪，反而将发间取下自己的金梳赐予了她，赞其“胆气吞浪，真龙之裔”。后来殷翎在四海游历时也收集驯服了各方珍兽，在受命提督后，被人称为『御兽提督』。",
         "en": "Yin Ling is a beloved scion of Yin-Yin, the Sea Dragon, and shares her wilful pride. In her youth she sailed south with Yin-Yin's Dragon Fleet. In the fog-bound straits of Khuresh, a sea beast as large as a three-masted warship rose from the depths. While the other commanders urged the fleet to form up behind its guns, Yin Ling led three swift vanguard ships into the towering waves before the order could reach her.\\\\n\\\\nWhen Yin-Yin's fleet arrived, the storm had passed. Yin Ling idly gathered her loose hair with one hand and patted the now-tamed creature's head with the other. Yin-Yin laughed, forgave her reckless advance and gave her the golden comb from her own hair, praising her courage and dragon blood. Yin Ling went on to tame rare beasts across the seas. After taking command, she became known as the Beastmaster Admiral."
+      }
+    },
+    "cth_npex_yunfan_summon": {
+      "name": {
+        "zh": "云帆号",
+        "en": "Cloud Sail"
+      },
+      "desc": {
+        "zh": "这艘旗舰身经百战并不断改良，已是火药与魔法结合的典范之作。",
+        "en": "Seasoned by countless battles and continually refitted, the flagship stands as a masterpiece of gunpowder and magic."
+      },
+      "story": {
+        "zh": "玉海舰队的船匠原本按远洋风浪造这艘船。云帆号升空后，他们仍用甲板上的铜铃报风向。龙口吐出水柱时，值更的炮手便奔向两舷，等旗号一落，把剩下的炮弹送下云层。",
+        "en": "The shipwrights of the Jade Sea Fleet built this hull to weather the open ocean. Even after Cloud Sail took to the skies, the crew kept the brass bell on deck to mark changes in the wind. When the dragon prow spits its first jet, the gunners run to both rails and wait for the signal to send their shot down through the clouds."
       }
     }
   }

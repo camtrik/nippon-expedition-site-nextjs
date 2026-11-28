@@ -23,7 +23,7 @@
       { "k": { "zh": "护甲", "en": "Armour" }, "v": ["90", "90", "120"] },
       { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["65", "65", "65"] },
       { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["45", "45", "45"] },
-      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["150／300", "150／300", "150／300"] },
+      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["150／300", "150／300", "170／330"] },
       { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["40", "70", "85"] },
       { "k": { "zh": "生命值", "en": "Health" }, "v": ["5064", "6064", "6664"] },
       { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["85", "85", "85"] },
@@ -43,10 +43,10 @@
   },
   "weapons": [
     {
-      "k": { "zh": "「镇澜」佩枪与「逆潮」名刀 · 150／300 · 魔法攻击", "en": "Wave-Queller spear and Sakashio blade · 150 / 300 · magical" },
+      "k": { "zh": "「镇澜」佩枪与「逆潮」名刀", "en": "Wave-Queller and Sakashio" },
       "v": {
-        "zh": "魔法属性的近战劈砍，对大型目标武器威力 +20；三个形态共用同一套武器。两件都是她的专属装备，「镇澜」7 级、「逆潮」12 级自动获得",
-        "en": "Magical cutting blows with +20 weapon strength against large targets, the same pair in all three forms. Both are her signature items: Wave-Queller arrives at rank 7, Sakashio at rank 12"
+        "zh": "魔法攻击，对大型目标加成 +20。徒步及骑玉龙马时基础／破甲伤害为 150／300，骑凌涛时为 170／330。「镇澜」7 级、「逆潮」12 级自动获得。",
+        "en": "Magical attacks with +20 bonus versus large. Base/AP damage is 150/300 on foot or on the Jade Longma, and 170/330 on Tidestrider. Wave-Queller and Sakashio are granted at ranks 7 and 12."
       }
     }
   ],
@@ -115,6 +115,20 @@
         "en": "Unlocked by the Jade Sea Swordmaster skill (rank 11): weapon damage ×1.25, melee attack +10, melee defence +10 and missile block chance +25% for 25 seconds. 90-second cooldown, self only, unlimited uses"
       },
       "form": { "zh": "主动", "en": "Active" }
+    },
+    {
+      "k": {
+        "zh": "云帆号",
+        "en": "Cloud Sail"
+      },
+      "v": {
+        "zh": "召唤飞行旗舰参战。学习「万里长风」后可在 25 级花费 1 点习得，徒步和骑乘均可发动。",
+        "en": "Summons her flying flagship. Learn it at rank 25 for one skill point after learning The Long Wind. Usable on foot and on either mount."
+      },
+      "form": {
+        "zh": "主动 · 每战一次",
+        "en": "Active · once per battle"
+      }
     }
   ],
   "attrs": [
@@ -132,8 +146,8 @@
         "indent": 1,
         "label": { "zh": "个人专属线", "en": "Personal Line" },
         "sub": {
-          "zh": "起点「玉海剑圣」11 级解锁，附带主动技「玉海剑舞」；其后五格分别强化舰队嫡系、舰队远程兵种、尼朋武士、航海与战术部署，可各自点出，点出任意三格即可取「无冕之师」。「破浪之帅 → 万里长风」是 15 级开放的独立支线，不需要前面的节点。",
-          "en": "Jade Sea Swordmaster opens at rank 11 and brings the Jade Blade Dance ability. The five after it boost the fleet's core troops, its missile troops, Nipponese samurai, seafaring and battle deployment, in any order; any three open The Uncrowned Host. Wavebreaker into The Long Wind is a separate branch from rank 15 that needs nothing before it."
+          "zh": "起点「玉海剑圣」11 级解锁，附带主动技「玉海剑舞」；其后五格分别强化舰队嫡系、舰队远程兵种、尼朋武士、航海与战术部署，可各自点出，点出任意三格即可取「无冕之师」。「破浪之帅 → 万里长风」是 15 级开放的独立支线，不需要前面的节点。学完「万里长风」且达到 25 级后，可学习「云帆号」。",
+          "en": "Jade Sea Swordmaster opens at rank 11 and brings the Jade Blade Dance ability. The five after it boost the fleet's core troops, its missile troops, Nipponese samurai, seafaring and battle deployment, in any order; any three open The Uncrowned Host. Wavebreaker into The Long Wind is a separate branch from rank 15 that needs nothing before it. Once she learns The Long Wind and reaches rank 25, she can learn Cloud Sail."
         }
       },
       {

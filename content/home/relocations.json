@@ -35,8 +35,8 @@
           "en": "Skarbrand the Exiled"
         },
         "dest": {
-          "zh": "浮世（尼朋）",
-          "en": "Ukiyo (Nippon)"
+          "zh": "海門（尼朋）",
+          "en": "Kaimon (Nippon)"
         }
       },
       {
@@ -55,8 +55,8 @@
           "en": "N'Kari"
         },
         "dest": {
-          "zh": "月落之塔（艾利提斯失落群岛）",
-          "en": "Tower of the Setting Moon (Lost Isles of Elithis)"
+          "zh": "星沉之塔（艾利提斯失落群岛）",
+          "en": "Tower of the Fallen Stars (Lost Isles of Elithis)"
         }
       },
       {
@@ -86,7 +86,7 @@
         },
         "dest": {
           "zh": "立天险峰（黄陆）",
-          "en": "Mount Haneulja (Noleu Highlands)"
+          "en": "Mount Haneulbong (Noleu Highlands)"
         }
       }
     ]

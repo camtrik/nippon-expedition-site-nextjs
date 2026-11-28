@@ -1,0 +1,197 @@
+{
+  "slug": "cloud-sail",
+  "unit": "cth_npex_yunfan_summon",
+  "group": "fleet",
+  "kind": "ranged",
+  "summonOnly": true,
+  "role": {
+    "zh": "五级飞行旗舰 · 战场召唤",
+    "en": "Tier 5 flying flagship · Battle summons"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "飞行炮舰",
+        "en": "Flying artillery ship"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "船首装有沧溟奔流主炮。六门副炮包括两门沧溟骤雨、两门震旦巨炮和两门雷霆烈焰重炮。",
+        "en": "A bow-mounted Abyssal Torrent main gun, with six auxiliary guns in total: two Abyssal Cloudburst guns, two Cathayan Grand Cannons, and two Thunderous Flame Cannons."
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "召唤条件",
+        "en": "Summoning requirements"
+      },
+      "v": {
+        "zh": "沈长风习得「万里长风」且达到 25 级后，可花费 1 点学习「云帆号」。",
+        "en": "After learning The Long Wind and reaching rank 25, Shen Changfeng can spend one skill point to learn Cloud Sail."
+      }
+    },
+    {
+      "k": {
+        "zh": "战场使用",
+        "en": "Battle use"
+      },
+      "v": {
+        "zh": "开战 120 秒后可指定地面位置召舰，每场一次。5 秒后到场，支援 3 分钟后升空离场。",
+        "en": "Once per battle, target a spot on the ground after 120 seconds. The ship arrives 5 seconds later, provides 3 minutes of support and flies away."
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour"
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "飞行速度",
+        "en": "Flight speed"
+      },
+      "stat": "speed_fly"
+    },
+    {
+      "k": {
+        "zh": "单舰生命值",
+        "en": "Ship health"
+      },
+      "stat": "hp"
+    },
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack"
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "近战武器威力（基础／破甲）",
+        "en": "Melee damage (base / AP)"
+      },
+      "stat": "melee_damage"
+    },
+    {
+      "k": {
+        "zh": "远程武器威力（基础／破甲）",
+        "en": "Missile damage (base / AP)"
+      },
+      "stat": "missile_damage",
+      "n": {
+        "zh": "船首主炮单发",
+        "en": "One shell from the bow gun"
+      }
+    },
+    {
+      "k": {
+        "zh": "射程",
+        "en": "Range"
+      },
+      "stat": "range",
+      "n": {
+        "zh": "船首主炮",
+        "en": "Bow gun"
+      }
+    },
+    {
+      "k": {
+        "zh": "弹药",
+        "en": "Ammunition"
+      },
+      "stat": "ammo",
+      "n": {
+        "zh": "主炮弹药量，副炮共用独立弹池。",
+        "en": "Main-gun ammunition. The auxiliary guns share a separate pool."
+      }
+    },
+    {
+      "k": {
+        "zh": "基础装填时间",
+        "en": "Base reload time"
+      },
+      "stat": "reload",
+      "n": {
+        "zh": "船首主炮",
+        "en": "Bow gun"
+      }
+    },
+    {
+      "k": {
+        "zh": "远程抗性",
+        "en": "Missile resistance"
+      },
+      "stat": "resist_missile"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "可飞行",
+        "en": "Flying"
+      },
+      "desc": {
+        "zh": "可越过地形和地面部队。",
+        "en": "Can cross terrain and ground troops from the air."
+      }
+    },
+    {
+      "name": {
+        "zh": "破甲远程杀伤",
+        "en": "Armour-Piercing Missiles"
+      },
+      "desc": {
+        "zh": "船首主炮的伤害以破甲为主。",
+        "en": "Most of the bow gun’s damage is armour-piercing."
+      }
+    }
+  ],
+  "attrsExtra": [
+    {
+      "name": {
+        "zh": "可攻击空中目标",
+        "en": "Anti-air Fire"
+      },
+      "desc": {
+        "zh": "主炮与副炮均可攻击空中目标。",
+        "en": "Both the bow and auxiliary guns can fire at airborne targets."
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_yunfan_summon_return": {
+      "zh": "支援结束后停止射击并升空返航。",
+      "en": "Ceases fire after close air support and climbs away."
+    }
+  }
+}

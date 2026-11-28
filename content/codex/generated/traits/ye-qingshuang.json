@@ -1,0 +1,39 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/skills 里藏起来的第 6 行生成。",
+  "kind": "fixed",
+  "subjects": [
+    "ye-qingshuang"
+  ],
+  "nodes": [
+    {
+      "key": "cth_npex_yqs_skill_jiandao_zongshi",
+      "name": {
+        "zh": "剑道宗师",
+        "en": "Master of the Sword"
+      },
+      "desc": {
+        "zh": "只要她亲自指点几句剑路，整营兵卒的身手便截然不同。",
+        "en": "A few words of guidance from her on the way of the sword can transform the swordsmanship of an entire camp."
+      },
+      "levels": [
+        {
+          "level": 1,
+          "lines": [
+            {
+              "zh": "新募部队等级：近战步兵部队+2（英雄所在军队）",
+              "en": "Recruit rank: +2 for melee infantry units (Hero's army)"
+            },
+            {
+              "zh": "本地招募时间：黎山弟子部队-1回合（至少1回合）（英雄所在军队）",
+              "en": "Local recruitment duration: -1 turn for Disciples of Mount Li units (minimum 1) (Hero's army)"
+            }
+          ]
+        }
+      ],
+      "icon": "cth_npex_yqs_skill_jiandao_zongshi.png",
+      "reuse": false,
+      "unlock": null,
+      "hub": null
+    }
+  ]
+}

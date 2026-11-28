@@ -108,6 +108,13 @@
               "zh": "潮風陆行船",
               "en": "Shiokaze Land Ship"
             }
+          },
+          {
+            "slug": "cloud-sail",
+            "name": {
+              "zh": "云帆号",
+              "en": "Cloud Sail"
+            }
           }
         ]
       },
@@ -214,6 +221,28 @@
             "name": {
               "zh": "国崩巨鬼",
               "en": "Kunikuzushi Oni"
+            }
+          }
+        ]
+      },
+      {
+        "name": {
+          "zh": "黎山",
+          "en": "Mount Li"
+        },
+        "items": [
+          {
+            "slug": "lishan-single-sword",
+            "name": {
+              "zh": "黎山弟子（单剑）",
+              "en": "Disciples of Mount Li (Swords)"
+            }
+          },
+          {
+            "slug": "lishan-dual-swords",
+            "name": {
+              "zh": "黎山弟子（双剑）",
+              "en": "Disciples of Mount Li (Dual Swords)"
             }
           }
         ]

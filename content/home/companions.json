@@ -159,6 +159,31 @@
             "en": "Clear Seas"
           }
         ]
+      },
+      {
+        "slug": "ye-qingshuang",
+        "name": {
+          "zh": "「雪墨剑仙」叶清霜",
+          "en": "Ye Qingshuang, the Sword Immortal of Snow and Ink"
+        },
+        "chapters": [
+          {
+            "zh": "瘴海清霜",
+            "en": "Frost over the Miasma"
+          },
+          {
+            "zh": "黎山旧影",
+            "en": "Shadows of Mount Li"
+          },
+          {
+            "zh": "剑意如初",
+            "en": "The Sword Remembers"
+          },
+          {
+            "zh": "斩妄除秽",
+            "en": "Sever the Root of Corruption"
+          }
+        ]
       }
     ],
     "numerals": {
@@ -185,8 +210,8 @@
         "en": "**Renown**: spend it in the panel to buy the units you have unlocked"
       },
       {
-        "zh": "**章节任务链**：五条独立任务链。完成任务以推进羁绊等级",
-        "en": "**Chapter quest lines**: five separate chains. Complete them to raise the bond tier"
+        "zh": "**章节任务链**：六条独立任务链。完成任务以推进羁绊等级",
+        "en": "**Chapter quest lines**: six separate chains. Complete them to raise the bond tier"
       }
     ]
   }

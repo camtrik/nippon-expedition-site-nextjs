@@ -123,8 +123,8 @@
             "en": "Flow State"
           },
           "desc": {
-            "zh": "剑至化境，心与刃合。自身的破甲武器威力提升，『玉海剑舞』与『舷侧齐射』的冷却时间缩短。",
-            "en": "When the blade becomes second nature, mind and edge move as one. Increases his own armour-piercing weapon damage and shortens the cooldowns of Jade Blade Dance and Broadside."
+            "zh": "剑至化境，心与刃合。",
+            "en": "When the blade becomes second nature, mind and edge move as one."
           },
           "levels": [
             {
@@ -330,6 +330,35 @@
           "unlock": {
             "zh": "前置：破浪之帅",
             "en": "Requires Wavebreaker"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_shen_yunfan",
+          "name": {
+            "zh": "云帆号",
+            "en": "Cloud Sail"
+          },
+          "desc": {
+            "zh": "沈长风可以召唤她的旗舰，云帆号，加入战斗。这艘旗舰身经百战并不断改良，已是火药与魔法结合的典范之作。",
+            "en": "Shen Changfeng can summon her flagship, Cloud Sail, to join the battle. Seasoned by countless battles and continually refitted, the flagship stands as a masterpiece of gunpowder and magic."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：云帆号",
+                  "en": "Ability: Cloud Sail"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_shen_yunfan.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 25 解锁 · 前置：万里长风",
+            "en": "Unlocks at rank 25 · Requires The Long Wind"
           },
           "hub": null
         }

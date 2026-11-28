@@ -1,0 +1,67 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
+  "unit": "cth_npex_lishan_dual_swords",
+  "name": {
+    "zh": "黎山弟子（双剑）",
+    "en": "Disciples of Mount Li (Dual Swords)"
+  },
+  "desc": {
+    "zh": "双持利剑而战的黎山弟子，步法凌厉，招招致命。",
+    "en": "Disciples of Mount Li who fight with a blade in each hand, their footwork swift and every strike deadly."
+  },
+  "story": [
+    {
+      "zh": "能拜入雪墨剑仙门下的弟子往往本身就有极高的剑道天赋。在震旦东南部，只有在凡世道场取得不俗成就者，方能受人引荐前往黎山求艺。其中有人学成之后参军报国或是浪迹天涯，而更多的是留在剑仙左右继续隐世修行，追求剑道的更高境界。",
+      "en": "Those accepted as pupils of the Sword Immortal of Snow and Ink usually have a gift for the sword to begin with. In southeastern Cathay, only those who have distinguished themselves at a worldly sword school earn a recommendation to study on Mount Li. Some go on to serve in the army or wander the world. Most stay by the Sword Immortal's side in seclusion, training in pursuit of a higher mastery of the sword."
+    }
+  ],
+  "abilities": [
+    {
+      "key": "cth_npex_yqs_jianyi_linran",
+      "source": "npex",
+      "name": {
+        "zh": "剑意凛然",
+        "en": "Resolute Blade"
+      },
+      "desc": {
+        "zh": "心意与长剑相合，寒芒随念而至。",
+        "en": "Mind and blade move as one, and a glint of cold steel follows the thought."
+      },
+      "icon": "cth_npex_yqs_jianyi_linran.png"
+    },
+    {
+      "key": "cth_npex_yqs_shuangmo_duanfeng",
+      "source": "npex",
+      "name": {
+        "zh": "霜墨断锋",
+        "en": "Frost-Ink Severance"
+      },
+      "desc": {
+        "zh": "墨痕与霜华凌空交织，剑气过处无坚不摧。",
+        "en": "Ink and frost intertwine in midair. Nothing can withstand the sword qi that follows."
+      },
+      "icon": "cth_npex_yqs_shuangmo_duanfeng.png"
+    }
+  ],
+  "attrs": [],
+  "stats": {
+    "recruit_cost": 1550,
+    "upkeep_cost": 388,
+    "num_men": 32,
+    "melee_attack": 54,
+    "melee_defence": 49,
+    "charge_bonus": 40,
+    "leadership": 72,
+    "armour": 50,
+    "hp": 300,
+    "bonus_hp": 292,
+    "speed": 50,
+    "melee_damage": [
+      35,
+      45
+    ],
+    "melee_interval": 4,
+    "bonus_v_infantry": 15,
+    "resist_physical": 20
+  }
+}

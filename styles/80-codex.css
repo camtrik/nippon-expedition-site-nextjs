@@ -1030,6 +1030,15 @@
   color: var(--slate);
 }
 
+.bond-detail__chapter {
+  max-width: 32rem;
+  margin: 0.75rem 0;
+}
+
+.bond-detail__chapter figcaption {
+  margin-top: 0.4rem;
+}
+
 .bond-detail__rewards {
   --dot-size: 14px;
   --dot-pad-y: 3px;

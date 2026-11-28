@@ -17,6 +17,7 @@
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
         "units/akatsuki-shu-katana.json",
+        "units/lishan-dual-swords.json",
         "units/teppo-samurai.json"
       ]
     },
@@ -83,6 +84,8 @@
         "units/jinjing-riders.json",
         "units/kunikuzushi-oni.json",
         "units/leviathan.json",
+        "units/lishan-dual-swords.json",
+        "units/lishan-single-sword.json",
         "units/matchlock-ashigaru.json",
         "units/shiokaze-land-ship.json",
         "units/tamed-cold-ones.json",
@@ -459,6 +462,28 @@
         "skills/ryuka.json"
       ]
     },
+    "cth_npex_ability_shen_yunfan": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "云帆号",
+        "en": "Cloud Sail"
+      },
+      "desc": {
+        "zh": "沈长风可以召唤她的旗舰，云帆号，加入战斗。这艘旗舰身经百战并不断改良，已是火药与魔法结合的典范之作。",
+        "en": "Shen Changfeng can summon her flagship, Cloud Sail, to join the battle. Seasoned by countless battles and continually refitted, the flagship stands as a masterpiece of gunpowder and magic."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_shen_yunfan.png",
+        "size": "72x72"
+      },
+      "referenced_by": [
+        "skills/shen-changfeng.json"
+      ]
+    },
     "cth_npex_ability_weapon_master": {
       "kind": "unit_ability",
       "source": "npex",
@@ -515,8 +540,8 @@
         "en": "Teppo Drill"
       },
       "desc": {
-        "zh": "装填、瞄准、击发，皆有法度。每秒回复弹药上限的5%。",
-        "en": "Loading, aiming, and firing all follow strict drill. Recovers 5% of maximum ammunition every second."
+        "zh": "装填、瞄准、击发，皆有法度。",
+        "en": "Loading, aiming, and firing all follow strict drill."
       },
       "icon": {
         "source": "npex",
@@ -664,14 +689,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -687,14 +706,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -829,14 +842,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -852,14 +859,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -1021,14 +1022,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -1044,14 +1039,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -2787,7 +2776,8 @@
         "skills/serena.json",
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -5383,8 +5373,8 @@
         "en": "Blood of the Oni"
       },
       "desc": {
-        "zh": "鬼族血脉在筋骨中奔涌不息。战斗中持续缓慢恢复自身生命值。",
-        "en": "The blood of the oni surges unceasing through his sinew and bone. Slowly and continuously restores his own health in battle."
+        "zh": "鬼族血脉在筋骨中奔涌不息。",
+        "en": "The blood of the oni surges unceasing through his sinew and bone."
       },
       "icon": {
         "source": "vanilla",
@@ -6191,12 +6181,12 @@
           "scope": "character_to_character_own",
           "value": 1.0,
           "text": {
-            "zh": "被动技能：『鬼族血脉』（每秒恢复0.1%生命值）",
-            "en": "Passive ability: \"Blood of the Oni\" (restores 0.1% health per second)"
+            "zh": "被动技能：『鬼族血脉』",
+            "en": "Passive ability: \"Blood of the Oni\""
           },
           "template": {
-            "zh": "被动技能：『鬼族血脉』（每秒恢复0.1%生命值）",
-            "en": "Passive ability: \"Blood of the Oni\" (restores 0.1% health per second)"
+            "zh": "被动技能：『鬼族血脉』",
+            "en": "Passive ability: \"Blood of the Oni\""
           },
           "priority": 300,
           "icon": {
@@ -6311,12 +6301,12 @@
           "scope": "character_to_character_own",
           "value": 1.0,
           "text": {
-            "zh": "被动技能：『鬼族血脉』（每秒恢复0.1%生命值）",
-            "en": "Passive ability: \"Blood of the Oni\" (restores 0.1% health per second)"
+            "zh": "被动技能：『鬼族血脉』",
+            "en": "Passive ability: \"Blood of the Oni\""
           },
           "template": {
-            "zh": "被动技能：『鬼族血脉』（每秒恢复0.1%生命值）",
-            "en": "Passive ability: \"Blood of the Oni\" (restores 0.1% health per second)"
+            "zh": "被动技能：『鬼族血脉』",
+            "en": "Passive ability: \"Blood of the Oni\""
           },
           "priority": 300,
           "icon": {
@@ -11551,8 +11541,8 @@
         "en": "Summon Divine Beast: Kirin"
       },
       "desc": {
-        "zh": "麒麟自云雾中降临。",
-        "en": "The Kirin descends from the clouds."
+        "zh": "踏云的瑞兽自镜中降临，独角贯雷。",
+        "en": "The cloud-treading divine beast descends from the mirror, its single horn charged with lightning."
       },
       "icon": {
         "source": "npex",
@@ -11574,8 +11564,8 @@
         "en": "Onmyo Miko"
       },
       "desc": {
-        "zh": "施法后 25 秒内，周身 55 米光环：敌军移动速度降低、护甲下降；友军（含自身）近战伤害与穿甲伤害提升。",
-        "en": "For 25 seconds after casting: within a 55 metre aura, enemy movement speed and armour are reduced; friendly units (including herself) gain increased melee damage and armour-piercing damage."
+        "zh": "铃声一响，阴阳随她流转。",
+        "en": "Her bell rings, and yin and yang flow with her."
       },
       "icon": {
         "source": "npex",
@@ -11743,8 +11733,8 @@
         "en": "Nipponese Miko"
       },
       "desc": {
-        "zh": "所属军队的全部神兽部队近战攻击、近战防御、武器威力与领导力提升。",
-        "en": "Increases melee attack, melee defence, weapon strength and leadership for all divine beast units in the army."
+        "zh": "在巫女的指引下前行",
+        "en": "Follow the miko's guidance"
       },
       "icon": {
         "source": "npex",
@@ -11863,8 +11853,8 @@
         "en": "Nipponese Miko"
       },
       "desc": {
-        "zh": "所属军队的全部神兽部队近战攻击、近战防御、武器威力与领导力提升。",
-        "en": "Increases melee attack, melee defence, weapon strength and leadership for all divine beast units in the army."
+        "zh": "在巫女的指引下前行",
+        "en": "Follow the miko's guidance"
       },
       "icon": {
         "source": "npex",
@@ -12239,8 +12229,8 @@
         "en": "Last of the Kagamiyama"
       },
       "desc": {
-        "zh": "镜山神社最后一位传人的基础能力：魔法之风法力储量提升，法术失误几率降低，并解锁被动技能\"生命绽放\"。",
-        "en": "The base ability of the last heir of the Kagamiyama shrine: increased Winds of Magic power reserves, reduced miscast chance, and unlocks the passive ability \"Life Bloom\"."
+        "zh": "镜山神社的最后一位巫女仍以自己的方式守护着神社",
+        "en": "The last miko of Kagamiyama Shrine still guards it in her own way"
       },
       "icon": {
         "source": "npex",
@@ -14096,14 +14086,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -14119,14 +14103,8 @@
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,
-          "text": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
-          "template": {
-            "zh": null,
-            "en": "(HIDDEN) Stance"
-          },
+          "text": null,
+          "template": null,
           "priority": 0,
           "icon": {
             "source": "vanilla",
@@ -14456,8 +14434,8 @@
         "en": "Flow State"
       },
       "desc": {
-        "zh": "剑至化境，心与刃合。自身的破甲武器威力提升，『玉海剑舞』与『舷侧齐射』的冷却时间缩短。",
-        "en": "When the blade becomes second nature, mind and edge move as one. Increases his own armour-piercing weapon damage and shortens the cooldowns of Jade Blade Dance and Broadside."
+        "zh": "剑至化境，心与刃合。",
+        "en": "When the blade becomes second nature, mind and edge move as one."
       },
       "icon": {
         "source": "npex",
@@ -15125,6 +15103,59 @@
       ],
       "effects": []
     },
+    "cth_npex_skill_shen_yunfan": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "云帆号",
+        "en": "Cloud Sail"
+      },
+      "desc": {
+        "zh": "沈长风可以召唤她的旗舰，云帆号，加入战斗。这艘旗舰身经百战并不断改良，已是火药与魔法结合的典范之作。",
+        "en": "Shen Changfeng can summon her flagship, Cloud Sail, to join the battle. Seasoned by countless battles and continually refitted, the flagship stands as a masterpiece of gunpowder and magic."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_shen_yunfan.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 24
+      },
+      "referenced_by": [
+        "skills/shen-changfeng.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_effect_ability_enable_shen_yunfan",
+          "effect_source": "npex",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能：云帆号",
+            "en": "Ability: Cloud Sail"
+          },
+          "template": {
+            "zh": "技能：云帆号",
+            "en": "Ability: Cloud Sail"
+          },
+          "priority": 300,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ],
+      "unlocks_abilities": [
+        "cth_npex_ability_shen_yunfan"
+      ]
+    },
     "cth_npex_skill_tachibana_ability_shiden": {
       "kind": "unit_ability",
       "source": "npex",
@@ -15164,7 +15195,8 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "desc_missing_reason": "loc 里没有该 key",
       "effects": [
@@ -17726,6 +17758,942 @@
         "skills/yin-ling.json"
       ]
     },
+    "cth_npex_yqs_jianyi_linran": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "剑意凛然",
+        "en": "Resolute Blade"
+      },
+      "desc": {
+        "zh": "心意与长剑相合，寒芒随念而至。",
+        "en": "Mind and blade move as one, and a glint of cold steel follows the thought."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_jianyi_linran.png",
+        "size": "38x38"
+      },
+      "referenced_by": [
+        "units/lishan-dual-swords.json"
+      ]
+    },
+    "cth_npex_yqs_jiefeng_huzhen": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "截锋护阵",
+        "en": "Guard the Line"
+      },
+      "desc": {
+        "zh": "剑仙平时不喜近旁人，但在战场上却往往率先挡在士兵面前。",
+        "en": "The Sword Immortal usually keeps her distance. In battle, she is often the first to stand between the soldiers and the enemy."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_jiefeng_huzhen.png",
+        "size": "72x72"
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ]
+    },
+    "cth_npex_yqs_ningshuang_yishi": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "凝霜抑势",
+        "en": "Frostbind"
+      },
+      "desc": {
+        "zh": "敛息压剑，一缕寒意循锋落向敌阵，如霜雪封住其势。",
+        "en": "She quiets her breath and lowers her sword. A thread of cold follows the edge into the enemy ranks, checking their advance like ice and snow."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_ningshuang_yishi.png",
+        "size": "59x59"
+      },
+      "referenced_by": [
+        "units/lishan-single-sword.json"
+      ]
+    },
+    "cth_npex_yqs_qingsha_juechen": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "轻纱绝尘",
+        "en": "Dustless Veil"
+      },
+      "desc": {
+        "zh": "衣袂拂过尘泥而不染，踏风而行之际，身形如云雾般飘渺难测。",
+        "en": "Her robes brush the mud and come away clean. Riding the wind, her form is as elusive as mist."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_qingsha_juechen.png",
+        "size": "38x38"
+      },
+      "referenced_by": [
+        "units/lishan-single-sword.json"
+      ]
+    },
+    "cth_npex_yqs_shuangmo_duanfeng": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "霜墨断锋",
+        "en": "Frost-Ink Severance"
+      },
+      "desc": {
+        "zh": "墨痕与霜华凌空交织，剑气过处无坚不摧。",
+        "en": "Ink and frost intertwine in midair. Nothing can withstand the sword qi that follows."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_shuangmo_duanfeng.png",
+        "size": "59x59"
+      },
+      "referenced_by": [
+        "units/lishan-dual-swords.json"
+      ]
+    },
+    "cth_npex_yqs_skill_jiandao_zongshi": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "剑道宗师",
+        "en": "Master of the Sword"
+      },
+      "desc": {
+        "zh": "只要她亲自指点几句剑路，整营兵卒的身手便截然不同。",
+        "en": "A few words of guidance from her on the way of the sword can transform the swordsmanship of an entire camp."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_jiandao_zongshi.png",
+        "size": "24x24"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_recruit_rank_melee_infantry",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 2.0,
+          "text": {
+            "zh": "新募部队等级：近战步兵部队+2\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Recruit rank: +2 for melee infantry units\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "新募部队等级：近战步兵部队%+n",
+            "en": "Recruit rank: %+n for melee infantry units"
+          },
+          "priority": 120,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/experience.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_recruit_time_lishan",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": -1.0,
+          "text": {
+            "zh": "本地招募时间：黎山弟子部队-1回合（至少1回合）\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Local recruitment duration: -1 turn for Disciples of Mount Li units (minimum 1)\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "本地招募时间：黎山弟子部队%+n回合（至少1回合）",
+            "en": "Local recruitment duration: %+n turn for Disciples of Mount Li units (minimum 1)"
+          },
+          "priority": 130,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/turns.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
+    "cth_npex_yqs_skill_jianxin_rushui": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "剑心如水",
+        "en": "Stillwater Swordheart"
+      },
+      "desc": {
+        "zh": "心神如止水般澄明，生死皆不足以乱其心志。",
+        "en": "Her mind is as clear as still water. Even life and death cannot disturb her resolve."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/campaign ui/skills/character_defence.png",
+        "size": "72x72",
+        "origin": "ui/campaign ui/skills",
+        "from": "game ui pack"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 11
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "wh_main_effect_character_stat_melee_defence",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 5.0,
+          "text": {
+            "zh": "近战防御：+5",
+            "en": "Melee defence: +5"
+          },
+          "template": {
+            "zh": "近战防御：%+n",
+            "en": "Melee defence: %+n"
+          },
+          "priority": 150,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/defence_character.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "wh_main_effect_character_stat_physical_resistance",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 10.0,
+          "text": {
+            "zh": "物理抗性：10%",
+            "en": "Physical resistance: 10%"
+          },
+          "template": {
+            "zh": "物理抗性：%n%",
+            "en": "Physical resistance: %n%"
+          },
+          "priority": 280,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/resistance_physical.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "wh_main_effect_attribute_enable_unbreakable",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "解锁属性：永不战败",
+            "en": "Attribute: Unbreakable"
+          },
+          "template": {
+            "zh": "解锁属性：永不战败",
+            "en": "Attribute: Unbreakable"
+          },
+          "priority": 320,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/attribute_unbreakable.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
+    "cth_npex_yqs_skill_jiefeng_huzhen": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "截锋护阵",
+        "en": "Guard the Line"
+      },
+      "desc": {
+        "zh": "剑仙平时不喜近旁人，但在战场上却往往率先挡在士兵面前。",
+        "en": "The Sword Immortal usually keeps her distance. In battle, she is often the first to stand between the soldiers and the enemy."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_jiefeng_huzhen.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "wh_main_effect_character_stat_weapon_splash_power_mult",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 50.0,
+          "text": {
+            "zh": "溅射击飞力度：+50%",
+            "en": "Splash attack power: +50%"
+          },
+          "template": {
+            "zh": "溅射击飞力度：%+n%",
+            "en": "Splash attack power: %+n%"
+          },
+          "priority": 55,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/weapon_damage_character.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_enable_jiefeng_huzhen",
+          "effect_source": "npex",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "被动技能：『截锋护阵』",
+            "en": "Passive ability: \"Guard the Line\""
+          },
+          "template": {
+            "zh": "被动技能：『截锋护阵』",
+            "en": "Passive ability: \"Guard the Line\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ],
+      "unlocks_abilities": [
+        "cth_npex_yqs_jiefeng_huzhen"
+      ]
+    },
+    "cth_npex_yqs_skill_lishan_chuanjian": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "黎山剑脉",
+        "en": "Sword Lineage of Mount Li"
+      },
+      "desc": {
+        "zh": "黎山一脉的剑路与轻盈身法在各种流派中独树一帜。",
+        "en": "The sword forms and light footwork of Mount Li set its disciples apart from all other schools."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_lishan_jianmai.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_melee_attack_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 4.0,
+          "text": {
+            "zh": "近战攻击：+4（黎山弟子）\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Melee attack: +4 for Disciples of Mount Li\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "近战攻击：%+n（黎山弟子）",
+            "en": "Melee attack: %+n for Disciples of Mount Li"
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/melee.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_melee_defence_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 4.0,
+          "text": {
+            "zh": "近战防御：+4（黎山弟子）\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Melee defence: +4 for Disciples of Mount Li\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "近战防御：%+n（黎山弟子）",
+            "en": "Melee defence: %+n for Disciples of Mount Li"
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/defence.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_unit_damage_resistance_missile_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 10.0,
+          "text": {
+            "zh": "远程抗性：+10%（黎山弟子）\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Missile resistance: +10% for Disciples of Mount Li\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "远程抗性：%+n%（黎山弟子）",
+            "en": "Missile resistance: %+n% for Disciples of Mount Li"
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/resistance_missile.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
+    "cth_npex_yqs_skill_lishan_jianyin": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "黎山剑印",
+        "en": "Sword Seal of Mount Li"
+      },
+      "desc": {
+        "zh": "宗门代代相传的铜印，印柄作长剑入鞘之形。",
+        "en": "A bronze seal handed down through generations of the school. Its handle is shaped like a sheathed sword."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/campaign ui/skills/character_defence.png",
+        "size": "72x72",
+        "origin": "ui/campaign ui/skills",
+        "from": "game ui pack"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 9
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": []
+    },
+    "cth_npex_yqs_skill_tongmen_hezhen": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "同门合阵",
+        "en": "Disciples in Formation"
+      },
+      "desc": {
+        "zh": "同门弟子彼此熟悉路数。在战场上也能分担身旁的刀剑之险。",
+        "en": "Fellow disciples know each other's moves. On the battlefield, they share the danger of blades falling upon those beside them."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_tongmen_hezhen.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_dual_grant",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 1.0,
+          "text": {
+            "zh": "先锋部署（黎山弟子：单剑与双剑）\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Vanguard Deployment for Disciples of Mount Li (Swords and Dual Swords)\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "先锋部署（黎山弟子：单剑与双剑）",
+            "en": "Vanguard Deployment for Disciples of Mount Li (Swords and Dual Swords)"
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_single_grant",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 1.0,
+          "text": {
+            "zh": "捍卫者（黎山弟子：单剑与双剑）\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Guardian for Disciples of Mount Li (Swords and Dual Swords)\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "捍卫者（黎山弟子：单剑与双剑）",
+            "en": "Guardian for Disciples of Mount Li (Swords and Dual Swords)"
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
+    "cth_npex_yqs_skill_wanjian_qingxiao": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "万剑倾霄",
+        "en": "Myriad Swords From Heaven"
+      },
+      "desc": {
+        "zh": "漫天灵气凝作飞剑悬于云端，随即如骤雨般倾泻而下。",
+        "en": "The spiritual power that fills the sky gathers into blades that hang among the clouds, then pour down like a sudden rainstorm."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_wanjian_qingxiao.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 6
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_enable_wanjian_qingxiao",
+          "effect_source": "npex",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能：『万剑倾霄』",
+            "en": "Ability: \"Myriad Swords From Heaven\""
+          },
+          "template": {
+            "zh": "技能：『万剑倾霄』",
+            "en": "Ability: \"Myriad Swords From Heaven\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ],
+      "unlocks_abilities": [
+        "cth_npex_yqs_wanjian_qingxiao"
+      ]
+    },
+    "cth_npex_yqs_skill_xiehui_buqin": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "邪秽不侵",
+        "en": "Untouched by Corruption"
+      },
+      "desc": {
+        "zh": "修剑亦修心，世间诸般浊气与阴寒邪术皆难近其身。",
+        "en": "To master the sword is also to master the mind. Corruption and baleful sorcery can scarcely touch her."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_xiehui_buqin.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "wh_main_effect_character_stat_ward_save",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 5.0,
+          "text": {
+            "zh": "特殊保护：+5%",
+            "en": "Ward save: +5%"
+          },
+          "template": {
+            "zh": "特殊保护：%+n%",
+            "en": "Ward save: %+n%"
+          },
+          "priority": 100,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "wh3_dlc20_effect_attribute_immune_to_contact_stat_effects",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "解锁属性：免疫接触效果",
+            "en": "Attribute: Immune to Contact Effects"
+          },
+          "template": {
+            "zh": "解锁属性：免疫接触效果",
+            "en": "Attribute: Immune to Contact Effects"
+          },
+          "priority": 320,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/attribute_contact_immunity.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
+    "cth_npex_yqs_skill_xuemo_feishuang": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "雪墨飞霜",
+        "en": "Flight of Ink and Frost"
+      },
+      "desc": {
+        "zh": "凌空起势之际，雪墨飞剑循环列阵，准备贯穿所指之敌。",
+        "en": "As she takes her stance in midair, blades of ink and frost circle into formation, ready to pierce the foe she points to."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_xuemo_feishuang.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 9
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_enable_xuemo_feishuang",
+          "effect_source": "npex",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能：『雪墨飞霜』",
+            "en": "Ability: \"Flight of Ink and Frost\""
+          },
+          "template": {
+            "zh": "技能：『雪墨飞霜』",
+            "en": "Ability: \"Flight of Ink and Frost\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ],
+      "unlocks_abilities": [
+        "cth_npex_yqs_xuemo_feishuang"
+      ]
+    },
+    "cth_npex_yqs_skill_yujian_huixi": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "御剑回息",
+        "en": "Breath of the Sword"
+      },
+      "desc": {
+        "zh": "只要心息不乱，漫天剑影便不会轻易停歇。",
+        "en": "As long as her breath and mind stay steady, the blades that fill the sky will scarcely relent."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_yujian_huixi.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_wanjian_qingxiao_recharge_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": -25.0,
+          "text": {
+            "zh": "冷却速率：『万剑倾霄』-25%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Cooldown: -25% to \"Myriad Swords From Heaven\"\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "冷却速率：『万剑倾霄』%+n%",
+            "en": "Cooldown: %+n% to \"Myriad Swords From Heaven\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/magic_cooldown_character.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_wanjian_qingxiao_uses_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能可用次数：『万剑倾霄』+1\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Ability number of uses: +1 for \"Myriad Swords From Heaven\"\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "技能可用次数：『万剑倾霄』%+n",
+            "en": "Ability number of uses: %+n for \"Myriad Swords From Heaven\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_xuemo_feishuang_recharge_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": -25.0,
+          "text": {
+            "zh": "冷却速率：『雪墨飞霜』-25%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Cooldown: -25% to \"Flight of Ink and Frost\"\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "冷却速率：『雪墨飞霜』%+n%",
+            "en": "Cooldown: %+n% to \"Flight of Ink and Frost\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/magic_cooldown_character.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "cth_npex_yqs_xuemo_feishuang_uses_mod",
+          "effect_source": "npex",
+          "scope": "agent_to_parent_army_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能可用次数：『雪墨飞霜』+1\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Ability number of uses: +1 for \"Flight of Ink and Frost\"\\n([[img:icon_hero]][[/img]]Hero's army)"
+          },
+          "template": {
+            "zh": "技能可用次数：『雪墨飞霜』%+n",
+            "en": "Ability number of uses: %+n for \"Flight of Ink and Frost\""
+          },
+          "priority": 310,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
+    "cth_npex_yqs_skill_zhaoxue": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "照雪",
+        "en": "Snowglint"
+      },
+      "desc": {
+        "zh": "叶清霜伴身多年的佩剑，据说曾以黎山的寒气淬火而成。",
+        "en": "Ye Qingshuang's sword of many years is said to have been quenched in the chill of Mount Li."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/campaign ui/skills/character_defence.png",
+        "size": "72x72",
+        "origin": "ui/campaign ui/skills",
+        "from": "game ui pack"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 6
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ],
+      "effects": []
+    },
+    "cth_npex_yqs_wanjian_qingxiao": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "万剑倾霄",
+        "en": "Myriad Swords From Heaven"
+      },
+      "desc": {
+        "zh": "漫天灵气凝作飞剑悬于云端，随即如骤雨般倾泻而下。",
+        "en": "The spiritual power that fills the sky gathers into blades that hang among the clouds, then pour down like a sudden rainstorm."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_wanjian_qingxiao.png",
+        "size": "72x72"
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ]
+    },
+    "cth_npex_yqs_xuemo_feishuang": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "雪墨飞霜",
+        "en": "Flight of Ink and Frost"
+      },
+      "desc": {
+        "zh": "凌空起势之际，雪墨飞剑循环列阵，准备贯穿所指之敌。",
+        "en": "As she takes her stance in midair, blades of ink and frost circle into formation, ready to pierce the foe she points to."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_xuemo_feishuang.png",
+        "size": "72x72"
+      },
+      "referenced_by": [
+        "skills/ye-qingshuang.json"
+      ]
+    },
+    "cth_npex_yunfan_summon_return": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "脱离接触！",
+        "en": "Disengage!"
+      },
+      "desc": {
+        "zh": "在提供近距空中支援后，云帆号会脱离战场。",
+        "en": "After providing close air support, Cloud Sail leaves the battlefield."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh_main_character_passive_evasion.png",
+        "size": "38x38",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/cloud-sail.json"
+      ]
+    },
     "decent_melee": {
       "kind": "unit_bullet_point",
       "source": "vanilla",
@@ -17760,6 +18728,25 @@
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
         "units/hatamoto-raijin.json"
+      ]
+    },
+    "dodge": {
+      "kind": "unit_bullet_point",
+      "source": "vanilla",
+      "name": {
+        "zh": "灵巧闪避",
+        "en": "Dodge"
+      },
+      "desc": {
+        "zh": "该部队敏捷度极高，可以轻松闪避剑刃与投掷武器；然而众所周知的是，当面对魔法武器时它可就没那么幸运了",
+        "en": "This highly dexterous unit dodges blades and missiles with ease; its luck is known to run out quickly when facing magical weapons, however."
+      },
+      "icon": null,
+      "has_icon": false,
+      "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
+      "referenced_by": [
+        "units/lishan-dual-swords.json",
+        "units/lishan-single-sword.json"
       ]
     },
     "expendable": {
@@ -17951,6 +18938,8 @@
         "units/jade-sea-sailors.json",
         "units/jinjing-riders.json",
         "units/kunikuzushi-oni.json",
+        "units/lishan-dual-swords.json",
+        "units/lishan-single-sword.json",
         "units/matchlock-ashigaru.json",
         "units/shiokaze-armed-company.json",
         "units/shiokaze-hand-cannons.json",
@@ -18022,6 +19011,24 @@
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
         "units/akatsuki-shu-bow.json"
+      ]
+    },
+    "melee_expert": {
+      "kind": "unit_bullet_point",
+      "source": "vanilla",
+      "name": {
+        "zh": "近战专家",
+        "en": "Melee Expert"
+      },
+      "desc": {
+        "zh": "拥有近战专家属性的部队可以拥有极高的[[img:icon_melee_attack]][[/img]]近战攻击或[[img:icon_melee_defence]][[/img]]近战防御，或者两者均有。一些部队也会拥有诸如[[img:ui/battle ui/ability_icons/charge_defense.png]][[/img]]抵御冲锋之类的强力近战技能。请善加利用他们来对付其他的那些强力近战部队。当对抗它时，记得抢在他们陷入近战前干掉他们",
+        "en": "Melee Experts might have a very strong [[img:icon_melee_attack]][[/img]]melee attack or [[img:icon_melee_defence]][[/img]]melee defence, or high values in both. Some also have melee-focused skills like [[img:ui/battle ui/ability_icons/charge_defense.png]][[/img]]Charge Defence. Use them to counter other strong melee units. When facing them, it is best to take them out before they can enter melee."
+      },
+      "icon": null,
+      "has_icon": false,
+      "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
+      "referenced_by": [
+        "units/lishan-single-sword.json"
       ]
     },
     "mounted_fire_move": {
@@ -18497,6 +19504,7 @@
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
         "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -20380,7 +21388,8 @@
       },
       "referenced_by": [
         "skills/ibuki.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -20589,7 +21598,8 @@
         "skills/miko.json",
         "skills/sayo.json",
         "skills/serena.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -20693,7 +21703,8 @@
       },
       "referenced_by": [
         "skills/ibuki.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -21004,7 +22015,8 @@
       },
       "referenced_by": [
         "skills/ibuki.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -21626,7 +22638,8 @@
         "3": 9
       },
       "referenced_by": [
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -22114,7 +23127,8 @@
         "skills/miko.json",
         "skills/sayo.json",
         "skills/serena.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -22613,7 +23627,8 @@
         "skills/ibuki.json",
         "skills/ryuka.json",
         "skills/samurai-taisho-black.json",
-        "skills/samurai-taisho.json"
+        "skills/samurai-taisho.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -24341,10 +25356,7 @@
       "kind": "character_skill",
       "source": "vanilla",
       "pack": "wh3_dlc27",
-      "name": {
-        "zh": null,
-        "en": "Actions [HIDDEN]"
-      },
+      "name": null,
       "desc": null,
       "icon": {
         "source": "vanilla",
@@ -25198,10 +26210,7 @@
       "kind": "character_skill",
       "source": "vanilla",
       "pack": "wh3_dlc27",
-      "name": {
-        "zh": null,
-        "en": "[HIDDEN] Mathlann's Spite"
-      },
+      "name": null,
       "desc": {
         "zh": "海神之怒使幻影咸雾充斥肺腑，这般滋味正是他的军锋艾斯林当年险些遭遇的宿命",
         "en": "The Sea God's wrath fills your lungs with phantom brine, a taste of the fate that nearly claimed his Herald, Aislinn."
@@ -25843,14 +26852,8 @@
       "kind": "character_skill",
       "source": "vanilla",
       "pack": "wh3_main",
-      "name": {
-        "zh": null,
-        "en": "Agent action success modifer"
-      },
-      "desc": {
-        "zh": null,
-        "en": "Hidden skill that scales action success/defence chance"
-      },
+      "name": null,
+      "desc": null,
       "icon": {
         "source": "vanilla",
         "file": "icons/campaign ui/skills/mount_hellsteed.png",
@@ -25873,8 +26876,10 @@
         "skills/sayo-lord.json",
         "skills/sayo.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
+      "desc_missing_reason": "原版该技能无 localised_description（法术解锁类节点，游戏显示的是所解锁法术的说明）",
       "effects": [
         {
           "level": 1,
@@ -27778,9 +28783,12 @@
         "3": 49
       },
       "referenced_by": [
+        "skills/ibuki.json",
         "skills/miko.json",
         "skills/sayo.json",
-        "skills/serena.json"
+        "skills/serena.json",
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -27883,9 +28891,14 @@
         "skills/admiral-01.json",
         "skills/admiral-02.json",
         "skills/admiral-03.json",
+        "skills/ibuki-lord.json",
         "skills/ryuka.json",
         "skills/samurai-taisho-black.json",
         "skills/samurai-taisho.json",
+        "skills/sayo-lord.json",
+        "skills/serena-lord.json",
+        "skills/shen-changfeng.json",
+        "skills/tachibana-naotora-lord.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -28122,6 +29135,7 @@
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
         "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -28188,6 +29202,7 @@
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
         "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -33528,6 +34543,7 @@
       },
       "referenced_by": [
         "units/abyssal-grand-cannon.json",
+        "units/cloud-sail.json",
         "units/jade-sea-fleet-gunners.json",
         "units/tide-guard.json"
       ]
@@ -33556,6 +34572,30 @@
         "units/jade-sea-sailors.json"
       ]
     },
+    "wh3_main_unit_passive_eye_of_the_dragon": {
+      "kind": "unit_ability",
+      "source": "vanilla",
+      "pack": "wh3_main",
+      "ability_type": "passive",
+      "name": {
+        "zh": "龙之眼",
+        "en": "Eye of the Dragon"
+      },
+      "desc": {
+        "zh": "登高方可望远，如龙翔于震旦九天",
+        "en": "The higher you go, the further you can see, like the Dragons in flight above Cathay's harmonious landscape."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh3_main_unit_passive_eye_of_the_dragon.png",
+        "size": "38x38",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/cloud-sail.json"
+      ]
+    },
     "wh3_main_unit_passive_single_entity": {
       "kind": "unit_ability",
       "source": "vanilla",
@@ -33577,6 +34617,7 @@
         "from": "game ui pack"
       },
       "referenced_by": [
+        "units/cloud-sail.json",
         "units/leviathan.json",
         "units/misaki-crow.json",
         "units/pelagic-wyrm.json",
@@ -33930,6 +34971,7 @@
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
         "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -33981,7 +35023,8 @@
       "level_ranks": null,
       "referenced_by": [
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -34080,7 +35123,8 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -34235,7 +35279,8 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -34340,6 +35385,7 @@
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
         "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -34396,7 +35442,8 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -34651,7 +35698,8 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -34750,7 +35798,8 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -35662,7 +36711,8 @@
       "level_ranks": null,
       "referenced_by": [
         "skills/tachibana-naotora-lord.json",
-        "skills/tachibana-naotora.json"
+        "skills/tachibana-naotora.json",
+        "skills/ye-qingshuang.json"
       ],
       "effects": [
         {
@@ -36937,6 +37987,7 @@
       },
       "referenced_by": [
         "units/abyssal-grand-cannon.json",
+        "units/cloud-sail.json",
         "units/jade-sea-fleet-gunners.json",
         "units/tide-guard.json"
       ]

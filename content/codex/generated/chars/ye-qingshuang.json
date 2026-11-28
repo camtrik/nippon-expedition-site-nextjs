@@ -1,0 +1,14 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 按 content/codex/chars 里的 unit 从 data/vanilla/unit-texts.json（loc 原文）生成。",
+  "unit": "cth_npex_ye_qingshuang",
+  "desc": {
+    "zh": "隐居在黎山的剑道宗师，「雪墨剑仙」之名流传甚广。",
+    "en": "A swordmaster who lives in seclusion on Mount Li, widely known as the Sword Immortal of Snow and Ink."
+  },
+  "story": [
+    {
+      "zh": "在震旦东南部百姓眼中，叶清霜是传说中的隐世仙人，也是高不可攀、令人敬畏的剑道宗师。她久居云雾深处，不涉朝堂政务，唯潜心修剑，偶择良才授艺。其剑道融寒霜灵气与御剑之法于一体，出手无半分冗余，挥锋间剑气如泼墨凝霜、万剑成阵。世人鲜少见过她的真容，只知妖邪犯境之时，偶有白衣身影现身除秽，过处只留霜寒墨影。",
+      "en": "To the people of southeastern Cathay, Ye Qingshuang is a reclusive immortal of legend and a swordmaster who inspires awe from afar. She dwells deep among the clouds, taking no part in court affairs and devoting herself to the sword, though she sometimes takes a gifted pupil. She brings the power of frost to the art of guiding blades through the air. There is no wasted motion in her swordplay. At a stroke, sword qi gathers like ink freezing to frost, and a myriad blades take formation. Few have seen her face. All they know is that when fiends cross the border, a figure in white sometimes appears to purge them, leaving only bitter frost and traces of ink."
+    }
+  ]
+}

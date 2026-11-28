@@ -1,0 +1,224 @@
+{
+  "slug": "lishan-single-sword",
+  "unit": "cth_npex_lishan_single_sword",
+  "group": "lishan",
+  "kind": "melee",
+  "role": {
+    "zh": "四级精锐步兵 · 正面接战与守线",
+    "en": "Tier 4 elite infantry · front-line defence"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "近战步兵",
+        "en": "Melee infantry"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "单手剑（魔法攻击）",
+        "en": "Single sword (magical attacks)"
+      }
+    },
+    {
+      "k": {
+        "zh": "护甲与盾牌",
+        "en": "Armour and shield"
+      },
+      "v": {
+        "zh": "轻甲，无盾",
+        "en": "Light armour, unshielded"
+      }
+    },
+    {
+      "k": {
+        "zh": "训练等级",
+        "en": "Training"
+      },
+      "v": {
+        "zh": "训练有素",
+        "en": "Trained"
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "招募来源",
+        "en": "Recruited from"
+      },
+      "v": {
+        "zh": "亲卫营 IV、V，黎寺藏锋观，神天兵营或天兵府库。也可花费 5 名望在远征同伴面板购买。",
+        "en": "Tier IV or V Admiral’s Guard buildings, Sanctuary of the Hidden Blade in Li Si, or tier IV or V Celestial Barracks. Also available from the Expedition Companions panel for 5 Renown."
+      }
+    },
+    {
+      "k": {
+        "zh": "解锁条件",
+        "en": "Unlocked by"
+      },
+      "v": {
+        "zh": "叶清霜入队后开放建筑招募。同伴购买在完成第二章「黎山旧影」。",
+        "en": "Building recruitment opens when Ye Qingshuang joins. Companion recruitment opens after Chapter II, Shadows of Mount Li."
+      }
+    },
+    {
+      "k": {
+        "zh": "招募时间",
+        "en": "Recruitment time"
+      },
+      "v": {
+        "zh": "本地建筑招募 2 回合。叶清霜随军时，「剑道宗师」将其缩短至 1 回合。",
+        "en": "Local recruitment takes two turns, reduced to one by Swordmaster when Ye Qingshuang is embedded in the army."
+      }
+    },
+    {
+      "k": {
+        "zh": "同伴征召容量",
+        "en": "Companion pool capacity"
+      },
+      "v": {
+        "zh": "初始 1 队，最终 5 队。",
+        "en": "One unit initially, rising to 5."
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack"
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "武器威力（基础／破甲）",
+        "en": "Weapon strength (base / AP)"
+      },
+      "stat": "melee_damage"
+    },
+    {
+      "k": {
+        "zh": "冲锋加成",
+        "en": "Charge bonus"
+      },
+      "stat": "charge_bonus"
+    },
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour"
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "速度",
+        "en": "Speed"
+      },
+      "stat": "speed"
+    },
+    {
+      "k": {
+        "zh": "单模型生命值",
+        "en": "Health per entity"
+      },
+      "stat": "hp",
+      "n": {
+        "zh": "部队总生命值 {hp_total}",
+        "en": "Total unit health {hp_total}"
+      }
+    },
+    {
+      "k": {
+        "zh": "人数",
+        "en": "Unit size"
+      },
+      "stat": "num_men"
+    },
+    {
+      "k": {
+        "zh": "物理抗性",
+        "en": "Physical resistance"
+      },
+      "stat": "resist_physical"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "近战专家",
+        "en": "Melee Expert"
+      },
+      "desc": {
+        "zh": "擅长守住正面战线。",
+        "en": "Excels at holding the front line."
+      }
+    },
+    {
+      "name": {
+        "zh": "破甲杀伤",
+        "en": "Armour-Piercing"
+      },
+      "desc": {
+        "zh": "武器伤害以破甲为主。",
+        "en": "Most weapon damage is armour-piercing."
+      }
+    },
+    {
+      "name": {
+        "zh": "灵巧闪避",
+        "en": "Dodge"
+      },
+      "desc": {
+        "zh": "拥有基础物理抗性。",
+        "en": "Has innate physical resistance."
+      }
+    }
+  ],
+  "attrsExtra": [
+    {
+      "name": {
+        "zh": "于森林中隐蔽",
+        "en": "Hide (Forest)"
+      },
+      "desc": {
+        "zh": "在森林中隐藏，敌军靠近时可被发现。",
+        "en": "Concealed in forests until an enemy comes close."
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_yqs_qingsha_juechen": {
+      "zh": "未陷入近战时，远程抗性 +15%、移动速度 +5%，每秒回复最大生命值的 0.05%。",
+      "en": "While out of melee: +15 percentage points of missile resistance, +5% speed and recovery of 0.05% maximum health per second."
+    },
+    "cth_npex_yqs_ningshuang_yishi": {
+      "zh": "20 秒内使 100 米内的一支敌军近战攻击与防御 −12、护甲 −20、移动速度 −15%。每战 2 次，冷却 45 秒。",
+      "en": "For 20 seconds, one enemy unit within 100 m suffers −12 melee attack and defence, −20 armour and −15% speed. Two uses per battle, 45-second cooldown."
+    }
+  }
+}

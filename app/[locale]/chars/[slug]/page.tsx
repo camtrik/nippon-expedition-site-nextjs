@@ -10,7 +10,7 @@ import type { StaticImageData } from 'next/image'
 import { notFound } from 'next/navigation'
 
 import { altName, epithetText } from '@/components/CodexIndex'
-import { loadCard, loadFull, SkillIcon } from '@/components/art'
+import { loadCard, loadFull, SceneImage, SkillIcon } from '@/components/art'
 import { Link } from '@/i18n/navigation'
 import { allChars, charBySlug, type Char } from '@/lib/content/codex'
 import type { Bi, GenNodeData, GenTraitsData } from '@/lib/content/schema'
@@ -227,6 +227,15 @@ function CharDetail({ c, looks }: { c: Char; looks: Look[] }) {
                   <div>
                     <p className="bond-detail__name">{pick(tier.name, locale)}</p>
                     <p className="bond-detail__desc">{pick(tier.desc, locale)}</p>
+                    {tier.chapter && (
+                      <figure className="bond-detail__chapter">
+                        <SceneImage slug={tier.chapter.art} alt={pick(tier.chapter.title, locale)} sizes="(max-width: 700px) 100vw, 512px" />
+                        <figcaption>
+                          <strong>{pick(tier.chapter.title, locale)}</strong>
+                          <p className="bond-detail__desc">{pick(tier.chapter.objective, locale)}</p>
+                        </figcaption>
+                      </figure>
+                    )}
                     {tier.rewards.length > 0 && (
                       <ul className="dots bond-detail__rewards">
                         {tier.rewards.map((r, j) => (

@@ -47,7 +47,7 @@ export default function ChangelogPage() {
 
               {latestReleased && (
                 <p className="stamp log-stamp">
-                  {t('latest')} <strong>v{latestReleased.version}</strong> · <strong>{latestReleased.date}</strong>
+                  {t('logLatestPublished')} <strong>v{latestReleased.version}</strong> · <strong>{latestReleased.date}</strong>
                 </p>
               )}
             </div>
@@ -85,7 +85,7 @@ function MainRelease({ entry, latest }: { entry: MainEntry; latest: boolean }) {
     <article className={latest ? 'release release--latest' : 'release'}>
       <div className="release__head">
         <span className="release__version">v{entry.version}</span>
-        {entry.date && <span className="release__date">{entry.date}</span>}
+        <span className="release__date">{entry.date ?? t('logUnreleased')}</span>
         <span className="release__badges">
           <span className={`type-badge type-badge--${entry.type}`}>{t(`types.${entry.type}`)}</span>
           <TagPills tags={entry.tags} />

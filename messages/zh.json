@@ -32,6 +32,8 @@
   "logViewsLabel": "显示哪些更新记录",
   "logMain": "本体",
   "logSubmod": "子 mod",
+  "logLatestPublished": "工坊最新版本",
+  "logUnreleased": "未发布",
   "types": {
     "release": "版本发布",
     "content": "内容更新",

@@ -7,8 +7,8 @@
     "items": [
       {
         "body": {
-          "zh": "足轻与武士建筑链、铁炮锻造建筑链、神社建筑链，以及 7 座尼朋专属地标（含海門「枪术道场／骑兵训练场」、御神木「晓行之里」、既知倶島「栖兽崖／海兽渊」等）。",
-          "en": "Ashigaru and Samurai chains, matchlock forge chain, shrine chain, and 7 unique Nippon landmarks—including Kaimon's Yari Dojo / Cavalry Training Grounds, the Dawnbreakers' Haven at the Sacred Tree, and Kichikujima's Beast Cliffs / Abyss of Sea Beasts."
+          "zh": "足轻与武士建筑链、铁炮锻造建筑链、神社建筑链，以及尼朋地标。叶清霜入队后，黎寺的三级地标「藏锋观」和对应震旦军营可招募两种黎山弟子。",
+          "en": "Ashigaru and samurai chains, the matchlock forge, the shrine chain, and Nippon’s landmarks. Once Ye Qingshuang joins, the tier III Sanctuary of the Hidden Blade at Li Si and relevant Cathayan barracks can recruit both Mount Li disciple units."
         },
         "name": {
           "zh": "陆地建筑与地标",
@@ -17,8 +17,8 @@
       },
       {
         "body": {
-          "zh": "提督旗舰自带精简游牧建筑树（水师船舱、舰队火炮、船上马厩、新增禁卫专属的「亲卫营」，以及殷翎旗舰独有的海兽建筑链「万兽舱」）；同伴入队后其麾下兵种直接并入旗舰对应军营招募。",
-          "en": "Each flagship carries a streamlined horde building tree—Naval Barracks, Naval Cannons, Shipboard Stables, the new Admiral's Guard chain for elite guards, and Yin Ling's exclusive Menagerie Hold chain for sea monsters—with companion units integrating directly into the corresponding flagship chains."
+          "zh": "旗舰上设有水师船舱、舰队火炮、船上马厩和亲卫营。殷翎旗舰另有万兽舱。叶清霜入队后，四、五级亲卫营可招募两种黎山弟子。",
+          "en": "Flagships carry Naval Barracks, Naval Cannons, Shipboard Stables and Admiral’s Guard buildings. Yin Ling’s ship adds the Menagerie Hold. Once Ye Qingshuang joins, tier IV and V Admiral’s Guard buildings can recruit both Mount Li disciple units."
         },
         "name": {
           "zh": "旗舰游牧建筑",

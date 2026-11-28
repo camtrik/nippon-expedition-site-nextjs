@@ -55,6 +55,9 @@ UNITS = {
     "tamed-cold-ones": "tamed_cold_one/tamed_cold_one_full.png",
     "pelagic-wyrm": "ocean_wyrm/ocean_wyrm_full.png",
     "leviathan": "leviathan/leviathan_full.png",
+    "cloud-sail": "yunfan/portraits_codex_20261128/reroll_b/card_04_full.png",
+    "lishan-single-sword": "lishan_disciples/cards_codex_20261127b/single_sword_full.png",
+    "lishan-dual-swords": "lishan_disciples/cards_codex_20261127b/dual_swords_full.png",
     "yari-samurai": "yari_samurai/yari_samurai_full.png",
     "yari-cavalry": "yari_cavalry/yari_cavalry_full.png",
     "teppo-samurai": "teppo_samurai/teppo_samurai_full.png",
@@ -82,6 +85,7 @@ CHARS = {
     "serena": "serena/serena_full.png",
     "ibuki": "ibuki/ibuki_full.png",
     "ibuki-yokai": "ibuki/ibuki_yokai_full.png",
+    "ye-qingshuang": "jianxian/jianxian_full.png",
     "samurai-taisho-01": "samurai_daisho/samurai_taisho_01_full.png",
     "samurai-taisho-02": "samurai_daisho/samurai_taisho_02_full.png",
     "samurai-taisho-03": "samurai_daisho/samurai_taisho_03_full.png",
@@ -99,6 +103,10 @@ SCENES = {
     "serena": "serena/scenes/serena_completion.png",
     "naotora": "tachibana_naotora/scenes/naotora_quest_ch1_one_exchange.png",
     "ibuki": "ibuki/scenes/ibuki_quest_ch1_dawn_oath.png",
+    "ye-qingshuang": "jianxian/scenes/jianxian_quest_ch1_miasma_frost_closeup.png",
+    "ye-qingshuang-chapter-2": "jianxian/scenes/jianxian_quest_ch2_night_cliff.png",
+    "ye-qingshuang-chapter-3": "chronicle_panel_colour/ye_qingshuang_scene3.png",
+    "ye-qingshuang-chapter-4": "jianxian/scenes/jianxian_quest_ch4_back_to_back.png",
 }
 
 # 直接取现役 loading 运行图，避免概念图候选编号与实际游戏版本不一致。

@@ -24,8 +24,8 @@
         "en": "Teppo Drill"
       },
       "desc": {
-        "zh": "装填、瞄准、击发，皆有法度。每秒回复弹药上限的5%。",
-        "en": "Loading, aiming, and firing all follow strict drill. Recovers 5% of maximum ammunition every second."
+        "zh": "装填、瞄准、击发，皆有法度。",
+        "en": "Loading, aiming, and firing all follow strict drill."
       },
       "icon": "cth_npex_passive_teppo_drill.png"
     },

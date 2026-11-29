@@ -13,6 +13,7 @@ import { altName, epithetText } from '@/components/CodexIndex'
 import { loadCard, loadFull, SceneImage, SkillIcon } from '@/components/art'
 import { Link } from '@/i18n/navigation'
 import { allChars, charBySlug, type Char } from '@/lib/content/codex'
+import { companions } from '@/lib/content/home'
 import type { Bi, GenNodeData, GenTraitsData } from '@/lib/content/schema'
 import { pick } from '@/lib/i18n'
 import { buildMetadata } from '@/lib/metadata'
@@ -53,6 +54,7 @@ const NUMERALS = { zh: ['壹', '贰', '叁', '肆'], en: ['I', 'II', 'III', 'IV'
 function CharDetail({ c, looks }: { c: Char; looks: Look[] }) {
   const locale = useLocale()
   const t = useTranslations()
+  const chapters = companions.items.find((entry) => entry.slug === c.slug)?.chapters
   const back = (
     <Link className="detail__back" href="/codex/chars">
       ← {t('tabChars')}
@@ -221,31 +223,34 @@ function CharDetail({ c, looks }: { c: Char; looks: Look[] }) {
           <section className="bond-detail" id="bond">
             <h2 className="eyebrow eyebrow--rule">{t('detail.secBond')}</h2>
             <ol className="bond-detail__tiers">
-              {c.companion.tiers.map((tier, i) => (
-                <li key={i}>
-                  <span className="bond-detail__num">{NUMERALS[locale][i]}</span>
-                  <div>
-                    <p className="bond-detail__name">{pick(tier.name, locale)}</p>
-                    <p className="bond-detail__desc">{pick(tier.desc, locale)}</p>
-                    {tier.chapter && (
-                      <figure className="bond-detail__chapter">
-                        <SceneImage slug={tier.chapter.art} alt={pick(tier.chapter.title, locale)} sizes="(max-width: 700px) 100vw, 512px" />
-                        <figcaption>
-                          <strong>{pick(tier.chapter.title, locale)}</strong>
-                          <p className="bond-detail__desc">{pick(tier.chapter.objective, locale)}</p>
-                        </figcaption>
-                      </figure>
-                    )}
-                    {tier.rewards.length > 0 && (
-                      <ul className="dots bond-detail__rewards">
-                        {tier.rewards.map((r, j) => (
-                          <li key={j}>{pick(r, locale)}</li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
-                </li>
-              ))}
+              {c.companion.tiers.map((tier, i) => {
+                const chapter = chapters?.[i]
+                return (
+                  <li key={i}>
+                    <span className="bond-detail__num">{NUMERALS[locale][i]}</span>
+                    <div>
+                      <p className="bond-detail__name">{pick(tier.name, locale)}</p>
+                      <p className="bond-detail__desc">{pick(tier.desc, locale)}</p>
+                      {chapter && (
+                        <figure className="bond-detail__chapter">
+                          <SceneImage slug={chapter.art} alt="" sizes="(max-width: 700px) 100vw, 512px" />
+                          <figcaption>
+                            <strong>{pick(chapter.title, locale)}</strong>
+                            {chapter.objective && <p className="bond-detail__desc">{pick(chapter.objective, locale)}</p>}
+                          </figcaption>
+                        </figure>
+                      )}
+                      {tier.rewards.length > 0 && (
+                        <ul className="dots bond-detail__rewards">
+                          {tier.rewards.map((r, j) => (
+                            <li key={j}>{pick(r, locale)}</li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  </li>
+                )
+              })}
             </ol>
             {c.companion.effects.length > 0 && (
               <>

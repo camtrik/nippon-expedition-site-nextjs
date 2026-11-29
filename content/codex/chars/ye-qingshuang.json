@@ -7,7 +7,7 @@
   },
   "epithet": {
     "zh": "雪墨剑仙",
-    "en": "Sword Immortal of Snow and Ink"
+    "en": "Snow-and-Ink Sword Immortal"
   },
   "rankLabel": {
     "zh": "传奇英雄 · 近战战士",
@@ -349,18 +349,7 @@
             "zh": "解锁在岸上与舰上招募黎山弟子",
             "en": "Unlocks recruitment of Disciples of Mount Li on land and at sea"
           }
-        ],
-        "chapter": {
-          "title": {
-            "zh": "瘴海清霜",
-            "en": "Frost over the Miasma"
-          },
-          "objective": {
-            "zh": "在远征同伴面板召集叶清霜。",
-            "en": "Muster Ye Qingshuang from the Expedition Companions panel."
-          },
-          "art": "ye-qingshuang"
-        }
+        ]
       },
       {
         "name": {
@@ -380,18 +369,7 @@
             "zh": "「斩秽」提升至「信任」",
             "en": "\"Bane of Corruption\" advances to \"Trusted\""
           }
-        ],
-        "chapter": {
-          "title": {
-            "zh": "黎山旧影",
-            "en": "Shadows of Mount Li"
-          },
-          "objective": {
-            "zh": "击败色孽、纳垢或混沌勇士的军队，共 3 次。",
-            "en": "Defeat three armies belonging to Slaanesh, Nurgle or the Warriors of Chaos."
-          },
-          "art": "ye-qingshuang-chapter-2"
-        }
+        ]
       },
       {
         "name": {
@@ -419,18 +397,7 @@
             "zh": "赠送 1 队黎山弟子（单剑）至同伴池",
             "en": "Add one unit of Disciples of Mount Li (Swords) to the companion pool"
           }
-        ],
-        "chapter": {
-          "title": {
-            "zh": "剑意如初",
-            "en": "The Sword Remembers"
-          },
-          "objective": {
-            "zh": "沈长风与叶清霜在战斗中合计击杀 1,500 名敌人。",
-            "en": "Kill a combined 1,500 enemies in battle with Shen Changfeng and Ye Qingshuang."
-          },
-          "art": "ye-qingshuang-chapter-3"
-        }
+        ]
       },
       {
         "name": {
@@ -462,18 +429,7 @@
             "zh": "赠送 1 队黎山弟子（双剑）至同伴池",
             "en": "Add one unit of Disciples of Mount Li (Dual Swords) to the companion pool"
           }
-        ],
-        "chapter": {
-          "title": {
-            "zh": "斩妄除秽",
-            "en": "Sever the Root of Corruption"
-          },
-          "objective": {
-            "zh": "消灭「折磨者」派系。",
-            "en": "Destroy the Tormentors faction."
-          },
-          "art": "ye-qingshuang-chapter-4"
-        }
+        ]
       }
     ],
     "effects": [

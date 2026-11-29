@@ -43,20 +43,32 @@
         },
         "chapters": [
           {
-            "zh": "一合",
-            "en": "A Single Exchange"
+            "title": {
+              "zh": "一合",
+              "en": "A Single Exchange"
+            },
+            "art": "naotora-chapter-1"
           },
           {
-            "zh": "鬼面大人",
-            "en": "Lady Oni-Mask"
+            "title": {
+              "zh": "鬼面大人",
+              "en": "Lady Oni-Mask"
+            },
+            "art": "naotora-chapter-2"
           },
           {
-            "zh": "引雷之峰",
-            "en": "Thunder-Drawing Peak"
+            "title": {
+              "zh": "引雷之峰",
+              "en": "Thunder-Drawing Peak"
+            },
+            "art": "naotora-chapter-3"
           },
           {
-            "zh": "雷神之女",
-            "en": "Daughter of Raijin"
+            "title": {
+              "zh": "雷神之女",
+              "en": "Daughter of Raijin"
+            },
+            "art": "naotora-chapter-4"
           }
         ]
       },
@@ -68,20 +80,32 @@
         },
         "chapters": [
           {
-            "zh": "废社之铃",
-            "en": "The Bell in the Ruined Shrine"
+            "title": {
+              "zh": "废社之铃",
+              "en": "The Bell in the Ruined Shrine"
+            },
+            "art": "sayo-chapter-1"
           },
           {
-            "zh": "末代巫女",
-            "en": "The Last Miko"
+            "title": {
+              "zh": "末代巫女",
+              "en": "The Last Miko"
+            },
+            "art": "sayo-chapter-2"
           },
           {
-            "zh": "神兽宫",
-            "en": "The Sanctum of the Divine Beast"
+            "title": {
+              "zh": "神兽宫",
+              "en": "The Sanctum of the Divine Beast"
+            },
+            "art": "sayo-chapter-3"
           },
           {
-            "zh": "大社之下",
-            "en": "Beneath the Great Shrine"
+            "title": {
+              "zh": "大社之下",
+              "en": "Beneath the Great Shrine"
+            },
+            "art": "sayo-chapter-4"
           }
         ]
       },
@@ -93,20 +117,32 @@
         },
         "chapters": [
           {
-            "zh": "半张面具",
-            "en": "Half a Mask"
+            "title": {
+              "zh": "半张面具",
+              "en": "Half a Mask"
+            },
+            "art": "serena-chapter-1"
           },
           {
-            "zh": "邪見阴影",
-            "en": "The Shadow of Jakken"
+            "title": {
+              "zh": "邪見阴影",
+              "en": "The Shadow of Jakken"
+            },
+            "art": "serena-chapter-2"
           },
           {
-            "zh": "星月罗盘",
-            "en": "The Star Compass"
+            "title": {
+              "zh": "星月罗盘",
+              "en": "The Star Compass"
+            },
+            "art": "serena-chapter-3"
           },
           {
-            "zh": "望舒·瑟兰娜·顾",
-            "en": "Wangshu Serena Gu"
+            "title": {
+              "zh": "望舒·瑟兰娜·顾",
+              "en": "Wangshu Serena Gu"
+            },
+            "art": "serena-chapter-4"
           }
         ]
       },
@@ -118,20 +154,32 @@
         },
         "chapters": [
           {
-            "zh": "破晓之誓",
-            "en": "Oath of the Dawn"
+            "title": {
+              "zh": "破晓之誓",
+              "en": "Oath of the Dawn"
+            },
+            "art": "ibuki-chapter-1"
           },
           {
-            "zh": "行客之志",
-            "en": "A Wanderer's Resolve"
+            "title": {
+              "zh": "行客之志",
+              "en": "A Wanderer's Resolve"
+            },
+            "art": "ibuki-chapter-2"
           },
           {
-            "zh": "野太刀『无名』",
-            "en": "The Nameless Odachi"
+            "title": {
+              "zh": "野太刀『无名』",
+              "en": "The Nameless Odachi"
+            },
+            "art": "ibuki-chapter-3"
           },
           {
-            "zh": "破晓之刃",
-            "en": "Blade of the Dawn"
+            "title": {
+              "zh": "破晓之刃",
+              "en": "Blade of the Dawn"
+            },
+            "art": "ibuki-chapter-4"
           }
         ]
       },
@@ -143,20 +191,32 @@
         },
         "chapters": [
           {
-            "zh": "武士刀与转轮铳",
-            "en": "Katana and Revolver"
+            "title": {
+              "zh": "武士刀与转轮铳",
+              "en": "Katana and Revolver"
+            },
+            "art": "ryuka-chapter-1"
           },
           {
-            "zh": "归航之塔",
-            "en": "Tower of Homecoming"
+            "title": {
+              "zh": "归航之塔",
+              "en": "Tower of Homecoming"
+            },
+            "art": "ryuka-chapter-2"
           },
           {
-            "zh": "故港旧梦",
-            "en": "Dreams of the Old Harbour"
+            "title": {
+              "zh": "故港旧梦",
+              "en": "Dreams of the Old Harbour"
+            },
+            "art": "ryuka-chapter-3"
           },
           {
-            "zh": "大洋风清",
-            "en": "Clear Seas"
+            "title": {
+              "zh": "大洋风清",
+              "en": "Clear Seas"
+            },
+            "art": "ryuka-chapter-4"
           }
         ]
       },
@@ -164,24 +224,52 @@
         "slug": "ye-qingshuang",
         "name": {
           "zh": "「雪墨剑仙」叶清霜",
-          "en": "Ye Qingshuang, the Sword Immortal of Snow and Ink"
+          "en": "Ye Qingshuang, the Snow-and-Ink Sword Immortal"
         },
         "chapters": [
           {
-            "zh": "瘴海清霜",
-            "en": "Frost over the Miasma"
+            "title": {
+              "zh": "瘴海清霜",
+              "en": "Frost over the Miasma"
+            },
+            "objective": {
+              "zh": "在远征同伴面板召集叶清霜。",
+              "en": "Muster Ye Qingshuang from the Expedition Companions panel."
+            },
+            "art": "ye-qingshuang"
           },
           {
-            "zh": "黎山旧影",
-            "en": "Shadows of Mount Li"
+            "title": {
+              "zh": "黎山旧影",
+              "en": "Shadows of Mount Li"
+            },
+            "objective": {
+              "zh": "击败色孽、纳垢或混沌勇士的军队，共 3 次。",
+              "en": "Defeat three armies belonging to Slaanesh, Nurgle or the Warriors of Chaos."
+            },
+            "art": "ye-qingshuang-chapter-2"
           },
           {
-            "zh": "剑意如初",
-            "en": "The Sword Remembers"
+            "title": {
+              "zh": "剑意如初",
+              "en": "The Sword Remembers"
+            },
+            "objective": {
+              "zh": "沈长风与叶清霜在战斗中合计击杀 1,500 名敌人。",
+              "en": "Kill a combined 1,500 enemies in battle with Shen Changfeng and Ye Qingshuang."
+            },
+            "art": "ye-qingshuang-chapter-3"
           },
           {
-            "zh": "斩妄除秽",
-            "en": "Sever the Root of Corruption"
+            "title": {
+              "zh": "斩妄除秽",
+              "en": "Sever the Root of Corruption"
+            },
+            "objective": {
+              "zh": "消灭「折磨者」派系。",
+              "en": "Destroy the Tormentors faction."
+            },
+            "art": "ye-qingshuang-chapter-4"
           }
         ]
       }

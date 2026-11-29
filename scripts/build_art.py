@@ -14,7 +14,7 @@ mod 那边重画了兵牌 / 立绘之后重跑一次，产物入库。
     assets/units/full/<slug>.webp       兵种页大图 640 宽，不撕边
     assets/chars/<key>.webp             人物卡 240×520，撕边
     assets/chars/full/<key>.webp        人物页大图 640 宽，12:26，不撕边（同兵种页）
-    assets/scenes/<slug>.jpg            同伴横幅 800×450
+    assets/scenes/<slug>.jpg            同伴横幅与图鉴章节插画 800×450
     assets/site/poster-1800.webp        背景故事页头图
     assets/site/harbour-{1800,1100}.webp 首页封面，与游戏当前 loading 图同步
 
@@ -96,7 +96,14 @@ CHARS = {
     "fleet-admiral-03": "admiral/old/yuchao_portraits_codex_20261030/card_b_aligned_full.png",
 }
 
-# 同伴横幅：除瑟兰娜使用完成事件的 panel 扩展图外，统一使用各自第一章正本。
+# 首页横幅沿用原图。图鉴使用游戏「纪事画卷」的彩色章节插画。
+CHRONICLE_SLUGS = {
+    "ryuka": "ryuka",
+    "sayo": "sayo",
+    "serena": "serena",
+    "naotora": "tachibana_naotora",
+    "ibuki": "ibuki",
+}
 SCENES = {
     "ryuka": "ryu/scenes/ryuka_quest_ch1_katana_and_revolver.png",
     "sayo": "sayo/scenes/sayo_quest_ch1_shrine_bell.png",
@@ -107,6 +114,11 @@ SCENES = {
     "ye-qingshuang-chapter-2": "jianxian/scenes/jianxian_quest_ch2_night_cliff.png",
     "ye-qingshuang-chapter-3": "chronicle_panel_colour/ye_qingshuang_scene3.png",
     "ye-qingshuang-chapter-4": "jianxian/scenes/jianxian_quest_ch4_back_to_back.png",
+    **{
+        f"{slug}-chapter-{chapter}": f"chronicle_panel_colour/{source}_scene{chapter}.png"
+        for slug, source in CHRONICLE_SLUGS.items()
+        for chapter in range(1, 5)
+    },
 }
 
 # 直接取现役 loading 运行图，避免概念图候选编号与实际游戏版本不一致。

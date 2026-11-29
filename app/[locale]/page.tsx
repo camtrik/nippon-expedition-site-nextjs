@@ -296,7 +296,7 @@ function Companions() {
               {c.chapters.map((ch, i) => (
                 <li key={i}>
                   <span className="chapters__num">{numerals[i] ?? String(i + 1)}</span>
-                  <span>{pick(ch, locale)}</span>
+                  <span>{pick(ch.title, locale)}</span>
                 </li>
               ))}
             </ol>

@@ -61,7 +61,11 @@ export const Companions = obj({
   tiers_label: Bilingual,
   tiers: z.array(Bilingual),
   chapters_label: Bilingual,
-  items: z.array(obj({ slug: z.string(), name: Bilingual, chapters: z.array(Bilingual) })),
+  items: z.array(obj({
+    slug: z.string(),
+    name: Bilingual,
+    chapters: z.array(obj({ title: Bilingual, art: z.string(), objective: Bilingual.optional() })).length(4),
+  })),
   // ⚠️ 全站唯一一处「双语里包数组」——章节序号中文用壹贰叁肆、英文用 I II III IV。
   numerals: z.object({ zh: z.array(z.string()), en: z.array(z.string()) }),
   notes: z.array(Bilingual),
@@ -304,12 +308,7 @@ export const CodexChar = obj({
       都照 loc（cth_npex_companions）原文；effects 是同伴特性本身的数值（设计书「同伴特性」） */
   companion: obj({
     trait: Bilingual,
-    tiers: z.array(obj({
-      name: Bilingual,
-      desc: Bilingual,
-      rewards: z.array(Bilingual),
-      chapter: obj({ title: Bilingual, objective: Bilingual, art: z.string() }).optional(),
-    })).length(4),
+    tiers: z.array(obj({ name: Bilingual, desc: Bilingual, rewards: z.array(Bilingual) })).length(4),
     effects: z.array(KV),
   }).optional(),
 })

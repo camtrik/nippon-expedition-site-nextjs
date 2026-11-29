@@ -1,6 +1,8 @@
 // 单独校验 content/ 和 messages/ 的形状，不用等整个 next build。
 // 构建时的护栏是 loader 本身——页面 await 它，schema 不过就构建失败；这个脚本只是快一点。
 import { execFileSync } from 'node:child_process'
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 
 import { allChars, allUnits } from '../lib/content/codex'
 import { compatPage } from '../lib/content/compat-page'
@@ -43,6 +45,20 @@ sweep(lore, 'lore')
 sweep(compatPage, 'compat')
 for (const u of allUnits) sweep(u, `codex/units/${u.slug}`)
 for (const c of allChars) sweep(c, `codex/chars/${c.slug}`)
+
+for (const c of allChars.filter((entry) => entry.companion)) {
+  if (!companions.items.some((entry) => entry.slug === c.slug)) problems.push(`codex/chars/${c.slug}: 缺少同伴章节`)
+}
+for (const c of companions.items) {
+  if (!allChars.some((entry) => entry.slug === c.slug && entry.companion)) problems.push(`home/companions: ${c.slug} 缺少图鉴羁绊`)
+  if (new Set(c.chapters.map((chapter) => chapter.art)).size !== c.chapters.length) {
+    problems.push(`home/companions/${c.slug}: 章节插画重复`)
+  }
+  for (const chapter of c.chapters) {
+    const art = `assets/scenes/${chapter.art}.jpg`
+    if (!existsSync(join(process.cwd(), art))) problems.push(`home/companions/${c.slug}: 缺少 ${art}`)
+  }
+}
 
 // 图鉴：手写内容对不对得上 data/vanilla 与 assets/，生成物是不是最新
 problems.push(...checkCodex())

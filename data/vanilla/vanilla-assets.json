@@ -17952,11 +17952,9 @@
         "en": "Her mind is as clear as still water. Even life and death cannot disturb her resolve."
       },
       "icon": {
-        "source": "vanilla",
-        "file": "icons/campaign ui/skills/character_defence.png",
-        "size": "72x72",
-        "origin": "ui/campaign ui/skills",
-        "from": "game ui pack"
+        "source": "npex",
+        "file": "icons/npex/cth_npex_yqs_jianxin_rushui.png",
+        "size": "72x72"
       },
       "unlocked_at_rank": "0",
       "level_ranks": {
@@ -18495,7 +18493,7 @@
       },
       "icon": {
         "source": "npex",
-        "file": "icons/npex/cth_npex_yqs_yujian_huixi.png",
+        "file": "icons/npex/cth_npex_yqs_wanjian_qingxiao.png",
         "size": "72x72"
       },
       "unlocked_at_rank": "0",

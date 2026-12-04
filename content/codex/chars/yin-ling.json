@@ -47,8 +47,8 @@
         "en": "Recruited from"
       },
       "v": {
-        "zh": "水师府延揽后进入领主招募池（玉海舰队唯一传奇领主）",
-        "en": "Recruited via Jade Sea Admiralty into the lord pool (unique Legendary Lord)"
+        "zh": "通过水师府招募，进入领主招募池时为 10 级（玉海舰队唯一传奇领主）",
+        "en": "Enters the lord pool at rank 10 when recruited through the Jade Sea Admiralty (unique Legendary Lord)"
       }
     },
     {
@@ -57,7 +57,7 @@
         "en": "Unlocked by"
       },
       "v": {
-        "zh": "有 1 个空闲主要港口，已延揽先登／驭潮／炮令中任意两位，并建成海兽渊（二级）",
+        "zh": "有 1 个空闲主要港口，已招募先登／驭潮／炮令中任意两位，并建成海兽渊（二级）",
         "en": "Requires 1 free major port, any 2 Admirals recruited, and Abyss of Sea Beasts (tier 2) built"
       }
     },

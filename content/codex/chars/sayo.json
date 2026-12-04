@@ -10,6 +10,7 @@
   "identity": [
     { "k": { "zh": "角色位阶", "en": "Rank" }, "v": { "zh": "传奇英雄", "en": "Legendary Hero" } },
     { "k": { "zh": "定位", "en": "Role" }, "v": { "zh": "法师", "en": "Wizard" } },
+    { "k": { "zh": "鞋履", "en": "Footwear" }, "v": { "zh": "足袋或无足袋", "en": "Tabi or No Tabi" } },
     { "k": { "zh": "招募来源", "en": "Recruited from" }, "v": { "zh": "远征同伴面板（召集）", "en": "The Expedition Companions panel (Summon)" } },
     {
       "k": { "zh": "解锁条件", "en": "Unlocked by" },

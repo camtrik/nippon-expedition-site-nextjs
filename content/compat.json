@@ -359,8 +359,8 @@
         "en": "Voice Pack"
       },
       "note": {
-        "zh": "工坊版为沈长风和纱代配音，纱代可在 MCT 切换中文或日语。开发版新增叶清霜中文语音，以及巫女、直虎、伊吹和琉華的日语语音，并接入月后使臣配音兼容。与「震旦天朝全中文配音」同开时需要配音兼容包。",
-        "en": "The Workshop pack voices Shen Changfeng and Sayo, with Chinese and Japanese options for Sayo in MCT. The development build adds Mandarin for Ye Qingshuang and Japanese for the Miko, Naotora, Ibuki and Ryuka, plus voice compatibility with the Emissary of the Moon. Use the voice patch when also running Grand Cathay – Full Mandarin Chinese Voice-Over."
+        "zh": "沈长风、叶清霜、殷翎及水师提督提供中文配音。巫女、立花直虎、伊吹、琉華及武士大将提供日语配音。纱代默认日语，可在 MCT 切换为中文。与「震旦天朝全中文配音」或「月后使臣：四海行商」同开时，启用对应的语音兼容包。",
+        "en": "Chinese voices for Shen Changfeng, Ye Qingshuang, Yin Ling and Fleet Admirals. Japanese voices for the Miko, Tachibana Naotora, Ibuki, Ryuka and the Samurai Taisho. Sayo defaults to Japanese and can switch to Chinese in MCT. Use the corresponding voice patch when running Grand Cathay – Full Mandarin Chinese Voice-Over or Emissary of the Moon."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3821219934"
     },

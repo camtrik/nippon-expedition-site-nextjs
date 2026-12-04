@@ -14812,10 +14812,10 @@
           "effect": "wh3_main_effect_force_all_campaign_movement_range_post_battle_win",
           "effect_source": "vanilla",
           "scope": "character_to_character_own",
-          "value": 20.0,
+          "value": 10.0,
           "text": {
-            "zh": "打赢战斗后，恢复20%战役地图移动距离",
-            "en": "Replenishes 20% campaign movement range after winning a battle"
+            "zh": "打赢战斗后，恢复10%战役地图移动距离",
+            "en": "Replenishes 10% campaign movement range after winning a battle"
           },
           "template": {
             "zh": "打赢战斗后，恢复%n%战役地图移动距离",

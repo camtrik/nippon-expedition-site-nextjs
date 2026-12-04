@@ -7,8 +7,8 @@
     "items": [
       {
         "body": {
-          "zh": "足轻与武士建筑链、铁炮锻造建筑链、神社建筑链，以及尼朋地标。叶清霜入队后，黎寺的三级地标「藏锋观」和对应震旦军营可招募两种黎山弟子。",
-          "en": "Ashigaru and samurai chains, the matchlock forge, the shrine chain, and Nippon’s landmarks. Once Ye Qingshuang joins, the tier III Sanctuary of the Hidden Blade at Li Si and relevant Cathayan barracks can recruit both Mount Li disciple units."
+          "zh": "足轻与武士建筑链、铁炮锻造建筑链、神社建筑链，以及尼朋地标。叶清霜入队后，玉海舰队可在藏锋观、神天兵营或天兵府库招募两种黎山弟子。其他使用震旦共用建筑权限的派系可在三级黎寺建造藏锋观，建成对应建筑后即可招募。",
+          "en": "Ashigaru and samurai chains, the matchlock forge, the shrine chain, and Nippon’s landmarks. Once Ye Qingshuang joins, the Jade Sea Fleet can recruit both Disciples of Mount Li units from the Sanctuary of the Hidden Blade, the Celestial Barracks or the Celestial Armoury. Other factions with access to shared Cathayan buildings can build the Sanctuary at tier III in Li Temple and recruit the units once they have an eligible building."
         },
         "name": {
           "zh": "陆地建筑与地标",

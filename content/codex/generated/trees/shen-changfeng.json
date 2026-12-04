@@ -238,8 +238,8 @@
               "level": 1,
               "lines": [
                 {
-                  "zh": "打赢战斗后，恢复20%战役地图移动距离",
-                  "en": "Replenishes 20% campaign movement range after winning a battle"
+                  "zh": "打赢战斗后，恢复10%战役地图移动距离",
+                  "en": "Replenishes 10% campaign movement range after winning a battle"
                 },
                 {
                   "zh": "武器威力：+10%（领主军队）",

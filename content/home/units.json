@@ -115,6 +115,27 @@
               "zh": "云帆号",
               "en": "Cloud Sail"
             }
+          },
+          {
+            "slug": "mengchong-sky-frigate",
+            "name": {
+              "zh": "艨艟斗舰",
+              "en": "Mengchong Sky-Frigate"
+            }
+          },
+          {
+            "slug": "longxiang-sky-flagship",
+            "name": {
+              "zh": "龙骧舟师",
+              "en": "Longxiang Sky-Flagship"
+            }
+          },
+          {
+            "slug": "floating-menagerie",
+            "name": {
+              "zh": "浮海百兽苑",
+              "en": "Floating Menagerie"
+            }
           }
         ]
       },

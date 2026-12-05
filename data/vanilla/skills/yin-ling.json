@@ -5,7 +5,7 @@
   "set_key": "cth_npex_skill_node_set_yin_ling",
   "agent_type": "general",
   "agent_subtype": "cth_npex_yin_ling",
-  "node_count": 68,
+  "node_count": 69,
   "vanilla_skill_count": 51,
   "nodes": [
     {
@@ -609,6 +609,22 @@
       "required_num_parents": "0",
       "visible_in_ui": true,
       "parents": []
+    },
+    {
+      "node": "cth_npex_skill_node_yin_ling_baishouyuan",
+      "node_source": "npex",
+      "skill": "cth_npex_skill_yin_ling_baishouyuan",
+      "tier": 6,
+      "indent": 1,
+      "points_on_creation": "0",
+      "required_num_parents": "1",
+      "visible_in_ui": true,
+      "parents": [
+        {
+          "node": "cth_npex_skill_node_yin_ling_unique_capstone",
+          "link_type": "REQUIRED"
+        }
+      ]
     },
     {
       "node": "cth_npex_skill_node_yin_ling_combat_3_1",

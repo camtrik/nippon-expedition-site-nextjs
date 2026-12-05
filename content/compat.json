@@ -314,6 +314,23 @@
       "tbd": true
     },
     {
+      "key": "star_moon_compass",
+      "group": "ok",
+      "name": {
+        "zh": "星月罗盘 Beta",
+        "en": "Star and Moon Compass Beta"
+      },
+      "short": {
+        "zh": "星月罗盘 Beta",
+        "en": "Compass Beta"
+      },
+      "note": {
+        "zh": "远征尼朋的可选测试子包，仅替换玉海舰队的五行罗盘。英文客户端请同时启用星月罗盘英文附包。",
+        "en": "An optional test submod for Nippon Expedition that replaces the Wu Xing Compass for the Jade Sea Fleet. Also enable the Star and Moon Compass English Translation when playing in English."
+      },
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851202241"
+    },
+    {
       "key": "mct",
       "group": "ok",
       "name": {

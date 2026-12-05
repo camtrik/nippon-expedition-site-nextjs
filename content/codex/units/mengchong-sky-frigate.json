@@ -1,0 +1,31 @@
+{
+  "slug": "mengchong-sky-frigate",
+  "unit": "cth_npex_mengchong_0",
+  "group": "fleet",
+  "kind": "ranged",
+  "role": { "zh": "可招募飞行炮舰", "en": "Recruitable flying gunship" },
+  "type": [
+    {
+      "k": { "zh": "武器配置", "en": "Equipment" },
+      "v": { "zh": "船首主炮，两舷配备水弹炮、巨炮与火箭。", "en": "A bow gun with water-shell guns, cannons and rockets on both broadsides." }
+    }
+  ],
+  "recruit": [
+    {
+      "k": { "zh": "招募来源", "en": "Recruited from" },
+      "v": { "zh": "五级游牧建筑「天舟船坞」。每座船坞增加 2 队容量。", "en": "The tier V Sky-Junk Dockyard on the flagship. Each dockyard adds 2 to unit capacity." }
+    }
+  ],
+  "stats": [
+    { "k": { "zh": "护甲", "en": "Armour" }, "stat": "armour" },
+    { "k": { "zh": "领导力", "en": "Leadership" }, "stat": "leadership" },
+    { "k": { "zh": "飞行速度", "en": "Flight speed" }, "stat": "speed_fly" },
+    { "k": { "zh": "单舰生命值", "en": "Ship health" }, "stat": "hp" },
+    { "k": { "zh": "主炮威力（基础／破甲）", "en": "Bow gun damage (base / AP)" }, "stat": "missile_damage" },
+    { "k": { "zh": "主炮射程", "en": "Bow gun range" }, "stat": "range" },
+    { "k": { "zh": "主炮弹药", "en": "Bow gun ammunition" }, "stat": "ammo" },
+    { "k": { "zh": "主炮基础装填时间", "en": "Bow gun base reload time" }, "stat": "reload" },
+    { "k": { "zh": "远程抗性", "en": "Missile resistance" }, "stat": "resist_missile" }
+  ],
+  "traits": []
+}

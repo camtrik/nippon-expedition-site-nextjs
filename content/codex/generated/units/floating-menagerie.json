@@ -1,0 +1,113 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
+  "unit": "cth_npex_baishouyuan_summon",
+  "name": {
+    "zh": "浮海百兽苑",
+    "en": "Floating Menagerie"
+  },
+  "desc": {
+    "zh": "殷翎的巨型旗舰，以青玉星盘提供的动能航行于四海。",
+    "en": "Yin Ling's colossal flagship, propelled across the four seas by the power of its jade armillary."
+  },
+  "story": [
+    {
+      "zh": "这艘双体巨舟原本是殷翎游历南洋时所建的海上行宫，既作她号令部众的帅府，也为一路收服的异兽留出宽敞舱室。在一次远航归来后，天工匠师卸去易被风暴撕裂的帆索，在双壳之间悬起四层青玉星盘，借青铜灵柱托起整座楼阁。",
+      "en": "This twin-hulled colossus began as the floating palace Yin Ling commissioned while roaming the Southern Seas, serving both as her command hall and as spacious quarters for the beasts she tamed along the way. After returning from a distant voyage, artificers stripped away the storm-prone rigging, suspended a four-tiered jade armillary between the hulls, and raised the entire pavilion upon bronze spirit pillars."
+    }
+  ],
+  "abilities": [
+    {
+      "key": "cth_npex_baishouyuan_celestial_lightning",
+      "source": "npex",
+      "name": {
+        "zh": "天国闪电",
+        "en": "Celestial Lightning"
+      },
+      "desc": {
+        "zh": "飞舟从天际引来致命的闪电，将敌人烧成灰烬。",
+        "en": "The skyship channels deadly lightning from the heavens to sear its foes."
+      },
+      "icon": "cth_npex_baishouyuan_celestial_lightning.png"
+    },
+    {
+      "key": "cth_npex_baishouyuan_summon_return",
+      "source": "npex",
+      "name": {
+        "zh": "脱离接触！",
+        "en": "Disengage!"
+      },
+      "desc": {
+        "zh": "在提供近距空中支援后，浮海百兽苑会脱离战场。",
+        "en": "After providing close air support, Floating Menagerie leaves the battlefield."
+      },
+      "icon": "cth_npex_baishouyuan_summon_return.png"
+    },
+    {
+      "key": "wh3_main_unit_passive_battle_harmony_yin",
+      "source": "vanilla",
+      "name": {
+        "zh": "武道宁和：阴",
+        "en": "Battle Harmony: Yin"
+      },
+      "desc": {
+        "zh": "万物皆应平衡，正所谓暗与明、月与阳、雄与雌一般",
+        "en": "There must be balance in all things: dark and light, moon and sun, female and male."
+      },
+      "icon": "wh3_main_unit_passive_battle_harmony_yin.png"
+    },
+    {
+      "key": "wh3_main_unit_passive_eye_of_the_dragon",
+      "source": "vanilla",
+      "name": {
+        "zh": "龙之眼",
+        "en": "Eye of the Dragon"
+      },
+      "desc": {
+        "zh": "登高方可望远，如龙翔于震旦九天",
+        "en": "The higher you go, the further you can see, like the Dragons in flight above Cathay's harmonious landscape."
+      },
+      "icon": "wh3_main_unit_passive_eye_of_the_dragon.png"
+    },
+    {
+      "key": "wh3_main_unit_passive_single_entity",
+      "source": "vanilla",
+      "name": {
+        "zh": "受创",
+        "en": "Wounds"
+      },
+      "desc": {
+        "zh": "即使是最强大的敌人，也无法在身受重伤时屹立，而且所受伤害越大，他们的战斗力就会越为低下",
+        "en": "Even the greatest foes can be laid low with terrible injuries, and the greater the damage done, the less able they will be to effectively continue the fray."
+      },
+      "icon": "wh3_main_unit_passive_single_entity.png"
+    }
+  ],
+  "attrs": [],
+  "stats": {
+    "recruit_cost": 2900,
+    "upkeep_cost": 725,
+    "num_men": 11,
+    "melee_attack": 20,
+    "melee_defence": 20,
+    "charge_bonus": 2,
+    "leadership": 90,
+    "armour": 170,
+    "hp": 18821,
+    "bonus_hp": 18813,
+    "speed": 38,
+    "fly_speed": 38,
+    "melee_damage": [
+      20,
+      6
+    ],
+    "melee_interval": 6,
+    "missile_damage": [
+      70,
+      260
+    ],
+    "range": 380,
+    "ammo": 240,
+    "reload": 12,
+    "resist_missile": 25
+  }
+}

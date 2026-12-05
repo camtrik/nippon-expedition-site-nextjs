@@ -173,8 +173,8 @@
         {
           "key": "cth_npex_skill_admiral_unique_5",
           "name": {
-            "zh": "龙骧舟师",
-            "en": "The Soaring Dragon Armada"
+            "zh": "远洋雄师",
+            "en": "Oceanic Armada"
           },
           "desc": {
             "zh": "凡碧帆所向，皆为王土。凡舟师所至，皆为内海。",
@@ -234,8 +234,37 @@
           "icon": "cth_npex_skill_admiral_artofwar.png",
           "reuse": false,
           "unlock": {
-            "zh": "角色等级 27 解锁 · 前置：龙骧舟师",
-            "en": "Unlocks at rank 27 · Requires The Soaring Dragon Armada"
+            "zh": "角色等级 27 解锁 · 前置：远洋雄师",
+            "en": "Unlocks at rank 27 · Requires Oceanic Armada"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_longxiang",
+          "name": {
+            "zh": "龙骧舟师",
+            "en": "Longxiang Sky-Flagship"
+          },
+          "desc": {
+            "zh": "水师提督可召唤座舰「龙骧舟师」加入战斗。这艘蓝金旗舰以船首重炮与双舷炮列压制敌阵，引领舟师穿过云海。",
+            "en": "The Admiral can summon the flagship Longxiang Sky-Flagship to join the battle. This blue-and-gold warship leads the armada through the clouds with bow guns and heavy broadsides."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『龙骧舟师』",
+                  "en": "Ability: \"Longxiang Sky-Flagship\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_longxiang.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 30 解锁 · 前置：兵法韬略",
+            "en": "Unlocks at rank 30 · Requires The Art of War"
           },
           "hub": null
         }

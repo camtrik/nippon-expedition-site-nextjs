@@ -1,0 +1,53 @@
+{
+  "unit": "cth_npex_longxiang_summon",
+  "name_cn": "龙骧舟师",
+  "slug": "longxiang-sky-flagship",
+  "doc": null,
+  "abilities": [
+    {
+      "ref": "cth_npex_longxiang_summon_return",
+      "source": "npex"
+    },
+    {
+      "ref": "wh3_main_unit_passive_battle_harmony_yin",
+      "source": "vanilla"
+    },
+    {
+      "ref": "wh3_main_unit_passive_eye_of_the_dragon",
+      "source": "vanilla"
+    },
+    {
+      "ref": "wh3_main_unit_passive_single_entity",
+      "source": "vanilla"
+    }
+  ],
+  "attributes_from_db": [],
+  "traits_from_doc": [],
+  "stats_from_db": {
+    "recruit_cost": 2600,
+    "upkeep_cost": 650,
+    "num_men": 9,
+    "melee_attack": 20,
+    "melee_defence": 20,
+    "charge_bonus": 2,
+    "leadership": 90,
+    "armour": 110,
+    "hp": 9500,
+    "bonus_hp": 9492,
+    "speed": 42,
+    "fly_speed": 42,
+    "melee_damage": [
+      20,
+      6
+    ],
+    "melee_interval": 6,
+    "missile_damage": [
+      70,
+      260
+    ],
+    "range": 380,
+    "ammo": 240,
+    "reload": 12,
+    "resist_missile": 25
+  }
+}

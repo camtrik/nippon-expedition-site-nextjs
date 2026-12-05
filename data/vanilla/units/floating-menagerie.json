@@ -1,0 +1,57 @@
+{
+  "unit": "cth_npex_baishouyuan_summon",
+  "name_cn": "浮海百兽苑",
+  "slug": "floating-menagerie",
+  "doc": null,
+  "abilities": [
+    {
+      "ref": "cth_npex_baishouyuan_celestial_lightning",
+      "source": "npex"
+    },
+    {
+      "ref": "cth_npex_baishouyuan_summon_return",
+      "source": "npex"
+    },
+    {
+      "ref": "wh3_main_unit_passive_battle_harmony_yin",
+      "source": "vanilla"
+    },
+    {
+      "ref": "wh3_main_unit_passive_eye_of_the_dragon",
+      "source": "vanilla"
+    },
+    {
+      "ref": "wh3_main_unit_passive_single_entity",
+      "source": "vanilla"
+    }
+  ],
+  "attributes_from_db": [],
+  "traits_from_doc": [],
+  "stats_from_db": {
+    "recruit_cost": 2900,
+    "upkeep_cost": 725,
+    "num_men": 11,
+    "melee_attack": 20,
+    "melee_defence": 20,
+    "charge_bonus": 2,
+    "leadership": 90,
+    "armour": 170,
+    "hp": 18821,
+    "bonus_hp": 18813,
+    "speed": 38,
+    "fly_speed": 38,
+    "melee_damage": [
+      20,
+      6
+    ],
+    "melee_interval": 6,
+    "missile_damage": [
+      70,
+      260
+    ],
+    "range": 380,
+    "ammo": 240,
+    "reload": 12,
+    "resist_missile": 25
+  }
+}

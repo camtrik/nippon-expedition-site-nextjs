@@ -74,6 +74,11 @@
   ],
   "abilities": [
     {
+      "k": { "zh": "龙骧舟师", "en": "Longxiang Sky-Flagship" },
+      "v": { "zh": "召唤旗舰提供空中火力支援，每场战斗一次。", "en": "Summons the flagship for close air support once per battle." },
+      "form": { "zh": "主动 · 习得「兵法韬略」后可学习", "en": "Active · can be learned after The Art of War" }
+    },
+    {
       "k": { "zh": "龙之意志", "en": "Will of the Dragons" },
       "v": { "zh": "光环内友军领导力 +4（原版震旦领主通用被动）", "en": "Allies within his aura gain leadership +4 (the standard vanilla Cathay lord passive)" },
       "form": { "zh": "被动", "en": "Passive" }
@@ -137,8 +142,8 @@
         "indent": 1,
         "label": { "zh": "水师方略", "en": "Naval Doctrine" },
         "sub": {
-          "zh": "起点「水师枪术」9 级解锁，附带主动技「舷侧齐射」；其后四格——接舷战法、铳炮教习、引航之术、市舶之利——可各自点出，四格全点才能取「龙骧舟师」。「兵法韬略」是末端的孤立节点，23 级解锁，不需要前面的节点。",
-          "en": "Naval Spearmanship opens at rank 9 and brings the Broadside ability. The four after it – Boarding Tactics, Gunnery Instruction, The Pilot's Art and Maritime Trade – can be taken in any order, and all four are needed for The Dragon-Prowed Fleet. The Art of War is a standalone node at the end, open from rank 23 and needing nothing before it."
+          "zh": "起点「水师枪术」9 级解锁，附带「舷侧齐射」。「先登」可按任意顺序点出接舷战法、铳炮教习、引航之术与市舶之利，四格全点才能取得战役技能「龙骧舟师」。另一条分支从「兵法韬略」接到同名的旗舰召唤技能。",
+          "en": "Naval Spearmanship opens at rank 9 and grants Broadside. First Aboard can take Boarding Tactics, Gunnery Instruction, The Pilot's Art and Maritime Trade in any order. All four lead to The Dragon-Prowed Fleet campaign skill. A separate branch runs from The Art of War to the Longxiang Sky-Flagship summon."
         }
       },
       {

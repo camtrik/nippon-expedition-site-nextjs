@@ -10,12 +10,23 @@
         "en": "A new playable Grand Cathay faction"
       },
       {
-        "zh": "3 名传奇领主、5 名传奇英雄、30 个兵种图鉴条目，以及巫女法系、水师府和远征同伴系统。",
-        "en": "Three Legendary Lords, five Legendary Heroes, 30 unit entries in the codex, the Miko spell lore, and the Jade Sea Admiralty and Expedition Companions systems."
+        "zh": "3 名传奇领主、5 名传奇英雄、33 个兵种图鉴条目，以及巫女法系、水师府和远征同伴系统。",
+        "en": "Three Legendary Lords, five Legendary Heroes, 33 unit entries in the codex, the Miko spell lore, and the Jade Sea Admiralty and Expedition Companions systems."
       },
       {
         "zh": "自动搬家一些原版传奇领主到尼朋以及尼朋周边区域（可在 MCT 中关闭）",
         "en": "Relocates vanilla legendary lords to Nippon and the lands around it (can be switched off in MCT)"
+      },
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851202241",
+        "name": {
+          "zh": "星月罗盘 Beta",
+          "en": "Star and Moon Compass Beta"
+        },
+        "note": {
+          "zh": "独立测试子包。游玩玉海舰队时，将震旦的五行罗盘替换为星月罗盘。英文客户端请同时启用[英文附包](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)。",
+          "en": "An optional test submod that replaces the Wu Xing Compass when you play as the Jade Sea Fleet. For English, also enable the [English translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)."
+        }
       },
       {
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845857857",

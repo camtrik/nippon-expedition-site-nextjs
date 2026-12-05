@@ -328,6 +328,28 @@
         "skills/admiral-01.json"
       ]
     },
+    "cth_npex_ability_admiral_longxiang": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "龙骧舟师",
+        "en": "Longxiang Sky-Flagship"
+      },
+      "desc": {
+        "zh": "水师提督可召唤座舰「龙骧舟师」加入战斗。这艘蓝金旗舰以船首重炮与双舷炮列压制敌阵，引领舟师穿过云海。",
+        "en": "The Admiral can summon the flagship Longxiang Sky-Flagship to join the battle. This blue-and-gold warship leads the armada through the clouds with bow guns and heavy broadsides."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_admiral_longxiang.png",
+        "size": "72x72"
+      },
+      "referenced_by": [
+        "skills/admiral-01.json"
+      ]
+    },
     "cth_npex_ability_admiral_sweep": {
       "kind": "unit_ability",
       "source": "npex",
@@ -505,6 +527,100 @@
       },
       "referenced_by": [
         "skills/samurai-taisho.json"
+      ]
+    },
+    "cth_npex_ability_yin_ling_baishouyuan": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "浮海百兽苑",
+        "en": "Floating Menagerie"
+      },
+      "desc": {
+        "zh": "殷翎可召唤座舰「浮海百兽苑」加入战斗。青铜灵柱与悬吊星盘托起双体巨舟，以龙首重炮与回廊火箭倾泻火力。",
+        "en": "Yin Ling can summon her flagship, Floating Menagerie, to join the battle. Raised on bronze spirit pillars around a spinning armillary, the twin-hulled vessel rains fire from dragon prows and gallery rockets."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_yin_ling_baishouyuan.png",
+        "size": "72x72"
+      },
+      "referenced_by": [
+        "skills/yin-ling.json"
+      ]
+    },
+    "cth_npex_baishouyuan_celestial_lightning": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "bound",
+      "name": {
+        "zh": "天国闪电",
+        "en": "Celestial Lightning"
+      },
+      "desc": {
+        "zh": "飞舟从天际引来致命的闪电，将敌人烧成灰烬。",
+        "en": "The skyship channels deadly lightning from the heavens to sear its foes."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh_main_spell_heavens_urannons_thunderbolt.png",
+        "size": "59x59",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/floating-menagerie.json"
+      ]
+    },
+    "cth_npex_baishouyuan_summon_return": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "脱离接触！",
+        "en": "Disengage!"
+      },
+      "desc": {
+        "zh": "在提供近距空中支援后，浮海百兽苑会脱离战场。",
+        "en": "After providing close air support, Floating Menagerie leaves the battlefield."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh_main_character_passive_evasion.png",
+        "size": "38x38",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/floating-menagerie.json"
+      ]
+    },
+    "cth_npex_longxiang_summon_return": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "脱离接触！",
+        "en": "Disengage!"
+      },
+      "desc": {
+        "zh": "在提供近距空中支援后，龙骧舟师会脱离战场。",
+        "en": "After providing close air support, Longxiang Sky-Flagship leaves the battlefield."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh_main_character_passive_evasion.png",
+        "size": "38x38",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/longxiang-sky-flagship.json"
       ]
     },
     "cth_npex_lore_passive_miko_taima": {
@@ -1143,6 +1259,61 @@
             "from": "game ui pack"
           }
         }
+      ]
+    },
+    "cth_npex_skill_admiral_longxiang": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "龙骧舟师",
+        "en": "Longxiang Sky-Flagship"
+      },
+      "desc": {
+        "zh": "水师提督可召唤座舰「龙骧舟师」加入战斗。这艘蓝金旗舰以船首重炮与双舷炮列压制敌阵，引领舟师穿过云海。",
+        "en": "The Admiral can summon the flagship Longxiang Sky-Flagship to join the battle. This blue-and-gold warship leads the armada through the clouds with bow guns and heavy broadsides."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_admiral_longxiang.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 29
+      },
+      "referenced_by": [
+        "skills/admiral-01.json",
+        "skills/admiral-02.json",
+        "skills/admiral-03.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_effect_ability_enable_admiral_longxiang",
+          "effect_source": "npex",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能：『龙骧舟师』",
+            "en": "Ability: \"Longxiang Sky-Flagship\""
+          },
+          "template": {
+            "zh": "技能：『龙骧舟师』",
+            "en": "Ability: \"Longxiang Sky-Flagship\""
+          },
+          "priority": 300,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ],
+      "unlocks_abilities": [
+        "cth_npex_ability_admiral_longxiang"
       ]
     },
     "cth_npex_skill_admiral_mount_jade_longma": {
@@ -2355,8 +2526,8 @@
       "source": "npex",
       "pack": null,
       "name": {
-        "zh": "龙骧舟师",
-        "en": "The Soaring Dragon Armada"
+        "zh": "远洋雄师",
+        "en": "Oceanic Armada"
       },
       "desc": {
         "zh": "凡碧帆所向，皆为王土。凡舟师所至，皆为内海。",
@@ -16209,6 +16380,59 @@
         "cth_npex_skill_tachibana_ability_shiden"
       ]
     },
+    "cth_npex_skill_yin_ling_baishouyuan": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": {
+        "zh": "浮海百兽苑",
+        "en": "Floating Menagerie"
+      },
+      "desc": {
+        "zh": "殷翎可召唤座舰「浮海百兽苑」加入战斗。青铜灵柱与悬吊星盘托起双体巨舟，以龙首重炮与回廊火箭倾泻火力。",
+        "en": "Yin Ling can summon her flagship, Floating Menagerie, to join the battle. Raised on bronze spirit pillars around a spinning armillary, the twin-hulled vessel rains fire from dragon prows and gallery rockets."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_yin_ling_baishouyuan.png",
+        "size": "72x72"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": {
+        "1": 24
+      },
+      "referenced_by": [
+        "skills/yin-ling.json"
+      ],
+      "effects": [
+        {
+          "level": 1,
+          "effect": "cth_npex_effect_ability_enable_yin_ling_baishouyuan",
+          "effect_source": "npex",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "技能：『浮海百兽苑』",
+            "en": "Ability: \"Floating Menagerie\""
+          },
+          "template": {
+            "zh": "技能：『浮海百兽苑』",
+            "en": "Ability: \"Floating Menagerie\""
+          },
+          "priority": 300,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/general_ability.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ],
+      "unlocks_abilities": [
+        "cth_npex_ability_yin_ling_baishouyuan"
+      ]
+    },
     "cth_npex_skill_yin_ling_innate_dummy": {
       "kind": "character_skill",
       "source": "npex",
@@ -16676,8 +16900,8 @@
       "source": "npex",
       "pack": null,
       "name": {
-        "zh": "浮海百兽苑",
-        "en": "Menagerie of the Open Sea"
+        "zh": "百兽行宫",
+        "en": "Palace of Beasts"
       },
       "desc": {
         "zh": "殷翎打造的百兽行宫，利爪与坚鳞在这里愈发厚重坚固。",
@@ -18666,6 +18890,30 @@
       },
       "referenced_by": [
         "skills/ye-qingshuang.json"
+      ]
+    },
+    "cth_npex_yunfan_crash": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "坠毁爆炸",
+        "en": "Crash Explosion"
+      },
+      "desc": {
+        "zh": "当飞舟被摧毁时，船舱内的火药会随之爆炸。",
+        "en": "When the skyship is destroyed, the powder in its hold explodes."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh3_dlc25_unit_passive_abandon_ship.png",
+        "size": "38x38",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/mengchong-sky-frigate.json"
       ]
     },
     "cth_npex_yunfan_summon_return": {
@@ -34542,7 +34790,10 @@
       "referenced_by": [
         "units/abyssal-grand-cannon.json",
         "units/cloud-sail.json",
+        "units/floating-menagerie.json",
         "units/jade-sea-fleet-gunners.json",
+        "units/longxiang-sky-flagship.json",
+        "units/mengchong-sky-frigate.json",
         "units/tide-guard.json"
       ]
     },
@@ -34591,7 +34842,10 @@
         "from": "game ui pack"
       },
       "referenced_by": [
-        "units/cloud-sail.json"
+        "units/cloud-sail.json",
+        "units/floating-menagerie.json",
+        "units/longxiang-sky-flagship.json",
+        "units/mengchong-sky-frigate.json"
       ]
     },
     "wh3_main_unit_passive_single_entity": {
@@ -34616,7 +34870,10 @@
       },
       "referenced_by": [
         "units/cloud-sail.json",
+        "units/floating-menagerie.json",
         "units/leviathan.json",
+        "units/longxiang-sky-flagship.json",
+        "units/mengchong-sky-frigate.json",
         "units/misaki-crow.json",
         "units/pelagic-wyrm.json",
         "units/shiokaze-land-ship.json"

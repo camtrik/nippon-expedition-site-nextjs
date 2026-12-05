@@ -225,6 +225,20 @@
         "en": "On long ocean voyages, naval battles so often end in brutal boarding actions, and the Boarding Axe Guard are elite shock troops raised for exactly that. Clad in sturdy black iron plate, with a heavy steel axe in each hand, these sea-hardened warriors fight on slick, tilting enemy decks and on foreign beaches pounded by the surf alike, their storm of chained blows cutting through every obstacle until the enemy line finally collapses."
       }
     },
+    "cth_npex_baishouyuan_summon": {
+      "name": {
+        "zh": "浮海百兽苑",
+        "en": "Floating Menagerie"
+      },
+      "desc": {
+        "zh": "殷翎的巨型旗舰，以青玉星盘提供的动能航行于四海。",
+        "en": "Yin Ling's colossal flagship, propelled across the four seas by the power of its jade armillary."
+      },
+      "story": {
+        "zh": "这艘双体巨舟原本是殷翎游历南洋时所建的海上行宫，既作她号令部众的帅府，也为一路收服的异兽留出宽敞舱室。在一次远航归来后，天工匠师卸去易被风暴撕裂的帆索，在双壳之间悬起四层青玉星盘，借青铜灵柱托起整座楼阁。",
+        "en": "This twin-hulled colossus began as the floating palace Yin Ling commissioned while roaming the Southern Seas, serving both as her command hall and as spacious quarters for the beasts she tamed along the way. After returning from a distant voyage, artificers stripped away the storm-prone rigging, suspended a four-tiered jade armillary between the hulls, and raised the entire pavilion upon bronze spirit pillars."
+      }
+    },
     "cth_npex_bow_ashigaru_0": {
       "name": {
         "zh": "弓足轻",
@@ -407,6 +421,48 @@
         "en": "Sayo is the last miko of Kagamiyama Shrine. The Onmyo arts came over the sea from Cathay in ages past; in the line of Kagamiyama they were wedded to native Kagura and the way of the shikigami. When the shrine burned down during the Nipponese civil war, her dying master pressed into her hands a kagura bell engraved with the sigil of yin and yang and the crest of Kagamiyama, and she has kept vigil among the ruins ever since."
       }
     },
+    "cth_npex_cha_sayo_barefoot_0": {
+      "name": {
+        "zh": "『阴阳之巫女』纱代",
+        "en": "Sayo, the Onmyo Miko"
+      },
+      "desc": {
+        "zh": "镜山神社的末代巫女，阴阳与式神之术的传人。",
+        "en": "The last miko of Kagamiyama Shrine, heir to the arts of Onmyo and shikigami."
+      },
+      "story": {
+        "zh": "纱代是镜山神社仅存的巫女。镜山一脉的术法源出古时传入尼朋的震旦阴阳术，又与本地神乐及式神之法相融。内战期间大社遭焚毁，师父临终前将刻有阴阳符与镜山纹的神乐铃交到她手中，此后她便独自守在废社之中。",
+        "en": "Sayo is the last miko of Kagamiyama Shrine. The Onmyo arts came over the sea from Cathay in ages past; in the line of Kagamiyama they were wedded to native Kagura and the way of the shikigami. When the shrine burned down during the Nipponese civil war, her dying master pressed into her hands a kagura bell engraved with the sigil of yin and yang and the crest of Kagamiyama, and she has kept vigil among the ruins ever since."
+      }
+    },
+    "cth_npex_cha_sayo_barefoot_1": {
+      "name": {
+        "zh": "『阴阳之巫女』纱代",
+        "en": "Sayo, the Onmyo Miko"
+      },
+      "desc": {
+        "zh": "镜山神社的末代巫女，阴阳与式神之术的传人。",
+        "en": "The last miko of Kagamiyama Shrine, heir to the arts of Onmyo and shikigami."
+      },
+      "story": {
+        "zh": "纱代是镜山神社仅存的巫女。镜山一脉的术法源出古时传入尼朋的震旦阴阳术，又与本地神乐及式神之法相融。内战期间大社遭焚毁，师父临终前将刻有阴阳符与镜山纹的神乐铃交到她手中，此后她便独自守在废社之中。",
+        "en": "Sayo is the last miko of Kagamiyama Shrine. The Onmyo arts came over the sea from Cathay in ages past; in the line of Kagamiyama they were wedded to native Kagura and the way of the shikigami. When the shrine burned down during the Nipponese civil war, her dying master pressed into her hands a kagura bell engraved with the sigil of yin and yang and the crest of Kagamiyama, and she has kept vigil among the ruins ever since."
+      }
+    },
+    "cth_npex_cha_sayo_barefoot_2": {
+      "name": {
+        "zh": "『阴阳之巫女』纱代",
+        "en": "Sayo, the Onmyo Miko"
+      },
+      "desc": {
+        "zh": "镜山神社的末代巫女，阴阳与式神之术的传人。",
+        "en": "The last miko of Kagamiyama Shrine, heir to the arts of Onmyo and shikigami."
+      },
+      "story": {
+        "zh": "纱代是镜山神社仅存的巫女。镜山一脉的术法源出古时传入尼朋的震旦阴阳术，又与本地神乐及式神之法相融。内战期间大社遭焚毁，师父临终前将刻有阴阳符与镜山纹的神乐铃交到她手中，此后她便独自守在废社之中。",
+        "en": "Sayo is the last miko of Kagamiyama Shrine. The Onmyo arts came over the sea from Cathay in ages past; in the line of Kagamiyama they were wedded to native Kagura and the way of the shikigami. When the shrine burned down during the Nipponese civil war, her dying master pressed into her hands a kagura bell engraved with the sigil of yin and yang and the crest of Kagamiyama, and she has kept vigil among the ruins ever since."
+      }
+    },
     "cth_npex_cha_serena_0": {
       "name": {
         "zh": "瑟兰娜",
@@ -478,6 +534,34 @@
       }
     },
     "cth_npex_cha_tachibana_naotora_1": {
+      "name": {
+        "zh": "『战鬼』立花直虎",
+        "en": "Tachibana Naotora, the Ghost"
+      },
+      "desc": {
+        "zh": "她是雷神之女，双刀「紫电」的主人。敌人尚未看清她的身影，便已倒在雷光之下。",
+        "en": "The Daughter of Raijin, wielding the twin blades Shiden; before foes can mark her form, they fall beneath the lightning."
+      },
+      "story": {
+        "zh": "立花直虎出身尼朋名门，因家中无男嗣，年幼时便破例继承家督，亲执双刀「紫电」领兵出阵。内战中立花家所在阵营战败、领地被没收，直虎自此下落不明。相传有带着鬼面的少女手持双刀，出没于战火未熄的乡野。她的刀光快过视线，雷鸣随刀而至，被劈中的邪物焦黑如炭。",
+        "en": "Tachibana Naotora was born to a great house of Nippon. With no male heir in the family, she inherited the headship of the clan while still young – against all custom – and took the field in person, wielding the twin blades Shiden. When the side her house had taken in the civil war was defeated and its lands confiscated, Naotora vanished without a trace. Rumour tells of a girl in an oni mask, twin blades in hand, abroad in the countryside where the fires of war have not yet gone out. The gleam of her blades is quicker than sight, thunder arrives with every stroke, and the wicked things she cleaves are left scorched black as charcoal."
+      }
+    },
+    "cth_npex_cha_tachibana_naotora_unmasked_0": {
+      "name": {
+        "zh": "『战鬼』立花直虎",
+        "en": "Tachibana Naotora, the Ghost"
+      },
+      "desc": {
+        "zh": "她是雷神之女，双刀「紫电」的主人。敌人尚未看清她的身影，便已倒在雷光之下。",
+        "en": "The Daughter of Raijin, wielding the twin blades Shiden; before foes can mark her form, they fall beneath the lightning."
+      },
+      "story": {
+        "zh": "立花直虎出身尼朋名门，因家中无男嗣，年幼时便破例继承家督，亲执双刀「紫电」领兵出阵。内战中立花家所在阵营战败、领地被没收，直虎自此下落不明。相传有带着鬼面的少女手持双刀，出没于战火未熄的乡野。她的刀光快过视线，雷鸣随刀而至，被劈中的邪物焦黑如炭。",
+        "en": "Tachibana Naotora was born to a great house of Nippon. With no male heir in the family, she inherited the headship of the clan while still young – against all custom – and took the field in person, wielding the twin blades Shiden. When the side her house had taken in the civil war was defeated and its lands confiscated, Naotora vanished without a trace. Rumour tells of a girl in an oni mask, twin blades in hand, abroad in the countryside where the fires of war have not yet gone out. The gleam of her blades is quicker than sight, thunder arrives with every stroke, and the wicked things she cleaves are left scorched black as charcoal."
+      }
+    },
+    "cth_npex_cha_tachibana_naotora_unmasked_1": {
       "name": {
         "zh": "『战鬼』立花直虎",
         "en": "Tachibana Naotora, the Ghost"
@@ -687,6 +771,20 @@
         "en": "Those accepted as pupils of the Snow-and-Ink Sword Immortal usually have a gift for the sword to begin with. In southeastern Cathay, only those who have distinguished themselves at a worldly sword school earn a recommendation to study on Mount Li. Some go on to serve in the army or wander the world. Most stay by the Sword Immortal's side in seclusion, training in pursuit of a higher mastery of the sword."
       }
     },
+    "cth_npex_longxiang_summon": {
+      "name": {
+        "zh": "龙骧舟师",
+        "en": "Longxiang Sky-Flagship"
+      },
+      "desc": {
+        "zh": "水师提督统率全军的大型浮空指挥旗舰，龙帆所指即是战阵锋芒所向。",
+        "en": "The Admiral's great airborne command flagship; wherever its dragon sails point, the battle line drives forward."
+      },
+      "story": {
+        "zh": "凡授符节的水师提督，皆以龙骧级巨舰为中军座舰。相较列阵厮杀的艨艟斗舰，龙骧舟师的楼阁更为高峻宽阔。高耸的蓝金三桅龙帆矗立于天空，在云海翻涌、号角难闻之际便是全军唯一的方位。",
+        "en": "Every Admiral granted the seal of command takes a Longxiang-class colossus as flagship of the centre. Compared to the Mengchong warships holding the line, the Longxiang's towers rise taller and broader. Its towering blue-and-gold dragon sails stand high against the sky, serving as the fleet's sole beacon when clouds surge and warhorns fail to carry."
+      }
+    },
     "cth_npex_matchlock_ashigaru_0": {
       "name": {
         "zh": "铁炮足轻",
@@ -699,6 +797,20 @@
       "story": {
         "zh": "这些头戴漆铁阵笠、身着粗简御贷具足的平民步卒，虽无武士老爷们世袭家传的刀弓武艺与厚重甲胄，却以其惊人的规模与严整的行伍构成了大军的主干。在足轻头的军律号令下，他们步调一致地在原野上疾行穿插，以密集的队列弥补单兵战力的不足。足轻的心中并没有崇高殉道的武士誓言，维系其勇气的唯有对身旁同伴的信赖。只要行伍严整、阵笠相连，平民聚集而起的群胆便足以令他们展现出惊人顽强的战斗意志。",
         "en": "Common foot soldiers in lacquered iron jingasa and plain loaned armour, they lack the hereditary sword and bow craft of their samurai lords and the heavy harness that goes with it, yet their sheer numbers and ordered ranks form the backbone of any great army. Under the drill and commands of their ashigaru captains they press across the open field in step, making up in close-packed files what each man lacks alone. No lofty samurai oath of a martyr's death stirs in an ashigaru's heart; his courage rests only on his trust in the man beside him. So long as the ranks hold and the jingasa stand shoulder to shoulder, the gathered nerve of common folk lends them a fighting will of startling stubbornness."
+      }
+    },
+    "cth_npex_mengchong_0": {
+      "name": {
+        "zh": "艨艟斗舰",
+        "en": "Mengchong Sky-Frigate"
+      },
+      "desc": {
+        "zh": "震旦水师的主力浮空战舰，以厚重船身与坚固舷壁构筑起玉海与天空之间的移动长垣。",
+        "en": "The mainline sky-warship of the Cathayan navy, its heavy hull and stout gunwales forming a moving bastion between the Jade Sea and the clouds."
+      },
+      "story": {
+        "zh": "艨艟斗舰是玉海舰队撑起战线的主力战舰，也是卫东水师巡弋东海百年的中坚。卫东水师在铸造时省去了华丽的装饰。一切皆为耐久性与实用性服务。每逢大军压境，艨艟并排悬于云下，如一道移动的海上长垣——碧帆之下，艨艟列壁，这便是震旦的海疆。",
+        "en": "Mengchong warships form the battle-line backbone of the Jade Sea Fleet and have patrolled the Eastern Seas for the Eastern Provinces for a century. Stripped of ornate trim when built, every beam serves durability and utility. When the fleet bears down, ranks of Mengchong hover beneath the clouds like a moving Sea Bastion—beneath jade sails, hulls drawn up like battlements, lies Cathay's maritime frontier."
       }
     },
     "cth_npex_misaki_crow_0": {
@@ -1079,6 +1191,20 @@
         "en": "To the people of southeastern Cathay, Ye Qingshuang is a reclusive immortal of legend and a swordmaster who inspires awe from afar. She dwells deep among the clouds, taking no part in court affairs and devoting herself to the sword, though she sometimes takes a gifted pupil. She brings the power of frost to the art of guiding blades through the air. There is no wasted motion in her swordplay. At a stroke, sword qi gathers like ink freezing to frost, and a myriad blades take formation. Few have seen her face. All they know is that when fiends cross the border, a figure in white sometimes appears to purge them, leaving only bitter frost and traces of ink."
       }
     },
+    "cth_npex_ye_qingshuang_barefoot": {
+      "name": {
+        "zh": "『雪墨剑仙』叶清霜",
+        "en": "Ye Qingshuang, the Snow-and-Ink Sword Immortal"
+      },
+      "desc": {
+        "zh": "隐居在黎山的剑道宗师，「雪墨剑仙」之名流传甚广。",
+        "en": "A swordmaster who lives in seclusion on Mount Li, widely known as the Snow-and-Ink Sword Immortal."
+      },
+      "story": {
+        "zh": "在震旦东南部百姓眼中，叶清霜是传说中的隐世仙人，也是高不可攀、令人敬畏的剑道宗师。她久居云雾深处，不涉朝堂政务，唯潜心修剑，偶择良才授艺。其剑道融寒霜灵气与御剑之法于一体，出手无半分冗余，挥锋间剑气如泼墨凝霜、万剑成阵。世人鲜少见过她的真容，只知妖邪犯境之时，偶有白衣身影现身除秽，过处只留霜寒墨影。",
+        "en": "To the people of southeastern Cathay, Ye Qingshuang is a reclusive immortal of legend and a swordmaster who inspires awe from afar. She dwells deep among the clouds, taking no part in court affairs and devoting herself to the sword, though she sometimes takes a gifted pupil. She brings the power of frost to the art of guiding blades through the air. There is no wasted motion in her swordplay. At a stroke, sword qi gathers like ink freezing to frost, and a myriad blades take formation. Few have seen her face. All they know is that when fiends cross the border, a figure in white sometimes appears to purge them, leaving only bitter frost and traces of ink."
+      }
+    },
     "cth_npex_yin_ling_0": {
       "name": {
         "zh": "『御兽提督』殷翎",
@@ -1169,8 +1295,8 @@
         "en": "Cloud Sail"
       },
       "desc": {
-        "zh": "这艘旗舰身经百战并不断改良，已是火药与魔法结合的典范之作。",
-        "en": "Seasoned by countless battles and continually refitted, the flagship stands as a masterpiece of gunpowder and magic."
+        "zh": "云帆号以船首六发奔流开路，八门副炮以骤雨水弹、重炮、烈焰与炎霖火箭扫过敌阵。",
+        "en": "Cloud Sail opens with a six-shot bow salvo, then sweeps the enemy ranks with eight secondary guns firing Cloudburst shells, heavy shot, flame and fire-rain rockets."
       },
       "story": {
         "zh": "玉海舰队的船匠原本按远洋风浪造这艘船。云帆号升空后，他们仍用甲板上的铜铃报风向。龙口吐出水柱时，值更的炮手便奔向两舷，等旗号一落，把剩下的炮弹送下云层。",

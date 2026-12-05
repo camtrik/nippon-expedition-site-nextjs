@@ -353,6 +353,11 @@
   ],
   "abilities": [
     {
+      "k": { "zh": "浮海百兽苑", "en": "Floating Menagerie" },
+      "v": { "zh": "召唤座舰提供空中火力支援，每场战斗一次。", "en": "Summons her flagship for close air support once per battle." },
+      "form": { "zh": "主动 · 习得「狂澜主宰」后可学习", "en": "Active · can be learned after Sovereign of the Raging Tide" }
+    },
+    {
       "k": {
         "zh": "断浪斩（武器主动）",
         "en": "Wave-Severing Slash (Weapon Active)"

@@ -1,0 +1,53 @@
+{
+  "unit": "cth_npex_mengchong_0",
+  "name_cn": "艨艟斗舰",
+  "slug": "mengchong-sky-frigate",
+  "doc": null,
+  "abilities": [
+    {
+      "ref": "cth_npex_yunfan_crash",
+      "source": "npex"
+    },
+    {
+      "ref": "wh3_main_unit_passive_battle_harmony_yin",
+      "source": "vanilla"
+    },
+    {
+      "ref": "wh3_main_unit_passive_eye_of_the_dragon",
+      "source": "vanilla"
+    },
+    {
+      "ref": "wh3_main_unit_passive_single_entity",
+      "source": "vanilla"
+    }
+  ],
+  "attributes_from_db": [],
+  "traits_from_doc": [],
+  "stats_from_db": {
+    "recruit_cost": 4000,
+    "upkeep_cost": 800,
+    "num_men": 7,
+    "melee_attack": 20,
+    "melee_defence": 20,
+    "charge_bonus": 2,
+    "leadership": 90,
+    "armour": 90,
+    "hp": 5500,
+    "bonus_hp": 5492,
+    "speed": 52,
+    "fly_speed": 52,
+    "melee_damage": [
+      20,
+      6
+    ],
+    "melee_interval": 6,
+    "missile_damage": [
+      55,
+      195
+    ],
+    "range": 340,
+    "ammo": 160,
+    "reload": 10,
+    "resist_missile": 20
+  }
+}

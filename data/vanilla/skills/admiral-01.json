@@ -5,7 +5,7 @@
   "set_key": "cth_npex_skill_set_admiral_01",
   "agent_type": "general",
   "agent_subtype": "cth_npex_admiral_01",
-  "node_count": 56,
+  "node_count": 57,
   "vanilla_skill_count": 40,
   "nodes": [
     {
@@ -565,6 +565,22 @@
       "parents": [
         {
           "node": "wh3_main_skill_node_cth_generic_campaign_2",
+          "link_type": "REQUIRED"
+        }
+      ]
+    },
+    {
+      "node": "cth_npex_skill_node_admiral_longxiang",
+      "node_source": "npex",
+      "skill": "cth_npex_skill_admiral_longxiang",
+      "tier": 7,
+      "indent": 1,
+      "points_on_creation": "0",
+      "required_num_parents": "1",
+      "visible_in_ui": true,
+      "parents": [
+        {
+          "node": "cth_npex_skill_node_admiral_artofwar",
           "link_type": "REQUIRED"
         }
       ]

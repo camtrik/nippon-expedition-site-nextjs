@@ -62,7 +62,7 @@
   "stats_from_db": {
     "recruit_cost": 3000,
     "upkeep_cost": 750,
-    "num_men": 7,
+    "num_men": 9,
     "melee_attack": 20,
     "melee_defence": 20,
     "charge_bonus": 2,

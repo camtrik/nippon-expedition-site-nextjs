@@ -41,8 +41,8 @@
         {
           "key": "cth_npex_skill_yin_ling_unique_beasts",
           "name": {
-            "zh": "浮海百兽苑",
-            "en": "Menagerie of the Open Sea"
+            "zh": "百兽行宫",
+            "en": "Palace of Beasts"
           },
           "desc": {
             "zh": "殷翎打造的百兽行宫，利爪与坚鳞在这里愈发厚重坚固。",
@@ -214,13 +214,42 @@
           "icon": "cth_npex_skill_yin_ling_unique_capstone.png",
           "reuse": false,
           "unlock": {
-            "zh": "前置：浮海百兽苑、真龙天威、如履平地、快行先锋",
-            "en": "Requires Menagerie of the Open Sea, Might of the True Dragon, Sure-Footed, Swift Vanguard"
+            "zh": "前置：百兽行宫、真龙天威、如履平地、快行先锋",
+            "en": "Requires Palace of Beasts, Might of the True Dragon, Sure-Footed, Swift Vanguard"
           },
           "hub": {
             "zh": "需 3/4",
             "en": "3 of 4"
           }
+        },
+        {
+          "key": "cth_npex_skill_yin_ling_baishouyuan",
+          "name": {
+            "zh": "浮海百兽苑",
+            "en": "Floating Menagerie"
+          },
+          "desc": {
+            "zh": "殷翎可召唤座舰「浮海百兽苑」加入战斗。青铜灵柱与悬吊星盘托起双体巨舟，以龙首重炮与回廊火箭倾泻火力。",
+            "en": "Yin Ling can summon her flagship, Floating Menagerie, to join the battle. Raised on bronze spirit pillars around a spinning armillary, the twin-hulled vessel rains fire from dragon prows and gallery rockets."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『浮海百兽苑』",
+                  "en": "Ability: \"Floating Menagerie\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_yin_ling_baishouyuan.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 25 解锁 · 前置：狂澜主宰",
+            "en": "Unlocks at rank 25 · Requires Sovereign of the Raging Tide"
+          },
+          "hub": null
         }
       ]
     },

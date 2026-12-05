@@ -20,7 +20,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_0",
+      "node": "cth_npex_yqs_node_combat_0",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_blade_master_starter",
       "tier": 0,
@@ -42,7 +42,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_campaign_01",
+      "node": "cth_npex_yqs_node_campaign_01",
       "node_source": "npex",
       "skill": "wh2_main_skill_all_hero_assist_army_training",
       "tier": 0,
@@ -75,7 +75,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_actions_dummy",
+      "node": "cth_npex_yqs_node_actions_dummy",
       "node_source": "npex",
       "skill": "cth_npex_skill_tachibana_actions_dummy",
       "tier": 0,
@@ -97,7 +97,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_generic_0",
+      "node": "cth_npex_yqs_node_generic_0",
       "node_source": "npex",
       "skill": "wh3_main_skill_cth_all_unique_magic_resist",
       "tier": 1,
@@ -124,7 +124,7 @@
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_1_1",
+      "node": "cth_npex_yqs_node_combat_1_1",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_devastating_charge",
       "tier": 1,
@@ -134,7 +134,7 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_0",
+          "node": "cth_npex_yqs_node_combat_0",
           "link_type": "REQUIRED"
         }
       ]
@@ -151,7 +151,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_campaign_02",
+      "node": "cth_npex_yqs_node_campaign_02",
       "node_source": "npex",
       "skill": "wh2_main_skill_all_hero_passive_spread_public_order",
       "tier": 1,
@@ -173,7 +173,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_generic_1",
+      "node": "cth_npex_yqs_node_generic_1",
       "node_source": "npex",
       "skill": "wh3_main_skill_cth_all_unique_missile_resist",
       "tier": 2,
@@ -200,7 +200,7 @@
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_1_2",
+      "node": "cth_npex_yqs_node_combat_1_2",
       "node_source": "npex",
       "skill": "wh_main_skill_all_lord_self_full_plate_armour_2",
       "tier": 2,
@@ -210,13 +210,13 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_0",
+          "node": "cth_npex_yqs_node_combat_0",
           "link_type": "REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_campaign_03",
+      "node": "cth_npex_yqs_node_campaign_03",
       "node_source": "npex",
       "skill": "wh2_main_skill_all_hero_hinder_settlement_assault_garrison",
       "tier": 2,
@@ -243,7 +243,7 @@
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_1_3",
+      "node": "cth_npex_yqs_node_combat_1_3",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_hard_to_hit",
       "tier": 3,
@@ -253,13 +253,13 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_0",
+          "node": "cth_npex_yqs_node_combat_0",
           "link_type": "REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_campaign_04",
+      "node": "cth_npex_yqs_node_campaign_04",
       "node_source": "npex",
       "skill": "wh2_main_skill_all_hero_hinder_agent_wound",
       "tier": 3,
@@ -286,7 +286,7 @@
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_1_4",
+      "node": "cth_npex_yqs_node_combat_1_4",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_deadly_blade",
       "tier": 4,
@@ -296,13 +296,13 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_0",
+          "node": "cth_npex_yqs_node_combat_0",
           "link_type": "REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_campaign_05",
+      "node": "cth_npex_yqs_node_campaign_05",
       "node_source": "npex",
       "skill": "wh2_main_skill_all_hero_hinder_army_assault_units",
       "tier": 4,
@@ -341,7 +341,7 @@
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_2",
+      "node": "cth_npex_yqs_node_combat_2",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_foe-seeker",
       "tier": 5,
@@ -351,25 +351,25 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_1_1",
+          "node": "cth_npex_yqs_node_combat_1_1",
           "link_type": "SUBSET_REQUIRED"
         },
         {
-          "node": "cth_npex_skill_node_tachibana_combat_1_2",
+          "node": "cth_npex_yqs_node_combat_1_2",
           "link_type": "SUBSET_REQUIRED"
         },
         {
-          "node": "cth_npex_skill_node_tachibana_combat_1_3",
+          "node": "cth_npex_yqs_node_combat_1_3",
           "link_type": "SUBSET_REQUIRED"
         },
         {
-          "node": "cth_npex_skill_node_tachibana_combat_1_4",
+          "node": "cth_npex_yqs_node_combat_1_4",
           "link_type": "SUBSET_REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_campaign_06",
+      "node": "cth_npex_yqs_node_campaign_06",
       "node_source": "npex",
       "skill": "wh2_main_skill_all_hero_reduce_action_cost",
       "tier": 5,
@@ -380,7 +380,7 @@
       "parents": []
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_3_1",
+      "node": "cth_npex_yqs_node_combat_3_1",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_wound-maker",
       "tier": 6,
@@ -390,13 +390,13 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_2",
+          "node": "cth_npex_yqs_node_combat_2",
           "link_type": "REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_3_2",
+      "node": "cth_npex_yqs_node_combat_3_2",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_scarred_veteran_2",
       "tier": 7,
@@ -406,13 +406,13 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_2",
+          "node": "cth_npex_yqs_node_combat_2",
           "link_type": "REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_3_3",
+      "node": "cth_npex_yqs_node_combat_3_3",
       "node_source": "npex",
       "skill": "wh2_dlc11_skill_all_lord_self_fleet-footed",
       "tier": 8,
@@ -422,13 +422,13 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_2",
+          "node": "cth_npex_yqs_node_combat_2",
           "link_type": "REQUIRED"
         }
       ]
     },
     {
-      "node": "cth_npex_skill_node_tachibana_combat_3_4",
+      "node": "cth_npex_yqs_node_combat_3_4",
       "node_source": "npex",
       "skill": "wh_main_skill_all_all_self_blade_shield",
       "tier": 9,
@@ -438,7 +438,7 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_2",
+          "node": "cth_npex_yqs_node_combat_2",
           "link_type": "REQUIRED"
         }
       ]
@@ -454,19 +454,19 @@
       "visible_in_ui": true,
       "parents": [
         {
-          "node": "cth_npex_skill_node_tachibana_combat_3_1",
+          "node": "cth_npex_yqs_node_combat_3_1",
           "link_type": "SUBSET_REQUIRED"
         },
         {
-          "node": "cth_npex_skill_node_tachibana_combat_3_2",
+          "node": "cth_npex_yqs_node_combat_3_2",
           "link_type": "SUBSET_REQUIRED"
         },
         {
-          "node": "cth_npex_skill_node_tachibana_combat_3_3",
+          "node": "cth_npex_yqs_node_combat_3_3",
           "link_type": "SUBSET_REQUIRED"
         },
         {
-          "node": "cth_npex_skill_node_tachibana_combat_3_4",
+          "node": "cth_npex_yqs_node_combat_3_4",
           "link_type": "SUBSET_REQUIRED"
         }
       ]

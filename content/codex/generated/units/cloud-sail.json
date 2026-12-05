@@ -6,8 +6,8 @@
     "en": "Cloud Sail"
   },
   "desc": {
-    "zh": "这艘旗舰身经百战并不断改良，已是火药与魔法结合的典范之作。",
-    "en": "Seasoned by countless battles and continually refitted, the flagship stands as a masterpiece of gunpowder and magic."
+    "zh": "云帆号以船首六发奔流开路，八门副炮以骤雨水弹、重炮、烈焰与炎霖火箭扫过敌阵。",
+    "en": "Cloud Sail opens with a six-shot bow salvo, then sweeps the enemy ranks with eight secondary guns firing Cloudburst shells, heavy shot, flame and fire-rain rockets."
   },
   "story": [
     {
@@ -73,7 +73,7 @@
   "stats": {
     "recruit_cost": 3000,
     "upkeep_cost": 750,
-    "num_men": 7,
+    "num_men": 9,
     "melee_attack": 20,
     "melee_defence": 20,
     "charge_bonus": 2,

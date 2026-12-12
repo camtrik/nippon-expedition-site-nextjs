@@ -1,0 +1,83 @@
+{
+  "admirals": {
+    "_comment": "照工坊页「水师提督」那张图（build.py 的 admirals()）。沈长风、殷翎的名字与称号取图鉴；三席水师提督没有个人图鉴页，名字写在这里，都链到 /chars/fleet-admiral。",
+    "title": {
+      "zh": "水师提督",
+      "en": "The Admirals"
+    },
+    "lede": {
+      "zh": "**水师府**机制可以培养强大的水师提督。每名提督有自己的成长路线，擅长带领不同种类的部队。",
+      "en": "The **Jade Sea Admiralty** trains powerful admirals. Each has their own growth path and excels at leading a different kind of troops."
+    },
+    "lead_label": {
+      "zh": "擅长统领",
+      "en": "Specialises in"
+    },
+    "items": [
+      {
+        "slug": "shen-changfeng",
+        "look": "shen-changfeng",
+        "lead": {
+          "zh": "禁卫部队",
+          "en": "Imperial Guard units"
+        }
+      },
+      {
+        "slug": "yin-ling",
+        "look": "yin-ling",
+        "lead": {
+          "zh": "怪兽与战兽",
+          "en": "Monsters and war beasts"
+        }
+      },
+      {
+        "slug": "fleet-admiral",
+        "look": "fleet-admiral-01",
+        "name": {
+          "zh": "先登将帅",
+          "en": "Vanguard Marshal"
+        },
+        "epithet": {
+          "zh": "先登",
+          "en": "First Aboard"
+        },
+        "lead": {
+          "zh": "步兵部队",
+          "en": "Infantry"
+        }
+      },
+      {
+        "slug": "fleet-admiral",
+        "look": "fleet-admiral-02",
+        "name": {
+          "zh": "炮兵统领",
+          "en": "Ordnance Master"
+        },
+        "epithet": {
+          "zh": "炮令",
+          "en": "Order to Fire"
+        },
+        "lead": {
+          "zh": "火器与炮兵",
+          "en": "Gunpowder and artillery"
+        }
+      },
+      {
+        "slug": "fleet-admiral",
+        "look": "fleet-admiral-03",
+        "name": {
+          "zh": "骑兵统帅",
+          "en": "Cavalry Marshal"
+        },
+        "epithet": {
+          "zh": "驭潮",
+          "en": "Tide-Reader"
+        },
+        "lead": {
+          "zh": "骑兵部队",
+          "en": "Cavalry"
+        }
+      }
+    ]
+  }
+}

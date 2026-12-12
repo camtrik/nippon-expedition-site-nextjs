@@ -2,12 +2,12 @@
 // scripts/export-codex.ts 生成的 content/codex/generated/…，在这里合成页面要的形状。
 //
 // 排序和分组不在这里定：兵种照 content/home/units.json 的分组与顺序（简介页那一排兵牌
-// 也是它），人物照 content/home/lords.json 的出场顺序。两边对不上（图鉴有、简介没有，
+// 也是它），人物照简介页（水师提督 → 远征同伴 → 通用领主与英雄）的出场顺序。两边对不上（图鉴有、简介没有，
 // 或者反过来）一律报错——那种错在页面上只会表现为「某个兵种不见了」。
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 
-import { lords, units as homeUnits } from './home'
+import { homeCharOrder, units as homeUnits } from './home'
 import {
   CodexChar,
   CodexUnit,
@@ -219,10 +219,8 @@ export const unitBySlug = (slug: string) => allUnits.find((u) => u.slug === slug
 
 // ---- 人物 ----------------------------------------------------------------------
 
-/** 简介页「新的领主和英雄」里的出场顺序；那里没列的人物排在最后 */
-const order = lords.rows
-  .flatMap((r) => r.items)
-  .flatMap((it) => it.people?.map((p) => p.slug) ?? (it.slug ? [it.slug] : []))
+/** 简介页人物区块里的出场顺序；那里没列的人物排在最后 */
+const order = homeCharOrder
 
 export const allChars: Char[] = [...charFiles.values()]
   .sort((a, b) => {

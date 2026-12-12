@@ -1,201 +1,154 @@
 {
   "overview": {
+    "_comment": "照工坊页：两条简介，加页首那排前置与附包卡。卡上的一句说明是为网站重写的口语版，和 art_source/workshop_page/build.py 的 LINK_CARDS 不再逐字相同。cover 对应 assets/packs/<cover>.webp。",
     "title": {
       "zh": "简介",
       "en": "Overview"
     },
     "items": [
       {
-        "zh": "一个新的震旦可玩派系",
-        "en": "A new playable Grand Cathay faction"
+        "zh": "一个新的震旦可玩派系，登陆点在 IEE 地图尼朋的修気寺附近",
+        "en": "A new playable Grand Cathay faction, landing near Shugen-ji in Nippon on the IEE map"
       },
       {
-        "zh": "3 名传奇领主、5 名传奇英雄、33 个兵种图鉴条目，以及巫女法系、水师府和远征同伴系统。",
-        "en": "Three Legendary Lords, five Legendary Heroes, 33 unit entries in the codex, the Miko spell lore, and the Jade Sea Admiralty and Expedition Companions systems."
+        "zh": "3 名传奇领主、5 名传奇英雄、33 种兵种，巫女法系、水师府与远征同伴系统",
+        "en": "3 Legendary Lords, 5 Legendary Heroes, 33 units, the Lore of the Miko, the Jade Sea Admiralty and the Expedition Companions system"
+      }
+    ],
+    "packs_label": {
+      "zh": "前置与附包",
+      "en": "Requirements and add-ons"
+    },
+    "groups": {
+      "required": {
+        "zh": "必需",
+        "en": "Required"
+      },
+      "optional": {
+        "zh": "可选",
+        "en": "Optional"
+      }
+    },
+    "packs": [
+      {
+        "cover": "en",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790908523",
+        "tone": "required",
+        "name": {
+          "zh": "远征尼朋 · 英文翻译",
+          "en": "Nippon Expedition · English Translation"
+        },
+        "tag": {
+          "zh": "英文玩家必需",
+          "en": "Required for English"
+        },
+        "note": {
+          "zh": "把整个 mod 翻成英文。本体只有中文。",
+          "en": "Translates the whole mod into English. The main mod is Chinese only."
+        }
       },
       {
-        "zh": "自动搬家一些原版传奇领主到尼朋以及尼朋周边区域（可在 MCT 中关闭）",
-        "en": "Relocates vanilla legendary lords to Nippon and the lands around it (can be switched off in MCT)"
+        "cover": "voices",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3821219934",
+        "tone": "optional",
+        "name": {
+          "zh": "远征尼朋 · 角色配音包",
+          "en": "Nippon Expedition · Character Voice Pack"
+        },
+        "tag": {
+          "zh": "配音",
+          "en": "Voices"
+        },
+        "note": {
+          "zh": "给沈长风和纱代配上语音。纱代可以在 MCT 里选中文或日语。",
+          "en": "Voice lines for Shen Changfeng and Sayo. Sayo can speak Chinese or Japanese, set in MCT."
+        }
       },
       {
+        "cover": "iee",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3007996493",
+        "tone": "required",
+        "name": {
+          "zh": "Immortal Empires Expanded",
+          "en": "Immortal Empires Expanded"
+        },
+        "tag": {
+          "zh": "必需前置",
+          "en": "Required"
+        },
+        "note": {
+          "zh": "提供尼朋和其他新区域的地图。",
+          "en": "Provides the map of Nippon and the other new regions."
+        }
+      },
+      {
+        "cover": "iee-zh",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3008451029",
+        "tone": "required",
+        "only": "zh",
+        "name": {
+          "zh": "IEE 中文汉化",
+          "en": "IEE Chinese Translation"
+        },
+        "tag": {
+          "zh": "中文玩家必需",
+          "en": "Required for Chinese"
+        },
+        "note": {
+          "zh": "把 IEE 新加的地名、派系和事件翻成中文。",
+          "en": "Translates IEE's new regions, factions and events into Chinese."
+        }
+      },
+      {
+        "cover": "mixer",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2859968660",
+        "tone": "required",
+        "name": {
+          "zh": "Mixu's Unlocker (MIXER)",
+          "en": "Mixu's Unlocker (MIXER)"
+        },
+        "tag": {
+          "zh": "必需前置",
+          "en": "Required"
+        },
+        "note": {
+          "zh": "玉海舰队占的是 MIXER 预留的阵营位。",
+          "en": "The Jade Sea Fleet takes one of MIXER's reserved faction slots."
+        }
+      },
+      {
+        "cover": "mct",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2927955021",
+        "tone": "optional",
+        "name": {
+          "zh": "Mod Configuration Tool (MCT)",
+          "en": "Mod Configuration Tool (MCT)"
+        },
+        "tag": {
+          "zh": "可选",
+          "en": "Optional"
+        },
+        "note": {
+          "zh": "在游戏里改本 mod 的设置，比如关掉领主搬家、换纱代的配音语言。",
+          "en": "Change the mod's settings in game, like turning off lord relocation or switching Sayo's voice language."
+        }
+      },
+      {
+        "cover": "compass",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851202241",
+        "tone": "optional",
         "name": {
           "zh": "星月罗盘 Beta",
           "en": "Star and Moon Compass Beta"
         },
+        "tag": {
+          "zh": "测试子包",
+          "en": "Test submod"
+        },
         "note": {
-          "zh": "独立测试子包。游玩玉海舰队时，将震旦的五行罗盘替换为星月罗盘。英文客户端请同时启用[英文附包](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)。",
-          "en": "An optional test submod that replaces the Wu Xing Compass when you play as the Jade Sea Fleet. For English, also enable the [English translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)."
+          "zh": "还在测试。玩玉海舰队时，五行罗盘会换成星月罗盘。英文玩家还要装[英文附包](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)。",
+          "en": "Still in testing. When you play the Jade Sea Fleet, the Wu Xing Compass becomes the Star and Moon Compass. English players also need the [English translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)."
         }
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3845857857",
-        "name": {
-          "zh": "远征尼朋 · SFO 兼容包",
-          "en": "Nippon Expedition · SFO Compatibility Patch"
-        },
-        "note": {
-          "zh": "DoubleFishes 制作的社区兼容包，为 SFO: Grimhammer III 调整玉海舰队的兵种、角色和坐骑数值。",
-          "en": "A community patch by DoubleFishes that rebalances the Jade Sea Fleet's units, characters and mounts for SFO: Grimhammer III."
-        }
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792001152",
-        "name": {
-          "zh": "远征尼朋 · NRS 兼容包",
-          "en": "Nippon Expedition · Nippon Rising Sun Compatibility Patch"
-        },
-        "note": {
-          "zh": "[Nippon, Land of the Rising Sun](https://steamcommunity.com/workshop/filedetails/?id=3770643554)（NRS）兼容子 mod。可选，两者同时使用时需要。",
-          "en": "[Nippon, Land of the Rising Sun](https://steamcommunity.com/workshop/filedetails/?id=3770643554) (NRS) compatibility submod. Optional, needed only when running both mods together."
-        },
-        "points": [
-          {
-            "zh": "修复了启动 NRS 时定居点模型不显示，其他派系无法占领定居点等问题",
-            "en": "Fixes settlement models not rendering, and other factions being unable to occupy settlements, while NRS is running"
-          },
-          {
-            "zh": "增加了一系列尼朋兵种招募建筑，震旦的派系可以通过任务解锁尼朋系列建筑（玉海舰队默认解锁）",
-            "en": "Adds a series of Nippon unit-recruitment buildings, which Cathay factions can unlock through missions (unlocked by default for the Jade Sea Fleet)"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792252212",
-        "name": {
-          "zh": "远征尼朋 · 震旦机制兼容包",
-          "en": "Nippon Expedition · Cathay Mechanics Compatibility Patch"
-        },
-        "note": {
-          "zh": "震旦机制兼容子 mod。已支持：",
-          "en": "Cathay mechanics compatibility submod. Currently supports:"
-        },
-        "points": [
-          {
-            "zh": "[五行罗盘大修](https://steamcommunity.com/sharedfiles/filedetails/?id=3727513610)",
-            "en": "[Cathay Compass Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3727513610)"
-          },
-          {
-            "zh": "[南皋工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3723969862)",
-            "en": "[Cathay Mechanism Expansion: Nan-Gau Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3723969862)"
-          },
-          {
-            "zh": "[与龙同行](https://steamcommunity.com/sharedfiles/filedetails/?id=2789903784)",
-            "en": "[Walking with Dragons (DEER24 Cathay)](https://steamcommunity.com/sharedfiles/filedetails/?id=2789903784)"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792695478",
-        "name": {
-          "zh": "远征尼朋 · 溟龙胤隐兵种兼容包",
-          "en": "Nippon Expedition · Yin-Yin Unit Compatibility Patch"
-        },
-        "note": {
-          "zh": "[溟龙胤隐](https://steamcommunity.com/sharedfiles/filedetails/?id=2989226363)兵种兼容子 mod。可选，两者同时使用时需要。",
-          "en": "[Roar of the Jade Sea: Yin-Yin, the Sea Dragon](https://steamcommunity.com/sharedfiles/filedetails/?id=2989226363) unit compatibility submod. Optional, needed only when running both mods together."
-        },
-        "points": [
-          {
-            "zh": "震旦的派系可以招募胤隐 mod 的兵种",
-            "en": "Cathay factions can recruit the units added by the Yin-Yin mod"
-          },
-          {
-            "zh": "玉海舰队的旗舰新增「海贼舱」建筑链",
-            "en": "A new Corsair Berth chain on the Jade Sea Fleet's flagship"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3795596611",
-        "name": {
-          "zh": "远征尼朋 · 兵戈天下兵种兼容包",
-          "en": "Nippon Expedition · War under Heaven Unit Compatibility Patch"
-        },
-        "note": {
-          "zh": "[兵戈天下](https://steamcommunity.com/sharedfiles/filedetails/?id=3297754796)兵种兼容子 mod。可选，两者同时使用时需要。",
-          "en": "[War under Heaven](https://steamcommunity.com/sharedfiles/filedetails/?id=3297754796) unit compatibility submod. Optional, needed only when running both mods together."
-        },
-        "points": [
-          {
-            "zh": "玉海舰队可以在旗舰上招募卫东列省的特色兵种，开局即可招",
-            "en": "The Jade Sea Fleet can recruit the Eastern Provinces' special units aboard the flagship, from the start of the campaign"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3799752801",
-        "name": {
-          "zh": "远征尼朋 · 科技树兼容包",
-          "en": "Nippon Expedition · Tech Tree Compatibility"
-        },
-        "note": {
-          "zh": "[WH3 Tech-tree Combination](https://steamcommunity.com/sharedfiles/filedetails/?id=3117083206) 科技树兼容子 mod。可选，两者同时使用时需要。",
-          "en": "[WH3 Tech-tree Combination](https://steamcommunity.com/sharedfiles/filedetails/?id=3117083206) tech-tree compatibility submod. Optional, needed only when running both mods together."
-        },
-        "points": [
-          {
-            "zh": "把该 mod 给震旦做的那条 73 节点支线接进玉海舰队的科技面板",
-            "en": "Brings that mod's 73-node Cathay branch into the Jade Sea Fleet's technology panel"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816610137",
-        "name": {
-          "zh": "远征尼朋 · 与龙同行兼容包",
-          "en": "Nippon Expedition · Walking with Dragons Compatibility Patch"
-        },
-        "note": {
-          "zh": "[与龙同行](https://steamcommunity.com/sharedfiles/filedetails/?id=2789903784)兼容子 mod。可选，两者同时使用时需要。",
-          "en": "[Walking with Dragons](https://steamcommunity.com/sharedfiles/filedetails/?id=2789903784) compatibility submod. Optional, needed only when running both mods together."
-        },
-        "points": [
-          {
-            "zh": "玉海舰队与震旦各派系可以互相合邦",
-            "en": "The Jade Sea Fleet and every Cathay faction can confederate each other again"
-          },
-          {
-            "zh": "玉海舰队可以招募与龙同行开局开放的 14 支精英部队",
-            "en": "The Jade Sea Fleet can recruit the 14 Regiments of Renown Walking with Dragons opens at the start"
-          },
-          {
-            "zh": "玉海舰队不受「天朝局势」影响；部分自制兵种可以用军功升级",
-            "en": "The Jade Sea Fleet is not affected by the State of the Celestial Empire; some of its own units can be upgraded with merit"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817854329",
-        "name": {
-          "zh": "远征尼朋 · 巧匠行会兼容包",
-          "en": "Nippon Expedition · Artists' Guild Compatibility"
-        },
-        "note": {
-          "zh": "[巧匠行会](https://steamcommunity.com/sharedfiles/filedetails/?id=2789850920)兼容子 mod。可选，两者同时使用时需要。",
-          "en": "[Artists' Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=2789855135) compatibility submod. Optional, needed only when running both mods together."
-        },
-        "points": [
-          {
-            "zh": "玉海舰队可以使用巧匠行会的震旦锻造",
-            "en": "The Jade Sea Fleet can use the Cathay forge from Artists' Guild"
-          }
-        ]
-      },
-      {
-        "url": "https://steamcommunity.com/workshop/filedetails/?id=3790907897",
-        "name": {
-          "zh": "远征尼朋 · 周边 AI 强化",
-          "en": "Nippon Expedition · Stronger Surrounding AI"
-        },
-        "note": {
-          "zh": "AI 强化子 mod，可选。对整体 AI 进行了强化，并且对尼朋以及震旦周边的 AI 进行一些特殊强化。",
-          "en": "Stronger AI submod, optional. It strengthens the AI across the whole map, with extra tuning for Nippon and the lands around Cathay."
-        }
-      },
-      {
-        "zh": "**需要 MIXER 和 IEE 扩展**：[Immortal Empires Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3007996493) 与 [Mixu's Unlocker](https://steamcommunity.com/sharedfiles/filedetails/?id=2859968660)；可选 [Mod Configuration Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=2927955021)",
-        "en": "**Requires MIXER and IEE**: [Immortal Empires Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3007996493) and [Mixu's Unlocker](https://steamcommunity.com/sharedfiles/filedetails/?id=2859968660); optional [Mod Configuration Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=2927955021)"
       }
     ]
   }

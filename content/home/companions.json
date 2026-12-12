@@ -1,7 +1,7 @@
 {
   "companions": {
     "title": {
-      "zh": "远征同伴系统",
+      "zh": "远征同伴",
       "en": "Expedition Companions"
     },
     "lede": {
@@ -225,6 +225,10 @@
         "name": {
           "zh": "「雪墨剑仙」叶清霜",
           "en": "Ye Qingshuang, the Snow-and-Ink Sword Immortal"
+        },
+        "rank": {
+          "zh": "传奇英雄 · 剑士",
+          "en": "Legendary Hero · Swordswoman"
         },
         "chapters": [
           {

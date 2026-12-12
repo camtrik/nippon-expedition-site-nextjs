@@ -91,8 +91,26 @@
     padding: 128px 0 48px;
   }
 
-  .lords > li {
-    gap: var(--s-3);
+  .portrait {
+    width: 80px;
+  }
+
+  .admirals {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--s-3) 12px;
+  }
+
+  .donate {
+    padding: var(--s-3) var(--s-2);
+  }
+
+  .shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 14px;
+  }
+
+  .plate__note {
+    font-size: 13px;
   }
 
   .victory__card {

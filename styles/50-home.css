@@ -1,7 +1,6 @@
-/* 简介页。设计稿 design/远征尼朋官网.dc.html:73-431。
-   节奏是「夜 → 日 → 夜 → 日」：hero 夜，五个区块日，胜利路线夜，四个参考区块日。
-   ⚠️ 胜利路线夹在 buildings 和 relocations 之间，不是排在九个区块之后——
-   设计稿把它写在 bd.isBuildings 分支里（:367），和旧站 home.html 的顺序一致。 */
+/* 简介页。设计稿 design/远征尼朋官网.dc.html:73-431；区块分布照工坊页。
+   节奏是「夜 → 日 → 夜 → 日」：hero 夜，五个内容区块日（简介 / 水师提督 / 远征同伴 /
+   通用领主与英雄 / 兵种），胜利路线夜，三个参考区块日（战役调整 / 兼容子 mod / 鸣谢）。 */
 
 /* ---- hero（夜） ---- */
 
@@ -222,222 +221,256 @@
   color: var(--granite);
 }
 
-/* 子 mod 卡片网格收在 <details> 里，默认收起。summary 保留原来「眉标 + 横线」的样子，
-   右端加一个 +/−（同 FAQ），整行可点。 */
-.overview__packs {
-  margin: var(--s-4) 0 0;
+/* 前置与附包、兼容子 mod：工坊封面陈列。封面是这组卡最强的素材，站在最上面，文字退到下面当展签。
+   不加卡框，封面直接立在纸面上；必需与可选只靠分组名区分。
+   整张可点靠名字的 ::after 铺满（说明里可能还有自己的链接，不能 a 套 a）。 */
+.overview__packs-label {
+  margin: var(--s-4) 0 var(--s-2);
 }
 
-.overview__packs-summary {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 12px 0;
-  cursor: pointer;
-  list-style: none;
-}
-
-.overview__packs-summary::-webkit-details-marker {
-  display: none;
-}
-
-/* 收起时这一行是唯一的入口，所以不用 11px 的灰色眉标，而是正文级的粗体标题 */
-.overview__packs-head {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 19px;
+.shelf__group {
+  margin: 0 0 16px;
+  font-size: 15px;
   font-weight: 700;
-  letter-spacing: var(--tracking-tight);
-  text-transform: none;
-  line-height: 1.3;
   color: var(--ink);
-  transition: color 0.18s ease;
 }
 
-.overview__packs-summary:hover .overview__packs-head {
-  color: var(--clay);
+.shelf + .shelf__group {
+  margin-top: 44px;
 }
 
-.overview__packs-count {
-  padding: 2px 10px;
-  border-radius: var(--r-pill);
-  background: var(--jade-soft);
-  font-size: 13px;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0;
-  color: var(--clay);
-}
-
-.overview__packs-rule {
-  flex: 1 1 auto;
-  height: 1px;
-  background: var(--dust);
-}
-
-.overview__packs-glyph {
-  flex: 0 0 auto;
-  font-size: 26px;
-  font-weight: 500;
-  line-height: 1;
-  color: var(--signal);
-}
-
-.overview__packs-glyph::before {
-  content: "+";
-}
-
-.overview__packs[open] .overview__packs-glyph::before {
-  content: "−";
-}
-
-.overview__packs-hint {
-  margin: 4px 0 var(--s-2);
-  font-size: 13.5px;
-  color: var(--slate);
-}
-
-.packs {
+.shelf {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 14px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  align-items: start;
+  gap: 30px 18px;
 }
 
-.pack {
+.plate {
+  position: relative;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  padding: 20px 22px;
-  background: var(--white);
-  border: 1px solid var(--rule-card);
-  border-radius: var(--r-card);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 }
 
-.pack__kind {
-  align-self: flex-start;
-  margin: 0 0 10px;
-  background: var(--bone);
+.plate:has(.plate__name:focus-visible) {
+  outline: 2px solid var(--signal);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+/* 只给一圈极淡的描边，防止深色封面糊进纸面 */
+.plate__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(27, 28, 28, 0.08), 0 10px 22px -14px rgba(19, 30, 44, 0.55);
+  transition: box-shadow 160ms ease;
+}
+
+.plate:hover .plate__img {
+  box-shadow: 0 0 0 2px var(--signal), 0 10px 22px -14px rgba(19, 30, 44, 0.55);
+}
+
+.plate__label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 2px 0;
+}
+
+.plate__tag {
+  font-size: 12.5px;
+  line-height: 1.45;
   color: var(--slate);
 }
 
-.pack__name {
-  margin: 0 0 var(--s-1);
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: var(--tracking-tight);
-  line-height: 1.35;
-}
-
-.pack__note {
-  margin: 0;
+.plate__name {
   font-size: 15px;
-  line-height: 1.75;
-  color: var(--granite);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: var(--tracking-tight);
+  color: var(--ink);
+  text-decoration: none;
 }
 
-.pack__points {
-  --dot-size: 14.5px;
-  --dot-pad-y: 6px;
-  --dot-top: 15px;
-  --dot-r: 4px;
-  margin-top: 10px;
+.plate__name::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
-.pack__cta {
-  margin-top: auto;
-  padding-top: 14px;
-  border-top: 1px dashed var(--rule-dash);
+.plate__name:focus-visible {
+  outline: none;
+}
+
+.plate:hover .plate__name {
+  color: var(--clay);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+.plate__note {
+  margin: 2px 0 0;
   font-size: 13.5px;
-  font-weight: 500;
-}
-
-.pack__foot {
-  margin-top: 14px;
-}
-
-.overview__requires {
-  margin: var(--s-3) 0 0;
-  font-size: 15.5px;
-  line-height: 1.8;
+  line-height: 1.6;
   color: var(--granite);
 }
 
-/* ---- 传奇领主 ---- */
+/* 说明里的链接压在铺满卡片的那层上面，单独可点 */
+.plate__note a {
+  position: relative;
+  z-index: 1;
+}
 
-.lords {
+.shelf + .units__more {
+  margin-top: 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plate__img {
+    transition: none;
+  }
+}
+
+/* ---- 水师提督：五张兵牌一排，下面是「擅长统领」 ---- */
+
+.admirals {
+  list-style: none;
+  margin: var(--s-4) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-3) var(--s-2);
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+}
+
+.admirals > li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.admirals .card {
+  width: 100%;
+  max-width: 168px;
+}
+
+.admiral__lead {
+  width: 100%;
+  max-width: 168px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--dust);
+}
+
+.admiral__lead .eyebrow {
+  color: var(--signal);
+}
+
+.admiral__lead-value {
+  margin: 3px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* ---- 人物行：远征同伴 / 通用领主与英雄。兵牌在左，文字在右，两列排 ---- */
+
+.people {
   list-style: none;
   margin: 0;
   padding: 0;
+  display: grid;
+  column-gap: var(--s-4);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
 }
 
-.lords > li {
+.person {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-4);
+  gap: var(--s-2);
   align-items: flex-start;
   padding: var(--s-3) 0;
   border-top: 1px solid var(--dust);
 }
 
-.lords__art {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-2);
-  /* ⚠️ 设计稿这里写的是 flex:0 0 auto——那一行三张卡的宽度（3×132+2×16=428px）
-     会在手机上把整页顶出横向滚动条。允许收缩，卡片自己换行。 */
-  flex: 0 1 auto;
-  max-width: 100%;
-  order: 0;
+.portrait {
+  flex: none;
+  width: 96px;
+  transition:
+    transform 160ms ease,
+    filter 160ms ease;
 }
 
-.lords__copy {
-  flex: 999 1 320px;
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 240 / 520;
+  object-fit: contain;
+  border-radius: var(--r-xs);
+}
+
+.person__copy {
+  flex: 1 1 auto;
   min-width: 0;
-  order: 1;
 }
 
-/* 美术位左右交替。设计稿按行索引算（i % 2），不是数据里的 side 字段。 */
-.lords > li:nth-child(even) .lords__art {
-  order: 2;
+.person__rank {
+  margin: 4px 0 6px;
 }
 
-.lords__kind {
-  margin: 0 0 6px;
-  color: var(--slate);
-}
-
-.lords__kind--legendary {
+.person__rank--legendary {
   color: var(--signal);
 }
 
-.lords__name {
-  margin: 0 0 6px;
-  font-size: 20px;
+.person__name {
+  margin: 0;
+  font-size: 19px;
   line-height: 1.3;
   font-weight: 700;
   letter-spacing: var(--tracking-tight);
+}
+
+.person__name a {
   color: var(--ink);
 }
 
-.lords__more,
+.person__name a:hover {
+  color: var(--clay);
+  text-decoration: none;
+}
+
+.person__epithet {
+  margin: 2px 0 0;
+  font-size: 13.5px;
+  color: var(--slate);
+}
+
+.person__desc {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--granite);
+}
+
+.person__chapters-label {
+  margin: var(--s-2) 0 0;
+}
+
 .units__more {
   display: inline-block;
-  margin-top: 12px;
+  margin-top: var(--s-2);
   font-size: 14.5px;
   font-weight: 500;
   text-decoration: underline;
-}
-
-.lords__body {
-  margin: 0;
-  max-width: 62ch;
-  font-size: 15.5px;
-  line-height: 1.7;
-  color: var(--granite);
 }
 
 /* ---- 兵牌 / 人物卡 ---- */
@@ -501,15 +534,7 @@
   --dot-r: 4px;
 }
 
-.companions {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: var(--s-4);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-}
-
+/* 同伴章节插画（人物页的羁绊一节在用） */
 .companion__scene {
   width: 100%;
   height: auto;
@@ -517,27 +542,6 @@
   object-fit: cover;
   border-radius: var(--r-md);
   background: var(--deep);
-}
-
-.companion__link {
-  display: block;
-  color: inherit;
-}
-
-.companion__link:hover {
-  text-decoration: none;
-}
-
-.companion__link:hover .companion__name {
-  color: var(--clay);
-}
-
-.companion__name {
-  margin: 12px 0 var(--s-1);
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: var(--tracking-tight);
-  color: var(--ink);
 }
 
 .chapters {
@@ -561,10 +565,41 @@
   font-weight: 700;
 }
 
-/* ---- 兵种 ---- */
+/* ---- 兵种：震旦 / 尼朋两大块（同工坊页），块内保留细分组 ---- */
+
+.unit-side + .unit-side {
+  margin-top: var(--s-5);
+}
+
+.unit-side__head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 var(--s-2);
+}
+
+.unit-side__name {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: var(--tracking-tight);
+  color: var(--ink);
+}
+
+.unit-side__count {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--slate);
+}
+
+.unit-side__rule {
+  flex: 1 1 auto;
+  align-self: center;
+  height: 1px;
+  background: var(--dust);
+}
 
 .unit-group + .unit-group {
-  margin-top: var(--s-4);
+  margin-top: var(--s-3);
 }
 
 .units {
@@ -574,34 +609,6 @@
   gap: 14px;
   margin: 12px 0 0;
   padding: 0;
-}
-
-/* ---- 建筑 ---- */
-
-.buildings {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.buildings > li {
-  padding: var(--s-3) 0;
-  border-top: 1px solid var(--dust);
-}
-
-.buildings h3 {
-  margin: 0 0 var(--s-1);
-  font-size: 19px;
-  font-weight: 700;
-  letter-spacing: var(--tracking-tight);
-  color: var(--ink);
-}
-
-.buildings p {
-  margin: 0;
-  font-size: 15.5px;
-  line-height: 1.8;
-  color: var(--granite);
 }
 
 /* ---- 胜利路线（夜） ---- */
@@ -774,7 +781,11 @@
   color: var(--granite);
 }
 
-/* ---- AI / 兼容 / 鸣谢 ---- */
+/* ---- 战役调整 / 兼容 / 鸣谢 ---- */
+
+.band__lede.campaign__reloc-lede {
+  margin-top: var(--s-4);
+}
 
 .band__lede {
   margin: 0 0 var(--s-2);
@@ -815,9 +826,43 @@
   text-decoration: none;
 }
 
+/* 页尾捐助：鸣谢之后一条横幅，左边一句话，右边两个按钮 */
+.donate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2) var(--s-3);
+  margin-top: var(--s-5);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-lg);
+  background: var(--surface-low);
+}
+
+.donate__label {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: var(--tracking-tight);
+  color: var(--ink);
+}
+
+.donate__note {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  color: var(--slate);
+}
+
+.donate__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* 只有指针设备才做悬停位移——触屏上这会变成点一下卡片跳一下 */
 @media (hover: hover) {
-  .card:hover {
+  .card:hover,
+  .portrait:hover {
     transform: translateY(-5px);
     filter: drop-shadow(0 12px 20px rgba(27, 28, 28, 0.24));
     text-decoration: none;

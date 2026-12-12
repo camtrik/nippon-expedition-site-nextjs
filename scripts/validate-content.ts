@@ -8,7 +8,7 @@ import { allChars, allUnits } from '../lib/content/codex'
 import { compatPage } from '../lib/content/compat-page'
 import { faq } from '../lib/content/faq'
 import { lore } from '../lib/content/lore'
-import { hero, overview, lords, companions, units, buildings, victory, relocations, ai, compat, credits } from '../lib/content/home'
+import { hero, overview, admirals, companions, generic, units, victory, campaign, compat, credits } from '../lib/content/home'
 import { latestReleased, mainReleases, submodReleases } from '../lib/content/releases'
 import { inline } from '../lib/content/inline'
 import { TAGS } from '../lib/content/schema'
@@ -38,7 +38,7 @@ function sweep(node: unknown, path: string) {
   for (const [k, v] of Object.entries(o)) if (k !== '_comment') sweep(v, `${path}.${k}`)
 }
 
-const home = { hero, overview, lords, companions, units, buildings, victory, relocations, ai, compat, credits }
+const home = { hero, overview, admirals, companions, generic, units, victory, campaign, compat, credits }
 sweep(home, 'home')
 sweep(faq, 'faq')
 sweep(lore, 'lore')
@@ -48,6 +48,16 @@ for (const c of allChars) sweep(c, `codex/chars/${c.slug}`)
 
 for (const c of allChars.filter((entry) => entry.companion)) {
   if (!companions.items.some((entry) => entry.slug === c.slug)) problems.push(`codex/chars/${c.slug}: 缺少同伴章节`)
+}
+// 简介页人物区块引用的人物和兵牌外观都要在图鉴里
+for (const it of [...admirals.items, ...generic.items]) {
+  const c = allChars.find((entry) => entry.slug === it.slug)
+  if (!c) problems.push(`home: ${it.slug} 不在图鉴里`)
+  else if (!c.looks.some((l) => l.key === it.look)) problems.push(`home: ${it.slug} 没有外观 ${it.look}`)
+}
+// 附包 / 兼容包卡片的封面
+for (const p of [...overview.packs, ...compat.packs]) {
+  if (!existsSync(join(process.cwd(), `assets/packs/${p.cover}.webp`))) problems.push(`home: 缺少封面 assets/packs/${p.cover}.webp`)
 }
 for (const c of companions.items) {
   if (!allChars.some((entry) => entry.slug === c.slug && entry.companion)) problems.push(`home/companions: ${c.slug} 缺少图鉴羁绊`)
@@ -100,7 +110,7 @@ if (problems.length) {
 }
 
 console.log('✓ content 校验通过')
-console.log(`  home 11 个区块 · overview ${overview.plain.length} 条 + ${overview.packs.length} 张卡 + ${overview.requires.length} 条收尾`)
+console.log(`  home ${Object.keys(home).length} 个区块 · 附包 ${overview.packs.length} 张卡 · 兼容包 ${compat.packs.length} 张卡`)
 console.log(`  faq ${faq.sections.length} 类 ${slugs.length} 问`)
 console.log(`  图鉴 兵种 ${allUnits.length} / 人物 ${allChars.length} · 背景故事 ${lore.chapters.length} 章 · 兼容性 ${compatPage.nodes.length} 个节点`)
 console.log(`  releases 本体 ${mainReleases.length} 条 / 子 mod ${submodReleases.length} 条`)

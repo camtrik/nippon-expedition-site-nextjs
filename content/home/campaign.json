@@ -1,0 +1,132 @@
+{
+  "campaign": {
+    "_comment": "照工坊页「战役调整」：先 AI 增强，再领主搬家表。AI 那三条细节工坊页没写，官网保留。",
+    "title": {
+      "zh": "战役调整",
+      "en": "Campaign Changes"
+    },
+    "ai": {
+      "lede": {
+        "zh": "尼朋资源较少，对尼朋势力的 AI 做了增强。",
+        "en": "Nippon is resource-poor, so the AI of its factions gets a boost."
+      },
+      "items": [
+        {
+          "zh": "**搬家领主与岛上氏族的 AI 强度大幅提升**：被搬到岛上的格里姆格·铁皮、『流放者』斯卡布兰德，以及岛上的原住民氏族奥本氏、山陽氏，其军队维护费、建造与招募费用、补员速率与经验加成被抬到原版头部 AI 传奇势力的水平，中期登陆尼朋时依然盘踞一方",
+          "en": "**Relocated lords and island clans get a large AI boost**: Grimgor Ironhide and Skarbrand the Exiled, relocated to the isles, plus the native Okumoto and Sanyo Clans, have their upkeep, construction and recruitment costs, replenishment and experience raised to the level of vanilla's strongest AI legendary factions, so they still hold ground when you land mid-campaign"
+        },
+        {
+          "zh": "奥本氏与山陽氏的 AI 会优先建造侍所与稻荷神社系列建筑。首府开局即为 4 级主城并自带旗本番。",
+          "en": "The Okumoto and Sanyo Clan AI prioritise the Samurai Hall and Inari Shrine chains. Their capitals start at level 4 with a Hatamoto Guard built."
+        },
+        {
+          "zh": "奥本氏与山陽氏的首领改为武士大将，附带不朽",
+          "en": "The Okumoto and Sanyo Clan leaders are replaced with immortal Samurai Taisho"
+        }
+      ],
+      "more": {
+        "zh": "进一步强化：可以订阅子 mod",
+        "en": "Want more: subscribe to"
+      },
+      "more_link": {
+        "url": "https://steamcommunity.com/workshop/filedetails/?id=3790907897",
+        "label": {
+          "zh": "远征尼朋 · 周边 AI 强化",
+          "en": "Nippon Expedition · Stronger Surrounding AI"
+        }
+      },
+      "more_tail": {
+        "zh": "。对整体 AI 进行了强化，并且对尼朋以及震旦周边的 AI 进行一些特殊强化。",
+        "en": ". It strengthens the AI across the whole map, with extra tuning for Nippon and the lands around Cathay."
+      }
+    },
+    "relocations": {
+      "lede": {
+        "zh": "自动搬家部分原版传奇领主到尼朋及周边（可在 MCT 中关闭）：",
+        "en": "Relocates some vanilla legendary lords to Nippon and the lands around it (switchable in MCT):"
+      },
+      "head": {
+        "lord": {
+          "zh": "领主",
+          "en": "Lord"
+        },
+        "dest": {
+          "zh": "落点",
+          "en": "New start"
+        }
+      },
+      "rows": [
+        {
+          "lord": {
+            "zh": "格里姆格·铁皮",
+            "en": "Grimgor Ironhide"
+          },
+          "dest": {
+            "zh": "大社（尼朋）",
+            "en": "The Great Shrine (Nippon)"
+          }
+        },
+        {
+          "lord": {
+            "zh": "『流放者』斯卡布兰德",
+            "en": "Skarbrand the Exiled"
+          },
+          "dest": {
+            "zh": "海門（尼朋）",
+            "en": "Kaimon (Nippon)"
+          }
+        },
+        {
+          "lord": {
+            "zh": "埃皮德穆斯",
+            "en": "Epidemius"
+          },
+          "dest": {
+            "zh": "岱罗（蛮荒迷域）",
+            "en": "Dai Loa (Primal Labyrinth)"
+          }
+        },
+        {
+          "lord": {
+            "zh": "纳卡里",
+            "en": "N'Kari"
+          },
+          "dest": {
+            "zh": "星沉之塔（艾利提斯失落群岛）",
+            "en": "Tower of the Fallen Stars (Lost Isles of Elithis)"
+          }
+        },
+        {
+          "lord": {
+            "zh": "司库克领主",
+            "en": "Lord Skrolk"
+          },
+          "dest": {
+            "zh": "桑马林（无际环沼）",
+            "en": "Sanmal (Great Enveloping Swamp)"
+          }
+        },
+        {
+          "lord": {
+            "zh": "拉卡斯",
+            "en": "Rakarth"
+          },
+          "dest": {
+            "zh": "天境（佰府）",
+            "en": "Haneuri (Hundred Counties)"
+          }
+        },
+        {
+          "lord": {
+            "zh": "『屠灭者』斯卡拉格",
+            "en": "Skrag the Slaughterer"
+          },
+          "dest": {
+            "zh": "立天险峰（黄陆）",
+            "en": "Mount Haneulbong (Noleu Highlands)"
+          }
+        }
+      ]
+    }
+  }
+}

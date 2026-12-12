@@ -1,0 +1,19 @@
+{
+  "generic": {
+    "_comment": "照工坊页「通用领主与英雄」。名字、定位、简介都取图鉴；look 是兵牌用的外观（武士大将放蓝甲那张，同工坊页）。",
+    "title": {
+      "zh": "通用领主与英雄",
+      "en": "Generic Lord & Hero"
+    },
+    "items": [
+      {
+        "slug": "samurai-taisho",
+        "look": "samurai-taisho-02"
+      },
+      {
+        "slug": "miko",
+        "look": "miko"
+      }
+    ]
+  }
+}

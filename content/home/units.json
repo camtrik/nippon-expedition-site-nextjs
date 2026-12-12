@@ -10,6 +10,7 @@
           "zh": "舰队",
           "en": "Fleet"
         },
+        "side": "cathay",
         "items": [
           {
             "slug": "jade-sea-warriors",
@@ -144,6 +145,7 @@
           "zh": "尼朋",
           "en": "Nippon"
         },
+        "side": "nippon",
         "items": [
           {
             "slug": "yari-ashigaru",
@@ -222,6 +224,7 @@
           "zh": "晓行众",
           "en": "Akatsuki-shu"
         },
+        "side": "nippon",
         "items": [
           {
             "slug": "akatsuki-shu-katana",
@@ -251,6 +254,7 @@
           "zh": "黎山",
           "en": "Mount Li"
         },
+        "side": "cathay",
         "items": [
           {
             "slug": "lishan-single-sword",
@@ -268,6 +272,26 @@
           }
         ]
       }
-    ]
+    ],
+    "sides": {
+      "cathay": {
+        "zh": "震旦",
+        "en": "Cathay"
+      },
+      "nippon": {
+        "zh": "尼朋",
+        "en": "Nippon"
+      }
+    },
+    "codex_note": {
+      "before": {
+        "zh": "每个兵种的数值、技能与招募建筑见",
+        "en": "Stats, abilities and recruitment buildings for every unit are in the "
+      },
+      "after": {
+        "zh": "。",
+        "en": "."
+      }
+    }
   }
 }

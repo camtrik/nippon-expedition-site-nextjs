@@ -27,32 +27,37 @@ export const Hero = obj({
   art_alt: Bilingual,
 })
 
-/** 简介区块的条目是个判别联合：带 url 的是子 mod 卡片，不带的是普通条目。 */
-export const OverviewPack = obj({
+/** 附包 / 兼容包卡片。cover 是 assets/packs/<cover>.webp；only 表示只在某一语言的页面出现。 */
+export const PackCard = obj({
+  cover: z.string(),
   url: z.string(),
   name: Bilingual,
+  tag: Bilingual,
   note: Bilingual,
-  points: z.array(Bilingual).optional(),
+  tone: z.enum(['required', 'optional']).optional(),
+  only: z.enum(['zh', 'en']).optional(),
 })
 export const Overview = obj({
   title: Bilingual,
-  items: z.array(z.union([OverviewPack, Bilingual])),
+  items: z.array(Bilingual),
+  packs_label: Bilingual,
+  /** 前置与附包分两组的组名：必需 / 可选（按 tone 分） */
+  groups: obj({ required: Bilingual, optional: Bilingual }),
+  packs: z.array(PackCard),
 })
 
-/** 领主行：要么一个人（slug+name），要么一组人（people[]）。二选一，不能都没有。 */
-export const LordItem = obj({
-  rank: z.enum(['legendary', 'generic']),
-  kind: Bilingual,
-  body: Bilingual,
-  slug: z.string().optional(),
-  name: Bilingual.optional(),
-  people: z.array(Slugged).optional(),
-}).refine((v) => Boolean(v.people?.length) !== Boolean(v.slug && v.name), {
-  message: '领主条目要么有 slug+name，要么有 people[]，不能都有也不能都没有',
-})
-export const Lords = obj({
+/** 水师提督。name / epithet 缺省时取图鉴里这个人物的名字和称号。 */
+export const Admirals = obj({
   title: Bilingual,
-  rows: z.array(obj({ side: z.enum(['left', 'right']), items: z.array(LordItem) })),
+  lede: Bilingual,
+  lead_label: Bilingual,
+  items: z.array(obj({
+    slug: z.string(),
+    look: z.string(),
+    name: Bilingual.optional(),
+    epithet: Bilingual.optional(),
+    lead: Bilingual,
+  })),
 })
 
 export const Companions = obj({
@@ -64,6 +69,8 @@ export const Companions = obj({
   items: z.array(obj({
     slug: z.string(),
     name: Bilingual,
+    /** 图鉴的定位标签不合适时在这里改（叶清霜：剑士） */
+    rank: Bilingual.optional(),
     chapters: z.array(obj({ title: Bilingual, art: z.string(), objective: Bilingual.optional() })).length(4),
   })),
   // ⚠️ 全站唯一一处「双语里包数组」——章节序号中文用壹贰叁肆、英文用 I II III IV。
@@ -71,14 +78,19 @@ export const Companions = obj({
   notes: z.array(Bilingual),
 })
 
-export const Units = obj({
+/** 通用领主与英雄：名字、定位、简介全取图鉴，这里只定顺序和兵牌外观。 */
+export const Generic = obj({
   title: Bilingual,
-  groups: z.array(obj({ name: Bilingual, items: z.array(Slugged) })),
+  items: z.array(obj({ slug: z.string(), look: z.string() })),
 })
 
-export const Buildings = obj({
+const UNIT_SIDES = ['cathay', 'nippon'] as const
+export const Units = obj({
   title: Bilingual,
-  items: z.array(obj({ name: Bilingual, body: Bilingual })),
+  groups: z.array(obj({ name: Bilingual, side: z.enum(UNIT_SIDES), items: z.array(Slugged) })),
+  sides: z.strictObject({ cathay: Bilingual, nippon: Bilingual }),
+  // 「句子—图鉴链接—句子」：链接是站内的，所以不能写进行内 Markdown（那边的链接一律当站外）
+  codex_note: obj({ before: Bilingual, after: Bilingual }),
 })
 
 /** tag / outcome 是设计稿要的，短期胜利的 tag 是站点自拟的编号，都允许缺。 */
@@ -97,30 +109,31 @@ export const Victory = obj({
   routes: z.array(VictoryCard),
 })
 
-export const Relocations = obj({
-  title: Bilingual,
-  lede: Bilingual,
-  head: obj({ lord: Bilingual, dest: Bilingual }),
-  rows: z.array(obj({ lord: Bilingual, dest: Bilingual })),
-})
-
 // more / more_link / more_tail 是手工拆开的「句子—链接—句子」，别归一化成一个字符串。
-export const Ai = obj({
+export const Campaign = obj({
   title: Bilingual,
-  lede: Bilingual,
-  items: z.array(Bilingual),
-  more: Bilingual,
-  more_link: obj({ url: z.string(), label: Bilingual }),
-  more_tail: Bilingual,
+  ai: obj({
+    lede: Bilingual,
+    items: z.array(Bilingual),
+    more: Bilingual,
+    more_link: obj({ url: z.string(), label: Bilingual }),
+    more_tail: Bilingual,
+  }),
+  relocations: obj({
+    lede: Bilingual,
+    head: obj({ lord: Bilingual, dest: Bilingual }),
+    rows: z.array(obj({ lord: Bilingual, dest: Bilingual })),
+  }),
 })
 
-export const Compat = obj({ title: Bilingual, items: z.array(Bilingual) })
+export const Compat = obj({ title: Bilingual, lede: Bilingual, packs: z.array(PackCard), more: Bilingual })
 
 export const Credits = obj({
   title: Bilingual,
   lede: Bilingual,
   items: z.array(obj({ url: z.string(), label: Bilingual })),
   tail: Bilingual,
+  donate: obj({ label: Bilingual, note: Bilingual, items: z.array(obj({ url: z.string(), label: Bilingual })) }),
 })
 
 // ---- content/faq.json -------------------------------------------------------
@@ -176,15 +189,13 @@ export const FrontMatter = z
 export type Bi = z.infer<typeof Bilingual>
 export type HeroData = z.infer<typeof Hero>
 export type OverviewData = z.infer<typeof Overview>
-export type OverviewPackData = z.infer<typeof OverviewPack>
-export type LordsData = z.infer<typeof Lords>
-export type LordItemData = z.infer<typeof LordItem>
+export type PackCardData = z.infer<typeof PackCard>
+export type AdmiralsData = z.infer<typeof Admirals>
 export type CompanionsData = z.infer<typeof Companions>
+export type GenericData = z.infer<typeof Generic>
 export type UnitsData = z.infer<typeof Units>
-export type BuildingsData = z.infer<typeof Buildings>
 export type VictoryData = z.infer<typeof Victory>
-export type RelocationsData = z.infer<typeof Relocations>
-export type AiData = z.infer<typeof Ai>
+export type CampaignData = z.infer<typeof Campaign>
 export type CompatData = z.infer<typeof Compat>
 export type CreditsData = z.infer<typeof Credits>
 export type FaqData = z.infer<typeof Faq>

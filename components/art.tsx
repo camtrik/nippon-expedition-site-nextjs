@@ -66,6 +66,22 @@ export async function ArtCard({
   )
 }
 
+/** 只有兵牌、不带名字的人物卡（简介页人物行左侧那张）。 */
+export async function Portrait({ look, href }: { look: string; href: string }) {
+  const art = await loadCard('chars', look)
+  return (
+    <Link className="portrait" href={href} tabIndex={-1} aria-hidden="true">
+      <Image src={art} alt="" sizes="120px" />
+    </Link>
+  )
+}
+
+/** 附包 / 兼容包卡片的封面，正方形。图在 assets/packs/，取自工坊封面。 */
+export async function PackCover({ cover, sizes }: { cover: string; sizes: string }) {
+  const { default: art } = await import(`../assets/packs/${cover}.webp`)
+  return <Image className="plate__img" src={art} alt="" sizes={sizes} />
+}
+
 /** 同伴横幅，16:9。 */
 export async function SceneImage({ slug, alt, sizes = '(max-width: 700px) 100vw, 300px' }: { slug: string; alt: string; sizes?: string }) {
   const { default: art } = await import(`../assets/scenes/${slug}.jpg`)

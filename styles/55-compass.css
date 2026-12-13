@@ -2,7 +2,7 @@
    把这个文件原样内联，所以示意图只用 00-tokens.css 里夜板那几个变量，不依赖别的层。 */
 
 /* ---- 区块版式 ----
-   宽屏两栏：左边说明，右边盘子和盘下图注；窄了改成一列，图注紧跟在盘子下面。
+   宽屏两栏：左边说明在上、图注在下，右边是盘子；窄了改成一列，图注紧跟在盘子下面。
    工坊出图没有说明文字（.cd--still），走下面示意图本身的单列。 */
 
 .compass {
@@ -14,19 +14,21 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
   grid-template-areas:
     "copy stage"
-    "copy caption";
+    "caption stage";
+  grid-template-rows: 1fr auto;
   gap: var(--s-4) var(--gutter);
   max-width: none;
 }
 
-.compass .cd__copy { grid-area: copy; align-self: center; }
-.compass .cd__stage { grid-area: stage; }
-.compass .cd__caption { grid-area: caption; }
+.compass .cd__copy { grid-area: copy; align-self: end; }
+.compass .cd__stage { grid-area: stage; align-self: center; }
+.compass .cd__caption { grid-area: caption; align-self: start; }
 
 @container (max-width: 760px) {
   .compass .cd {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "copy" "stage" "caption";
+    grid-template-rows: auto;
   }
 
   .compass .cd__stage {
@@ -176,37 +178,66 @@
   filter: drop-shadow(0 1px 2px #000);
 }
 
-.cd-star__name {
-  position: absolute;
-  left: 50%;
-  top: 100%;
-  transform: translate(-50%, 4px);
-  padding: 1px 9px;
-  border: 1px solid var(--deep-line);
-  border-radius: var(--r-pill, 999px);
-  background: rgba(19, 30, 44, 0.82);
-  font-size: clamp(11px, 2.7cqw, 13.5px);
-  line-height: 1.6;
-  white-space: nowrap;
-  color: var(--foam-dim);
-  transition: color 0.4s ease, border-color 0.4s ease;
+/* 盘沿上的星名：没有底和框，像刻在盘面上的字；所指的那颗亮成余烬金 */
+.cd-name {
+  font-size: 15px;
+  letter-spacing: 0.18em;
+  fill: var(--foam-dim);
+  paint-order: stroke;
+  stroke: rgba(10, 18, 30, 0.85);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  transition: fill 0.5s ease;
 }
 
-.cd-star.is-on .cd-star__name {
-  border-color: rgba(228, 192, 143, 0.6);
-  color: var(--ember);
+:lang(en) .cd-name {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+}
+
+.cd-name.is-on {
+  fill: var(--ember);
 }
 
 /* ---- 盘下图注：不加框，像插图下的说明那样居中跟着盘子 ---- */
 
 .cd__caption {
-  /* 南边星位的名字挂在盘外框下面，留出它的高度 */
-  margin-top: 28px;
+  margin-top: var(--s-2);
   text-align: center;
 }
 
+/* 两栏时图注在左栏、跟着说明文字左对齐，上面一道细线和说明分开 */
 .compass .cd__caption {
-  margin-top: -4px;
+  margin-top: 0;
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--deep-line);
+  text-align: left;
+}
+
+.compass .cd__when,
+.compass .cd__controls {
+  justify-content: flex-start;
+}
+
+.compass .cd__state {
+  text-indent: 0;
+}
+
+@container (max-width: 760px) {
+  .compass .cd__caption {
+    padding-top: 0;
+    border-top: 0;
+    text-align: center;
+  }
+
+  .compass .cd__when,
+  .compass .cd__controls {
+    justify-content: center;
+  }
+
+  .compass .cd__state {
+    text-indent: 0.12em;
+  }
 }
 
 .cd__when {
@@ -246,12 +277,17 @@
 /* 结论：交辉时是余烬金的大字，未合时退成暗字 */
 .cd__state {
   margin: 10px 0 0;
-  font-size: 22px;
-  letter-spacing: 0.28em;
-  text-indent: 0.28em;
+  font-size: 21px;
+  letter-spacing: 0.12em;
+  text-indent: 0.12em;
   color: var(--foam-dim);
   opacity: 0.55;
   transition: color 0.6s ease, opacity 0.6s ease, text-shadow 0.6s ease;
+}
+
+:lang(en) .cd__state {
+  letter-spacing: 0.03em;
+  text-indent: 0;
 }
 
 .cd.is-radiant .cd__state {

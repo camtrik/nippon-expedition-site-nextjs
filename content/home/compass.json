@@ -1,6 +1,6 @@
 {
   "compass": {
-    "_comment": "正文是作者定的说法，只讲星象、月相、星月交辉三件事，不写各星位的数值（2026-12-13）。星名、月相名、「星月交辉 / Star-Moon Radiance」「star sign / lunar phase / sector」取自游戏内 loc（cth_npex_smc_*）。示意图的方位照游戏盘面：星在四正（北玄冥、东天市、南破军、西天枢），月相在四维（西北朔月、东北上弦、东南望月、西南下弦），月针每回合顺时针走 22.5°，4 回合一相；stars 与 moons 按这个顺序排，同序号的星与月相共振。",
+    "_comment": "正文是作者定的说法，只讲星象、月相、星月交辉三件事，不写各星位的数值（2026-12-13）。星名、月相名、四种交辉的名字（radiances，按星的顺序，即效果包 cth_npex_smc_res_* 的标题）、「星月交辉 / Star-Moon Radiance」「star sign / lunar phase / sector」取自游戏内 loc（cth_npex_smc_*）。示意图的方位照游戏盘面：星在四正（北玄冥、东天市、南破军、西天枢），月相在四维（西北朔月、东北上弦、东南望月、西南下弦），月针每回合顺时针走 22.5°，4 回合一相；stars 与 moons 按这个顺序排，同序号的星与月相共振。",
     "title": {
       "zh": "星月罗盘",
       "en": "Star and Moon Compass"
@@ -20,6 +20,12 @@
       { "zh": "天市", "en": "Tianshi" },
       { "zh": "破军", "en": "Pojun" },
       { "zh": "天枢", "en": "Tianshu" }
+    ],
+    "radiances": [
+      { "zh": "海雾遮天", "en": "Sea Fog Veil" },
+      { "zh": "百帆竞渡", "en": "Hundred Sails Race" },
+      { "zh": "狂澜破阵", "en": "Raging Surge" },
+      { "zh": "淬锋整备", "en": "Edge Refit" }
     ],
     "moons": [
       { "zh": "朔月", "en": "New Moon" },
@@ -45,8 +51,8 @@
         "en": "Star sign"
       },
       "radiance": {
-        "zh": "星月交辉",
-        "en": "Star-Moon Radiance"
+        "zh": "星月交辉：{name}",
+        "en": "Star-Moon Radiance: {name}"
       },
       "apart": {
         "zh": "星月未合",

@@ -114,6 +114,7 @@ export const Compass = obj({
   title: Bilingual,
   body: z.array(Bilingual),
   stars: z.array(Bilingual).length(4),
+  radiances: z.array(Bilingual).length(4),
   moons: z.array(Bilingual).length(4),
   dial: obj({
     label: Bilingual,

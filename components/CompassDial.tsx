@@ -15,16 +15,17 @@
  * 用 still 定格在交辉状态、base 换成本地路径渲染成静态 HTML。样式在 styles/55-compass.css。
  */
 import type { CSSProperties, ReactNode } from 'react'
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react'
 
 export type CompassDialLabels = {
   stars: string[] // 北、东、南、西
+  radiances: string[] // 与各星交辉时的效果名，按星的顺序
   moons: string[] // 西北、东北、东南、西南
   label: string
   turn: string // 含 {n}
   phase: string
   star: string
-  radiance: string
+  radiance: string // 含 {name}
   apart: string
   hint: string
   play: string
@@ -76,6 +77,21 @@ function subscribeReduced(cb: () => void) {
 }
 const readReduced = () => window.matchMedia(REDUCED).matches
 
+/** 星名所在的圆：半径取在星位按钮内侧、月相内环外侧之间 */
+const R_NAME = 186
+/**
+ * 一整圈的圆路径。顺时针的从正南起（西 25%、北 50%、东 75%），逆时针的从正北起（南 50%），
+ * 这样每个名字都落在路径中段，居中时不会有半截跑到起点之前被截掉
+ */
+function arc(cw: boolean) {
+  const y0 = cw ? C + R_NAME : C - R_NAME
+  const sweep = cw ? 1 : 0
+  return (
+    `M ${C} ${y0} A ${R_NAME} ${R_NAME} 0 1 ${sweep} ${C} ${2 * C - y0} ` +
+    `A ${R_NAME} ${R_NAME} 0 1 ${sweep} ${C - 0.01} ${y0}`
+  )
+}
+
 /** 星针转到新方向时走最短的那一边，不整圈倒转 */
 function nearest(from: number, to: number) {
   return from + ((((to - from) % 360) + 540) % 360) - 180
@@ -105,6 +121,7 @@ export function CompassDial({
   const playing = !still && (choice ?? !reduced)
   const [visible, setVisible] = useState(false)
   const root = useRef<HTMLDivElement>(null)
+  const uid = useId().replace(/:/g, '')
   const lit = useRef<HTMLImageElement>(null)
   const litRaf = useRef(0)
 
@@ -207,6 +224,26 @@ export function CompassDial({
         />
         <img className="cd-layer" src={src('star_center')} alt="" style={box(215, 215, 56, 56)} />
 
+        {/* 星名刻在盘沿内侧，顺着圆弧走，像罗盘盘面上本来就有的字：
+            上半圈和左右用顺时针的圆，字头朝外；下半圈另用一条逆时针的圆，免得破军倒着写 */}
+        <svg className="cd-layer cd-names" viewBox={`0 0 ${DISC} ${DISC}`} style={whole} aria-hidden="true">
+          <defs>
+            <path id={`${uid}-cw`} d={arc(true)} />
+            <path id={`${uid}-ccw`} d={arc(false)} />
+          </defs>
+          {labels.stars.map((name, s) => {
+            const down = s === 2
+            const at = down ? 50 : [50, 75, 0, 25][s]
+            return (
+              <text key={s} className={`cd-name${s === star ? ' is-on' : ''}`} dominantBaseline="central">
+                <textPath href={`#${uid}-${down ? 'ccw' : 'cw'}`} startOffset={`${at}%`} textAnchor="middle">
+                  {name}
+                </textPath>
+              </text>
+            )
+          })}
+        </svg>
+
         {STAR_KEYS.map((key, s) => {
           const [dx, dy] = STAR_DIR[s]
           const style = box(C + dx * RADIUS - BTN / 2, C + dy * RADIUS - BTN / 2, BTN, BTN)
@@ -218,7 +255,6 @@ export function CompassDial({
                 alt=""
               />
               <img className="cd-star__icon" src={src(`star_${key}_btn`)} alt="" />
-              <span className="cd-star__name">{labels.stars[s]}</span>
             </>
           )
           return still ? (
@@ -241,8 +277,8 @@ export function CompassDial({
         })}
       </div>
 
-      {/* 盘下的图注：回合与月相进度（游戏里的进度珠）一行，此刻是否交辉一行。
-          星象和月相本身在盘面上就看得到（亮起的星位、发光的月相刻位），不再重复 */}
+      {/* 图注：回合与月相进度（游戏里的进度珠）一行，此刻交辉与否一行，交辉时带上效果名。
+          星象在盘面上就看得到（亮起的星位和星名），不再重复 */}
       <div className="cd__caption">
         <p className="cd__when" aria-live="polite">
           <span>{labels.turn.replace('{n}', String(count + 1))}</span>
@@ -256,7 +292,7 @@ export function CompassDial({
             ))}
           </span>
         </p>
-        <p className="cd__state">{radiant ? labels.radiance : labels.apart}</p>
+        <p className="cd__state">{radiant ? labels.radiance.replace('{name}', labels.radiances[star]) : labels.apart}</p>
         {!still && (
           <p className="cd__controls">
             {labels.hint}

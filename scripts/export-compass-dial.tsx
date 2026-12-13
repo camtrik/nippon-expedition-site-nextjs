@@ -18,6 +18,7 @@ const base = process.argv[3] ?? '/compass/'
 const d = compass.dial
 const labels = {
   stars: compass.stars.map((s) => pick(s, locale)),
+  radiances: compass.radiances.map((r) => pick(r, locale)),
   moons: compass.moons.map((m) => pick(m, locale)),
   label: pick(d.label, locale),
   turn: pick(d.turn, locale),

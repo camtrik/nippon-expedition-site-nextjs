@@ -58,20 +58,24 @@ export function checkCodex(only: string[] = []): string[] {
       }
     }
     if (c.looks.length > 1 && c.looks.some((l) => !l.label)) problems.push(`${path}: 多套外观时每套都要有 label`)
-    if (c.tree) {
-      const tp = `data/vanilla/skills/${c.tree.subject}.json`
+    const checkTree = (t: NonNullable<typeof c.tree>) => {
+      const tp = `data/vanilla/skills/${t.subject}.json`
       if (!existsSync(join(ROOT, tp))) {
         problems.push(`${path}: 没有 ${tp}`)
-      } else {
-        const indents = new Set(
-          (read(tp).nodes as { indent: number; visible_in_ui: boolean }[])
-            .filter((n) => n.visible_in_ui)
-            .map((n) => n.indent),
-        )
-        for (const b of c.tree.branches) {
-          if (!indents.has(b.indent)) problems.push(`${path}: 技能树第 ${b.indent} 行在 ${tp} 里没有可见节点`)
-        }
+        return
       }
+      const indents = new Set(
+        (read(tp).nodes as { indent: number; visible_in_ui: boolean }[])
+          .filter((n) => n.visible_in_ui)
+          .map((n) => n.indent),
+      )
+      for (const b of t.branches) {
+        if (!indents.has(b.indent)) problems.push(`${path}: 技能树第 ${b.indent} 行在 ${tp} 里没有可见节点`)
+      }
+    }
+    if (c.tree) checkTree(c.tree)
+    for (const look of c.looks) {
+      if (look.variant?.tree) checkTree(look.variant.tree)
     }
   }
   return problems

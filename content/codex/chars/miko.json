@@ -27,18 +27,27 @@
     { "k": { "zh": "招募费 / 维持费", "en": "Cost / upkeep" }, "v": { "zh": "招募费 1000，维持费 250", "en": "Recruitment 1000, upkeep 250" } }
   ],
   "stats": {
-    "forms": [{ "zh": "步行（唯一形态）", "en": "On foot (only form)" }],
-    "rows": [
-      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["25"] },
-      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["44"] },
-      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["50"] },
-      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["180／160"] },
-      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["10"] },
-      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4208"] },
-      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["70"] },
-      { "k": { "zh": "速度", "en": "Speed" }, "v": ["45"] }
+    "forms": [
+      { "zh": "步行", "en": "On foot" },
+      { "zh": "骑御神马", "en": "Sacred Steed" }
     ],
-    "note": { "zh": "魔法攻击；施法（巫女法系）。", "en": "Magical attacks; casts spells from the Lore of the Miko." }
+    "rows": [
+      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["25", "35"] },
+      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["44", "44"] },
+      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["50", "50"] },
+      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["180／160", "180／160"] },
+      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["10", "55"] },
+      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4208", "4708"] },
+      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["70", "70"] },
+      {
+        "k": { "zh": "速度", "en": "Speed" },
+        "v": ["45", { "zh": "82（跑）／105（飞）", "en": "82 run / 105 fly" }]
+      }
+    ],
+    "note": {
+      "zh": "全形态魔法攻击、施法（巫女法系）与远程抗性 15%。骑乘御神马获得飞行并取消森林隐蔽。",
+      "en": "Magical attacks, Lore of the Miko spellcasting and 15% missile resistance in both forms. Mounting the Sacred Steed grants flight and removes Hide in forests."
+    }
   },
   "weapons": [
     {
@@ -46,8 +55,17 @@
       "v": { "zh": "御币、祓串与神乐铃皆可为兵，法器之击自带灵力", "en": "Gohei, purification wand or kagura bell – any of them serves as a weapon, and every blow carries spiritual power" }
     }
   ],
+  "mounts": [
+    {
+      "k": { "zh": "御神马（角色等级 11 自动获得）", "en": "Sacred Steed (gained automatically at rank 11)" },
+      "v": {
+        "zh": "护甲 +10、冲锋 +45、生命值 +500；速度升至 82（跑）／105（飞）；获得飞行，失去森林隐蔽",
+        "en": "Armour +10, charge +45, health +500; speed up to 82 run / 105 fly. Gains flight and loses Hide in forests"
+      }
+    }
+  ],
   "traits": [
-    { "k": { "zh": "法术吟唱者", "en": "Spellcaster" }, "v": { "zh": "唯一形态", "en": "Her only form" } }
+    { "k": { "zh": "法术吟唱者", "en": "Spellcaster" }, "v": { "zh": "全形态", "en": "All forms" } }
   ],
   "abilities": [
     {
@@ -115,9 +133,9 @@
     }
   ],
   "attrs": [
-    { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "领导力光环", "en": "Leadership aura" } },
-    { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "藏身森林时不易被敌军发现", "en": "Stays hidden in forests until enemies come close" } },
-    { "k": { "zh": "精气之风精通", "en": "Mastery of Elemental Winds" }, "v": { "zh": "军中多支部队共有此属性时，法术威力提升", "en": "When several units in the army share it, their spells grow stronger" } }
+    { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "全形态；领导力光环", "en": "All forms; leadership aura" } },
+    { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "仅步行；藏身森林时不易被敌军发现", "en": "On foot only; stays hidden in forests until enemies come close" } },
+    { "k": { "zh": "精气之风精通", "en": "Mastery of Elemental Winds" }, "v": { "zh": "全形态；军中多支部队共有此属性时，法术威力提升", "en": "All forms; when several units in the army share it, their spells grow stronger" } }
   ],
   "tree": {
     "subject": "miko",

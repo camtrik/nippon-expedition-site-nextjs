@@ -15,11 +15,11 @@
     {
       "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
-        "zh": "玉海旗舰厅（5 级），游牧主城提督居所链顶级",
-        "en": "Jade Sea Flagship Hall (tier 5), the top of the Admiral's Residence chain in the main horde"
+        "zh": "凌霄台（5 级），旗舰亲卫营建筑链顶级",
+        "en": "Cloudpiercer Deck (tier 5), top of the flagship's Admiral's Guard chain"
       }
     },
-    { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "建成玉海旗舰厅", "en": "Building the Jade Sea Flagship Hall" } },
+    { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "建成凌霄台", "en": "Building the Cloudpiercer Deck" } },
     { "k": { "zh": "招募时间", "en": "Recruitment time" }, "v": { "zh": "2 回合", "en": "2 turns" } },
     { "k": { "zh": "数量限制", "en": "Unit cap" }, "v": { "zh": "无上限", "en": "None" } }
   ],

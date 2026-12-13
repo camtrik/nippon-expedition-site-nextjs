@@ -29,39 +29,95 @@
     }
   ],
   "stats": {
-    "forms": [{ "zh": "步行（唯一形态）", "en": "On foot (only form)" }],
-    "rows": [
-      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["30"] },
-      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["48"] },
-      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["56"] },
-      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["210／190"] },
-      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["15"] },
-      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4516"] },
-      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["80"] },
-      { "k": { "zh": "速度", "en": "Speed" }, "v": ["55"] }
+    "forms": [
+      { "zh": "步行", "en": "On foot" },
+      { "zh": "骑御神马", "en": "Sacred Steed" },
+      { "zh": "骑御先烏", "en": "Misaki Crow" }
     ],
-    "note": { "zh": "魔法攻击；施法（巫女法系）。", "en": "Magical attacks; casts spells from the Lore of the Miko." }
+    "rows": [
+      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["30", "40", "45"] },
+      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["48", "48", "45"] },
+      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["56", "56", "56"] },
+      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["210／190", "210／190", "300／230"] },
+      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["15", "60", "55"] },
+      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4516", "5008", "7298"] },
+      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["80", "80", "80"] },
+      {
+        "k": { "zh": "速度", "en": "Speed" },
+        "v": [
+          "55",
+          { "zh": "82（跑）／105（飞）", "en": "82 run / 105 fly" },
+          { "zh": "80（跑）／110（飞）", "en": "80 run / 110 fly" }
+        ]
+      }
+    ],
+    "note": {
+      "zh": "全形态魔法攻击、施法（巫女法系）与远程抗性 15%。御先烏形态另带烈焰攻击、火焰与魔法抗性各 20%，并获得飞行、引起恐惧与惊骇，以及攻城者属性（取消森林隐蔽）。",
+      "en": "Magical attacks, Lore of the Miko spellcasting and 15% missile resistance in all forms. On the Misaki Crow she also gains flaming attacks, 20% fire and magic resistance, flight, Causes Fear, Causes Terror and Siege Attacker, losing Hide in forests."
+    }
   },
   "weapons": [
     {
       "k": { "zh": "神乐铃 · 210／190 · 魔法攻击", "en": "Kagura Bell · 210 / 190 · magical" },
-      "v": { "zh": "施法媒介与近战法器一体，即专属装备「镜山神乐铃」", "en": "Her focus for spellcasting and her weapon in melee at once: the Kagamiyama Kagura Bells, her signature item" }
+      "v": { "zh": "施法媒介与近战法器一体，即专属装备「镜山神乐铃」", "en": "Her focus for spellcasting and her weapon in melee at once: the Kagamiyama Kagura Bells, her signature item" },
+      "form": { "zh": "步行、骑御神马", "en": "On foot, Sacred Steed" }
+    },
+    {
+      "k": { "zh": "烈焰利爪 · 300／230 · 魔法＋烈焰攻击", "en": "Flaming Talons · 300 / 230 · magical & flaming" },
+      "v": { "zh": "骑乘御先烏时改用神鸦本体的烈焰利爪作战", "en": "When mounted on the Misaki Crow she fights with the divine crow's flaming talons" },
+      "form": { "zh": "骑御先烏", "en": "Misaki Crow" }
+    }
+  ],
+  "mounts": [
+    {
+      "k": { "zh": "御神马（角色等级 8 自动获得）", "en": "Sacred Steed (gained automatically at rank 8)" },
+      "v": {
+        "zh": "轻铠白飞马：护甲 +10、冲锋 +45、生命值 +492；速度升至 82（跑）／105（飞）；获得飞行，失去森林隐蔽",
+        "en": "A lightly barded white pegasus: armour +10, charge +45, health +492; speed up to 82 run / 105 fly. Gains flight and loses Hide in forests"
+      }
+    },
+    {
+      "k": { "zh": "御先烏（角色等级 13 自动获得）", "en": "Misaki Crow (gained automatically at rank 13)" },
+      "v": {
+        "zh": "墨羽金足的三足神鸦：护甲 45、生命值 7298、武器改为烈焰利爪 300／230、冲锋 55；速度 80（跑）／110（飞）；获得飞行、引起恐惧与惊骇、攻城者及被动「神武引路」「日轮洞照」",
+        "en": "A three-legged divine crow with ink-black plumage and golden talons: armour 45, health 7298, Flaming Talons 300 / 230, charge 55; speed 80 run / 110 fly. Gains flight, Causes Fear, Causes Terror, Siege Attacker, and the Divine Guidance and Solar Revelation passives"
+      }
     }
   ],
   "traits": [
-    { "k": { "zh": "法术吟唱者", "en": "Spellcaster" }, "v": { "zh": "唯一形态", "en": "Her only form" } }
+    { "k": { "zh": "法术吟唱者", "en": "Spellcaster" }, "v": { "zh": "全形态", "en": "All forms" } },
+    { "k": { "zh": "惊骇敌军", "en": "Causes Terror" }, "v": { "zh": "引起恐惧与惊骇，令近身敌军更易动摇溃逃", "en": "Causes fear and terror, breaking nearby enemies more easily" }, "form": { "zh": "仅御先烏", "en": "Misaki Crow only" } },
+    { "k": { "zh": "攻城者", "en": "Siege Attacker" }, "v": { "zh": "可直接强攻城门", "en": "Can attack settlement gates directly" }, "form": { "zh": "仅御先烏", "en": "Misaki Crow only" } }
   ],
   "abilities": [
     {
       "k": { "zh": "受创", "en": "Wounds" },
       "v": { "zh": "生命值低于 25% 时武器威力 −20%、移速 −10%（原版单体单位通用减益）", "en": "Below 25% health: weapon strength −20% and speed −10% (the standard vanilla penalty for single-entity units)" },
       "form": { "zh": "被动", "en": "Passive" }
+    },
+    {
+      "k": { "zh": "神武引路", "en": "Divine Guidance" },
+      "v": {
+        "zh": "常驻光环，半径 55 米：敌军近战防御 −5；友军移动速度 +10%",
+        "en": "Permanent 55 m aura: enemies suffer −5 melee defence; allies gain +10% speed"
+      },
+      "form": { "zh": "被动 · 仅御先烏", "en": "Passive · Misaki Crow only" }
+    },
+    {
+      "k": { "zh": "日轮洞照", "en": "Solar Revelation" },
+      "v": {
+        "zh": "常驻光环，半径 250 米：暴露敌军，破除潜伏与隐蔽",
+        "en": "Permanent 250 m aura: reveals hidden enemies, stripping Stalk and Hide"
+      },
+      "form": { "zh": "被动 · 仅御先烏", "en": "Passive · Misaki Crow only" }
     }
   ],
   "attrs": [
-    { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "领导力光环", "en": "Leadership aura" } },
-    { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "可在森林中隐蔽", "en": "Can hide in forests" } },
-    { "k": { "zh": "精气之风精通", "en": "Mastery of Elemental Winds" }, "v": { "zh": "军中两支以上部队共享此属性时，所施法术威力提升", "en": "When two or more units in the army share it, their spells grow stronger" } }
+    { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "全形态；领导力光环", "en": "All forms; leadership aura" } },
+    { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "仅步行；可在森林中隐蔽", "en": "On foot only; can hide in forests" } },
+    { "k": { "zh": "精气之风精通", "en": "Mastery of Elemental Winds" }, "v": { "zh": "全形态；军中两支以上部队共享此属性时，所施法术威力提升", "en": "All forms; when two or more units in the army share it, their spells grow stronger" } },
+    { "k": { "zh": "引起恐惧与惊骇", "en": "Causes Fear & Terror" }, "v": { "zh": "仅御先烏；震慑周围敌军士气", "en": "Misaki Crow only; lowers nearby enemy leadership and can rout waverers" } },
+    { "k": { "zh": "攻城者", "en": "Siege Attacker" }, "v": { "zh": "仅御先烏；可直接攻击城门破城", "en": "Misaki Crow only; can launch siege battles immediately" } }
   ],
   "tree": {
     "subject": "sayo",

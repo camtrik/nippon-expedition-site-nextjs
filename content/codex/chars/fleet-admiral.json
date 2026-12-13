@@ -1,78 +1,466 @@
 {
-  "_comment": "来源：mod 仓库 _docs/data/lords/水师提督/水师提督角色与数值.md与 水师提督技能树.md（三种变体的树除坐骑与天生特性外完全相同，tree 取第一席 admiral-01）；desc / story 取 loc 中英原文（unit_description_*_texts）。",
+  "_comment": "来源：mod 仓库 _docs/data/lords/{先登提督,炮令提督,驭潮提督}/ 与水师府 Lua 实装；三席在 looks[].variant 中分别配置（先登／炮令／驭潮）。",
   "slug": "fleet-admiral",
   "unit": "cth_npex_admiral_0",
   "rank": "lord",
   "name": { "zh": "水师提督", "en": "Fleet Admiral" },
   "rankLabel": { "zh": "领主 · 战士", "en": "Lord · Champion" },
   "looks": [
-    { "key": "fleet-admiral-01", "label": { "zh": "先登", "en": "First Aboard" } },
-    { "key": "fleet-admiral-02", "label": { "zh": "炮令", "en": "Order to Fire" } },
-    { "key": "fleet-admiral-03", "label": { "zh": "驭潮", "en": "Tide-Reader" } }
+    {
+      "key": "fleet-admiral-01",
+      "label": { "zh": "先登", "en": "First Aboard" },
+      "variant": {
+        "unit": "cth_npex_admiral_0",
+        "identity": [
+          { "k": { "zh": "角色位阶", "en": "Rank" }, "v": { "zh": "领主（水师提督席位：先登）", "en": "Lord (Admiralty seat: First Aboard)" } },
+          { "k": { "zh": "定位", "en": "Role" }, "v": { "zh": "近战斩将与步兵攻坚统帅，持水师长枪，擅长对付大型目标", "en": "Melee duellist and infantry assault commander: naval spear, strong against large targets" } },
+          { "k": { "zh": "招募来源", "en": "Recruited from" }, "v": { "zh": "水师府面板任命（玉海舰队）或领主招募池（其余震旦派系）", "en": "Appointed via the Jade Sea Admiralty panel (Jade Sea Fleet) or recruited from the lord pool (other Cathay factions)" } },
+          { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "控制 1 座空闲主要港口，并维持至少 8 队玉海潮勇；基础招募费 2500（每多一名已招募提督 +35%）", "en": "Control 1 unassigned major port and maintain at least 8 Jade Sea Warriors; base cost 2500 (+35% per admiral already recruited)" } },
+          { "k": { "zh": "数量限制", "en": "Limit" }, "v": { "zh": "水师府席位唯一（限 1 位）；AI 或其他派系按港口配额解锁", "en": "Unique Admiralty seat (limit 1); AI and other Cathay factions unlock by major port count" } }
+        ],
+        "attrs": [
+          { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "全形态；领导力光环", "en": "All forms; leadership aura" } },
+          {
+            "k": { "zh": "阳", "en": "Yang" },
+            "v": {
+              "zh": "全形态；计入所在军队的宁和，与玉海潮勇、云霄禁卫同一套",
+              "en": "All forms; counts towards his army's Harmony as Yang alongside Jade Sea Warriors and Empyrean Guard"
+            }
+          },
+          {
+            "k": { "zh": "宁和化生：+50%", "en": "Harmony Amplifier: +50%" },
+            "v": { "zh": "全形态；照原版泛用震旦领主的档次（和谐放大 150%），与沈长风相同", "en": "All forms; the standard rate for a generic Cathay lord, the same as Shen Changfeng" }
+          }
+        ],
+        "tree": {
+          "subject": "admiral-01",
+          "note": {
+            "zh": "只列本 mod 原创的节点。原版复用的军团、战役与战斗三条线不列。",
+            "en": "Only this mod's own nodes are listed; the standard vanilla army, campaign and combat lines are left out."
+          },
+          "branches": [
+            {
+              "indent": 1,
+              "label": { "zh": "水师先登方略", "en": "Boarding Doctrine" },
+              "sub": {
+                "zh": "起点「水师枪术」9 级解锁，附带「舷侧齐射」。中层接舷战法、死士怒吼、引航之术与市舶之利四格全点解锁「远洋雄师」，随后接 27 级「兵法韬略」与 30 级「龙骧舟师」。",
+                "en": "Naval Spearmanship opens at rank 9 and grants Broadside. Taking Boarding Tactics, Death-Defying Roar, The Pilot's Art and Profits of the Sea Trade unlocks Oceanic Armada, leading into The Art of War (rank 27) and Longxiang Sky-Flagship (rank 30)."
+              }
+            },
+            {
+              "indent": 3,
+              "label": { "zh": "提督亲战", "en": "Admiral in Battle" },
+              "sub": {
+                "zh": "他自己的近战武力：「破浪枪势」13 级解锁，接「一枪横江」；「身先士卒」11 级解锁「耐久光环」。",
+                "en": "His own fighting power: Wave-Cleaving Spear opens at rank 13 and leads into One Sweep Across the River; Lead from the Front unlocks Aura of Endurance at rank 11."
+              }
+            },
+            {
+              "indent": 5,
+              "only": "npex",
+              "label": { "zh": "战役线", "en": "Campaign" },
+              "sub": {
+                "zh": "原版战役线里被换掉的一格，只有「提督威名」是本 mod 的。",
+                "en": "The standard vanilla campaign line, with one node swapped out. Only Admiral's Renown is this mod's."
+              }
+            },
+            {
+              "indent": 0,
+              "only": "npex",
+              "label": { "zh": "坐骑与通用节点", "en": "Mounts and General" },
+              "sub": {
+                "zh": "三匹坐骑到等级自动获得：战马 5 级、碧水金睛兽 10 级、海龙马 18 级。「登峰造极」36 级开放，共 100 级、每级生命值 +1%。",
+                "en": "All three mounts unlock automatically: Warhorse at rank 5, Golden-Eyed Beast at rank 10, Sea Longma at rank 18. Beyond the Summit opens at rank 36 with 100 levels of +1% health."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "fleet-admiral-02",
+      "label": { "zh": "炮令", "en": "Order to Fire" },
+      "variant": {
+        "unit": "cth_npex_admiral_02_0",
+        "rankLabel": { "zh": "领主 · 法师兼统帅", "en": "Lord · Spellcaster & Commander" },
+        "identity": [
+          { "k": { "zh": "角色位阶", "en": "Rank" }, "v": { "zh": "领主（水师提督席位：炮令）", "en": "Lord (Admiralty seat: Order to Fire)" } },
+          { "k": { "zh": "定位", "en": "Role" }, "v": { "zh": "法师兼阵地火控统帅，持经略使制式长剑，主修阴系与深渊法术及火器炮兵", "en": "Spellcaster and gunnery commander: magistrate longsword, Lore of Yin & the Deep magic, and firearm/artillery buffs" } },
+          { "k": { "zh": "招募来源", "en": "Recruited from" }, "v": { "zh": "水师府面板任命（玉海舰队）或领主招募池（其余震旦派系）", "en": "Appointed via the Jade Sea Admiralty panel (Jade Sea Fleet) or recruited from the lord pool (other Cathay factions)" } },
+          { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "控制 1 座空闲主要港口，并维持至少 8 队火器或炮兵部队；基础招募费 2500（每多一名已招募提督 +35%）", "en": "Control 1 unassigned major port and maintain at least 8 gun or artillery units; base cost 2500 (+35% per admiral already recruited)" } },
+          { "k": { "zh": "数量限制", "en": "Limit" }, "v": { "zh": "水师府席位唯一（限 1 位）；AI 或其他派系按港口配额解锁", "en": "Unique Admiralty seat (limit 1); AI and other Cathay factions unlock by major port count" } }
+        ],
+        "stats": {
+          "forms": [
+            { "zh": "徒步", "en": "On foot" },
+            { "zh": "骑战马", "en": "Warhorse" },
+            { "zh": "骑玉龙马", "en": "Jade Longma" },
+            { "zh": "骑海龙马", "en": "Sea Longma" }
+          ],
+          "rows": [
+            { "k": { "zh": "护甲", "en": "Armour" }, "v": ["60", "70", "70", "70"] },
+            { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["55", "55", "55", "57"] },
+            { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["40", "40", "40", "40"] },
+            { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["280／180", "280／180", "280／180", "290／190"] },
+            { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["30", "50", "70", "90"] },
+            { "k": { "zh": "生命值", "en": "Health" }, "v": ["4560", "5180", "5700", "6200"] },
+            { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["75", "75", "75", "75"] },
+            {
+              "k": { "zh": "速度", "en": "Speed" },
+              "v": [
+                "38",
+                "78",
+                { "zh": "82（跑）／105（飞）", "en": "82 run / 105 fly" },
+                { "zh": "115（跑）／133（飞）", "en": "115 run / 133 fly" }
+              ]
+            }
+          ],
+          "note": {
+            "zh": "四个形态各自独立，装备坐骑即整体切换，数值不叠加；全形态持单手经略使长剑，开局自带阴系与深渊法术施法能力。骑玉龙马、海龙马获得飞行与引发恐惧，海龙马另带形态被动「踏浪惊涛」。",
+            "en": "Four separate forms: equipping a mount switches the whole profile. All forms carry a magistrate sword and cast Lore of Yin and Lore of the Deep spells. Jade Longma and Sea Longma grant flight and Causes Fear, with Sea Longma adding Wake of Breaking Waves."
+          }
+        },
+        "weapons": [
+          {
+            "k": { "zh": "经略使制式长剑 · 280／180（骑海龙马 290／190）", "en": "Magistrate's longsword · 280 / 180 (Sea Longma 290 / 190)" },
+            "v": {
+              "zh": "单手长剑，基础杀伤偏高、无反大型加成与魔法攻击，副手施展阴系与深渊法术",
+              "en": "One-handed longsword with high base damage, no anti-large bonus or magical attacks; leaves the off-hand free for Yin and Deep spellcasting"
+            }
+          }
+        ],
+        "mounts": [
+          {
+            "k": { "zh": "战马（角色等级 5 自动获得）", "en": "Warhorse (gained automatically at rank 5)" },
+            "v": {
+              "zh": "地面坐骑：护甲 60→70、冲锋 30→50、生命值 +620；速度升至 78，保留森林隐蔽",
+              "en": "Ground mount: armour 60 → 70, charge 30 → 50, health +620; speed up to 78, keeps Hide (forest)"
+            }
+          },
+          {
+            "k": { "zh": "玉龙马（角色等级 11 自动获得）", "en": "Jade Longma (gained automatically at rank 11)" },
+            "v": {
+              "zh": "飞行坐骑：护甲 60→70、冲锋 30→70、生命值 +1140；速度升至 82（跑）／105（飞）；获得飞行与引发恐惧，失去森林隐蔽",
+              "en": "Flying mount: armour 60 → 70, charge 30 → 70, health +1140; speed up to 82 run / 105 fly. Gains flight and Causes Fear, loses Hide (forest)"
+            }
+          },
+          {
+            "k": { "zh": "海龙马（角色等级 18 自动获得）", "en": "Sea Longma (gained automatically at rank 18)" },
+            "v": {
+              "zh": "终极飞行坐骑：近战攻击 55→57、护甲 60→70、冲锋 30→90、生命值 +1640，武器威力升至 290／190；速度升至 115（跑）／133（飞）；质量 2000，近战溅射最多 5 个目标，并获得形态被动「踏浪惊涛」",
+              "en": "Finest flying mount: melee attack 55 → 57, armour 60 → 70, charge 30 → 90, health +1640, weapon strength 290 / 190; speed up to 115 run / 133 fly. Mass 2000, splashes up to 5 targets, and gains Wake of Breaking Waves"
+            }
+          }
+        ],
+        "traits": [
+          { "k": { "zh": "鼓舞", "en": "Encourage" }, "v": { "zh": "全形态；提升周围友军领导力", "en": "All forms; raises the leadership of nearby allies" } },
+          { "k": { "zh": "法术吟唱者", "en": "Spellcaster" }, "v": { "zh": "全形态；施放阴系与深渊法术", "en": "All forms; casts Lore of Yin and Lore of the Deep spells" } },
+          { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "仅徒步与骑战马", "en": "On foot and Warhorse only" } },
+          { "k": { "zh": "可以飞行", "en": "Can Fly" }, "v": { "zh": "仅骑玉龙马与海龙马", "en": "Jade Longma and Sea Longma only" } },
+          { "k": { "zh": "引发恐惧", "en": "Causes Fear" }, "v": { "zh": "仅骑玉龙马与海龙马", "en": "Jade Longma and Sea Longma only" } }
+        ],
+        "abilities": [
+          {
+            "k": { "zh": "龙骧舟师", "en": "Longxiang Sky-Flagship" },
+            "v": { "zh": "召唤旗舰提供空中火力支援，每场战斗一次。", "en": "Summons the flagship for close air support once per battle." },
+            "form": { "zh": "主动 · 习得「兵法韬略」后可学习（30 级）", "en": "Active · learned after The Art of War (rank 30)" }
+          },
+          {
+            "k": { "zh": "海潮之唤", "en": "Tidecall" },
+            "v": { "zh": "开局自带基础版深渊系法术，扇形浪涌推退并打击前方敌军", "en": "Starts with the base Lore of the Deep spell, sending a sweeping wave forward" },
+            "form": { "zh": "法术 · 开局自带", "en": "Spell · granted at start" }
+          },
+          {
+            "k": { "zh": "补弹！", "en": "Restock!" },
+            "v": { "zh": "为周围友军火器或炮兵单位补充弹药，每场限次（工程大师同款）", "en": "Replenishes ammunition for nearby friendly missile or artillery units" },
+            "form": { "zh": "主动 · 技能树「弹药整备」解锁", "en": "Active · from Ammunition Reserves" }
+          },
+          {
+            "k": { "zh": "龙之意志", "en": "Will of the Dragons" },
+            "v": { "zh": "光环内友军领导力 +4（原版震旦领主通用被动）", "en": "Allies within his aura gain leadership +4 (standard vanilla Cathay lord passive)" },
+            "form": { "zh": "被动", "en": "Passive" }
+          },
+          {
+            "k": { "zh": "受创", "en": "Wounds" },
+            "v": { "zh": "单模型单位的原版通用被动：生命值低于 25% 时武器威力 −20%、移速 −10%", "en": "Standard vanilla passive for single-entity units: below 25% health, weapon strength −20% and speed −10%" },
+            "form": { "zh": "被动", "en": "Passive" }
+          },
+          {
+            "k": { "zh": "踏浪惊涛", "en": "Wake of Breaking Waves" },
+            "v": {
+              "zh": "陷入近战后开始充能：首次约 15 秒，此后每 20 秒向身前掀起一次浪涌，每次造成 22 点伤害（其中 7 点破甲）；只伤敌，不误伤友军；脱离近战即停止充能",
+              "en": "Charges up in melee: after ~15s, then every 20s, unleashes a surge forward for 22 damage (7 AP) hitting only enemies; stops charging out of melee"
+            },
+            "form": { "zh": "被动 · 仅骑海龙马", "en": "Passive · Sea Longma only" }
+          },
+          {
+            "k": { "zh": "先锋部署", "en": "Vanguard Deployment" },
+            "v": { "zh": "全军所有单位获得先锋部署属性；「兵法韬略」21 级解锁", "en": "Every unit in his army gains Vanguard Deployment; The Art of War unlocks at rank 21" },
+            "form": { "zh": "全军 · 技能树「兵法韬略」解锁", "en": "Whole army · from The Art of War (rank 21)" }
+          },
+          {
+            "k": { "zh": "舷侧齐射", "en": "Broadside" },
+            "v": { "zh": "指定地面目标，2 秒后落下一轮 18 发炮弹；每场 3 次，冷却 120 秒", "en": "Target a point on the ground; 2 seconds later a salvo of 18 cannonballs comes down on it. 3 uses per battle, cooldown 120 seconds" },
+            "form": { "zh": "主动 · 技能树起点「水师枪术」解锁", "en": "Active · from Naval Spearmanship" }
+          },
+          {
+            "k": { "zh": "奥术导体", "en": "Arcane Conduit" },
+            "v": { "zh": "大幅提升全图魔法之风充能速率与法术威力", "en": "Greatly increases Winds of Magic power recharge and spell intensity" },
+            "form": { "zh": "主动 · 法术线终点解锁", "en": "Active · spell line capstone" }
+          }
+        ],
+        "attrs": [
+          { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "全形态；领导力光环", "en": "All forms; leadership aura" } },
+          {
+            "k": { "zh": "阴", "en": "Yin" },
+            "v": {
+              "zh": "全形态；计入所在军队的宁和，与潮汐禁卫、舰队铳手、沧溟巨炮同一套",
+              "en": "All forms; counts towards his army's Harmony as Yin alongside Tide Guard, Fleet Gunners and Abyssal Grand Cannon"
+            }
+          },
+          {
+            "k": { "zh": "宁和化生：+50%", "en": "Harmony Amplifier: +50%" },
+            "v": { "zh": "全形态；照原版泛用震旦领主的档次（和谐放大 150%），与沈长风相同", "en": "All forms; the standard rate for a generic Cathay lord, the same as Shen Changfeng" }
+          }
+        ],
+        "tree": {
+          "subject": "admiral-02",
+          "note": {
+            "zh": "炮令提督专精火器与阴系深渊法术：保留武官战斗线与红蓝线，将长枪亲战行替换为阴系＋深渊混合法术线。",
+            "en": "Order to Fire pairs firearms command with magic: keeps the standard combat, army and campaign lines while replacing the spear duelling row with a hybrid Lore of Yin & the Deep spell line."
+          },
+          "branches": [
+            {
+              "indent": 1,
+              "label": { "zh": "水师铳炮方略", "en": "Gunnery Doctrine" },
+              "sub": {
+                "zh": "起点「水师枪术」9 级解锁，附带「舷侧齐射」。中层铳炮教习、弹药整备、引航之术与市舶之利四格全点解锁「远洋雄师」，随后接 21 级「兵法韬略」与 30 级「龙骧舟师」。",
+                "en": "Naval Spearmanship opens at rank 9 and grants Broadside. Taking Gunnery Drill, Ammunition Reserves, The Pilot's Art and Profits of the Sea Trade unlocks Oceanic Armada, leading into The Art of War (rank 21) and Longxiang Sky-Flagship (rank 30)."
+              }
+            },
+            {
+              "indent": 3,
+              "label": { "zh": "阴系与深渊法术", "en": "Lore of Yin & the Deep" },
+              "sub": {
+                "zh": "混合法术线：以「海潮之唤」起手，涵盖阴之力、和风诀、退箭诀、墨衣诀，中继「闪避」后接「瓦格赫斯特的复仇」「先魂诀」至「奥术导体」。",
+                "en": "Hybrid spell line starting from Tidecall through Power of Yin, Blossom Wind, Missile Mirror and Cloak of Jet, then Evasion into Vangheist's Revenge, Ancestral Warriors and Arcane Conduit."
+              }
+            },
+            {
+              "indent": 5,
+              "only": "npex",
+              "label": { "zh": "战役线", "en": "Campaign" },
+              "sub": {
+                "zh": "原版战役线里被换掉的一格，只有「提督威名」是本 mod 的。",
+                "en": "The standard vanilla campaign line, with one node swapped out. Only Admiral's Renown is this mod's."
+              }
+            },
+            {
+              "indent": 0,
+              "only": "npex",
+              "label": { "zh": "坐骑与通用节点", "en": "Mounts and General" },
+              "sub": {
+                "zh": "三匹坐骑到等级自动获得：战马 5 级、玉龙马 11 级、海龙马 18 级。「登峰造极」36 级开放，共 100 级、每级生命值 +1%。",
+                "en": "All three mounts unlock automatically: Warhorse at rank 5, Jade Longma at rank 11, Sea Longma at rank 18. Beyond the Summit opens at rank 36 with 100 levels of +1% health."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "key": "fleet-admiral-03",
+      "label": { "zh": "驭潮", "en": "Tide-Reader" },
+      "variant": {
+        "unit": "cth_npex_admiral_03_0",
+        "identity": [
+          { "k": { "zh": "角色位阶", "en": "Rank" }, "v": { "zh": "领主（水师提督席位：驭潮）", "en": "Lord (Admiralty seat: Tide-Reader)" } },
+          { "k": { "zh": "定位", "en": "Role" }, "v": { "zh": "骑兵突击与战役机动统帅，持水师长枪，擅长对付大型目标", "en": "Cavalry assault and campaign-mobility commander: naval spear, strong against large targets" } },
+          { "k": { "zh": "招募来源", "en": "Recruited from" }, "v": { "zh": "水师府面板任命（玉海舰队）或领主招募池（其余震旦派系）", "en": "Appointed via the Jade Sea Admiralty panel (Jade Sea Fleet) or recruited from the lord pool (other Cathay factions)" } },
+          { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "控制 1 座空闲主要港口，并拥有舰上马厩或玉马厩；基础招募费 2500（每多一名已招募提督 +35%）", "en": "Control 1 unassigned major port and own a Shipboard Stables or Jade Stables; base cost 2500 (+35% per admiral already recruited)" } },
+          { "k": { "zh": "数量限制", "en": "Limit" }, "v": { "zh": "水师府席位唯一（限 1 位）；AI 或其他派系按港口配额解锁", "en": "Unique Admiralty seat (limit 1); AI and other Cathay factions unlock by major port count" } }
+        ],
+        "abilities": [
+          {
+            "k": { "zh": "龙骧舟师", "en": "Longxiang Sky-Flagship" },
+            "v": { "zh": "召唤旗舰提供空中火力支援，每场战斗一次。", "en": "Summons the flagship for close air support once per battle." },
+            "form": { "zh": "主动 · 习得「兵法韬略」后可学习", "en": "Active · can be learned after The Art of War" }
+          },
+          {
+            "k": { "zh": "龙之意志", "en": "Will of the Dragons" },
+            "v": { "zh": "光环内友军领导力 +4（原版震旦领主通用被动）", "en": "Allies within his aura gain leadership +4 (the standard vanilla Cathay lord passive)" },
+            "form": { "zh": "被动", "en": "Passive" }
+          },
+          {
+            "k": { "zh": "受创", "en": "Wounds" },
+            "v": { "zh": "单模型单位的原版通用被动：生命值低于 25% 时武器威力 −20%、移速 −10%", "en": "The standard vanilla passive for single-entity units: below 25% health, weapon strength −20% and speed −10%" },
+            "form": { "zh": "被动", "en": "Passive" }
+          },
+          {
+            "k": { "zh": "踏浪惊涛", "en": "Wake of Breaking Waves" },
+            "v": {
+              "zh": "陷入近战后开始充能：首次约 15 秒，此后每 20 秒向身前掀起一次浪涌，每次造成 22 点伤害（其中 7 点破甲）；只伤敌，不误伤友军；脱离近战即停止充能",
+              "en": "Charges up once he is in melee: after about 15 seconds, and then every 20 seconds, he raises a surge of water in front of him for 22 damage (7 of it armour-piercing). It hits only enemies, and stops charging when he leaves melee"
+            },
+            "form": { "zh": "被动 · 仅骑海龙马", "en": "Passive · Sea Longma only" }
+          },
+          {
+            "k": { "zh": "耐久光环", "en": "Aura of Endurance" },
+            "v": { "zh": "半径 35 米内友军近战防御 +5、远程抗性 +5%（原版昊天将军同款）", "en": "Allies within 35 m gain melee defence +5 and missile resistance +5% (as on the vanilla Celestial General)" },
+            "form": { "zh": "被动 · 技能树「身先士卒」解锁", "en": "Passive · from Lead from the Front (rank 11)" }
+          },
+          {
+            "k": { "zh": "先锋部署", "en": "Vanguard Deployment" },
+            "v": { "zh": "全军所有单位获得先锋部署属性（与原版经略使同名技能同款）；「兵法韬略」27 级解锁", "en": "Every unit in his army gains Vanguard Deployment; The Art of War unlocks at rank 27" },
+            "form": { "zh": "全军 · 技能树「兵法韬略」解锁", "en": "Whole army · from The Art of War (rank 27)" }
+          },
+          {
+            "k": { "zh": "舷侧齐射", "en": "Broadside" },
+            "v": { "zh": "指定地面目标，2 秒后落下一轮 18 发炮弹；每场 3 次，冷却 120 秒", "en": "Target a point on the ground; 2 seconds later a salvo of 18 cannonballs comes down on it. 3 uses per battle, cooldown 120 seconds" },
+            "form": { "zh": "主动 · 技能树起点「水师枪术」解锁", "en": "Active · from Naval Spearmanship" }
+          },
+          {
+            "k": { "zh": "横江", "en": "River Sweep" },
+            "v": { "zh": "以自身为中心横扫一圈的涡流，持续 4 秒；冷却 120 秒，不限次数（原版「昊天挥扫」的同款）", "en": "A whirling sweep around himself lasting 4 seconds; cooldown 120 seconds, unlimited uses (a copy of the vanilla Celestial Sweep)" },
+            "form": { "zh": "主动 · 技能树「一枪横江」解锁", "en": "Active · from One Sweep Across the River" }
+          }
+        ],
+        "attrs": [
+          { "k": { "zh": "激励友军", "en": "Encourage" }, "v": { "zh": "全形态；领导力光环", "en": "All forms; leadership aura" } },
+          {
+            "k": { "zh": "阳", "en": "Yang" },
+            "v": {
+              "zh": "全形态；计入所在军队的宁和，与玉海潮勇、云霄禁卫同一套",
+              "en": "All forms; counts towards his army's Harmony as Yang alongside Jade Sea Warriors and Empyrean Guard"
+            }
+          },
+          {
+            "k": { "zh": "宁和化生：+50%", "en": "Harmony Amplifier: +50%" },
+            "v": { "zh": "全形态；照原版泛用震旦领主的档次（和谐放大 150%），与沈长风相同", "en": "All forms; the standard rate for a generic Cathay lord, the same as Shen Changfeng" }
+          }
+        ],
+        "tree": {
+          "subject": "admiral-03",
+          "note": {
+            "zh": "只列本 mod 原创的节点。原版复用的军团、战役与战斗三条线不列。",
+            "en": "Only this mod's own nodes are listed; the standard vanilla army, campaign and combat lines are left out."
+          },
+          "branches": [
+            {
+              "indent": 1,
+              "label": { "zh": "水师驭潮方略", "en": "Tide-Riding Doctrine" },
+              "sub": {
+                "zh": "起点「水师枪术」9 级解锁，附带「舷侧齐射」。中层破阵长槊、疾风突骑、引航之术与市舶之利四格全点解锁「远洋雄师」，随后接 27 级「兵法韬略」与 30 级「龙骧舟师」。",
+                "en": "Naval Spearmanship opens at rank 9 and grants Broadside. Taking Armour-Piercing Lances, Wind-Riding Cavalry, The Pilot's Art and Profits of the Sea Trade unlocks Oceanic Armada, leading into The Art of War (rank 27) and Longxiang Sky-Flagship (rank 30)."
+              }
+            },
+            {
+              "indent": 3,
+              "label": { "zh": "提督亲战", "en": "Admiral in Battle" },
+              "sub": {
+                "zh": "他自己的近战武力：「破浪枪势」13 级解锁，接「一枪横江」；「身先士卒」11 级解锁「耐久光环」。",
+                "en": "His own fighting power: Wave-Cleaving Spear opens at rank 13 and leads into One Sweep Across the River; Lead from the Front unlocks Aura of Endurance at rank 11."
+              }
+            },
+            {
+              "indent": 5,
+              "only": "npex",
+              "label": { "zh": "战役线", "en": "Campaign" },
+              "sub": {
+                "zh": "原版战役线里被换掉的一格，只有「提督威名」是本 mod 的。",
+                "en": "The standard vanilla campaign line, with one node swapped out. Only Admiral's Renown is this mod's."
+              }
+            },
+            {
+              "indent": 0,
+              "only": "npex",
+              "label": { "zh": "坐骑与通用节点", "en": "Mounts and General" },
+              "sub": {
+                "zh": "三匹坐骑到等级自动获得：战马 5 级、碧水金睛兽 10 级、海龙马 18 级。「登峰造极」36 级开放，共 100 级、每级生命值 +1%。",
+                "en": "All three mounts unlock automatically: Warhorse at rank 5, Golden-Eyed Beast at rank 10, Sea Longma at rank 18. Beyond the Summit opens at rank 36 with 100 levels of +1% health."
+              }
+            }
+          ]
+        }
+      }
+    }
   ],
   "identity": [
     { "k": { "zh": "角色位阶", "en": "Rank" }, "v": { "zh": "领主（泛用）", "en": "Lord (generic)" } },
     { "k": { "zh": "定位", "en": "Role" }, "v": { "zh": "战士兼统帅，持水师长枪，擅长对付大型目标", "en": "Champion and commander: naval spear, best against large targets" } },
-    { "k": { "zh": "招募来源", "en": "Recruited from" }, "v": { "zh": "领主招募面板「水师提督」页签；每控制一座主要港口解锁一位", "en": "The Fleet Admiral tab of the lord recruitment panel; one unlocked for every major port you hold" } },
-    { "k": { "zh": "数量限制", "en": "Limit" }, "v": { "zh": "无上限，取决于控制的主要港口数", "en": "No cap beyond the major ports you hold" } }
+    { "k": { "zh": "招募来源", "en": "Recruited from" }, "v": { "zh": "水师府面板任命（玉海舰队）或领主招募池（其余震旦派系）", "en": "Appointed via the Jade Sea Admiralty panel (Jade Sea Fleet) or recruited from the lord pool (other Cathay factions)" } },
+    { "k": { "zh": "数量限制", "en": "Limit" }, "v": { "zh": "水师府三席各限 1 位；其余派系按控制的主要港口数解锁", "en": "One per Admiralty seat; other factions unlock by major ports held" } }
   ],
   "stats": {
     "forms": [
       { "zh": "徒步", "en": "On foot" },
-      { "zh": "骑玉龙马", "en": "Jade Longma" },
+      { "zh": "骑战马", "en": "Warhorse" },
+      { "zh": "骑碧水金睛兽", "en": "Golden-Eyed Beast" },
       { "zh": "骑海龙马", "en": "Sea Longma" }
     ],
     "rows": [
-      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["100", "110", "110"] },
-      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["56", "56", "58"] },
-      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["45", "45", "45"] },
-      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["120／290", "120／290", "130／300"] },
-      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["30", "70", "90"] },
-      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4860", "6072", "6572"] },
-      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["80", "80", "80"] },
+      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["100", "110", "110", "110"] },
+      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["56", "56", "56", "58"] },
+      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["41", "41", "41", "41"] },
+      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["120／290", "120／290", "120／290", "130／300"] },
+      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["30", "50", "70", "90"] },
+      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4860", "5480", "6072", "6572"] },
+      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["75", "75", "75", "75"] },
       {
         "k": { "zh": "速度", "en": "Speed" },
-        "v": ["38", { "zh": "82（跑）／105（飞）", "en": "82 run / 105 fly" }, { "zh": "115（跑）／133（飞）", "en": "115 run / 133 fly" }]
+        "v": ["38", "78", "80", { "zh": "115（跑）／133（飞）", "en": "115 run / 133 fly" }]
       }
     ],
     "note": {
-      "zh": "三个形态各自独立，装备坐骑即整体切换，数值不叠加；三者共用同一杆长枪，无远程武器。徒步：鼓舞、抵御冲锋、于森林中隐蔽；两个骑乘形态：鼓舞、可以飞行、引发恐惧，骑海龙马另有形态被动「踏浪惊涛」。",
-      "en": "Three separate forms: equipping a mount switches the whole profile, nothing stacks. All three use the same spear and have no missile weapon. On foot he encourages, resists charges and can hide in forests; mounted he encourages, flies and causes fear, and on the Sea Longma he also gains the Wake of Breaking Waves passive."
+      "zh": "四个形态各自独立，装备坐骑即整体切换，数值不叠加；四者共用同一杆长枪，无远程武器。徒步：鼓舞、抵御冲锋、于森林中隐蔽；战马：鼓舞、森林隐蔽；碧水金睛兽：鼓舞、引发恐惧；海龙马：鼓舞、飞行、引发恐惧及形态被动「踏浪惊涛」。",
+      "en": "Four separate forms: equipping a mount switches the whole profile, nothing stacks. All four use the same spear and have no missile weapon. On foot he encourages, resists charges and hides in forests; on the Warhorse he encourages and hides in forests; on the Golden-Eyed Beast he encourages and causes fear; and on the Sea Longma he also flies and gains Wake of Breaking Waves."
     }
   },
   "weapons": [
     {
       "k": { "zh": "水师制式长枪 · 120／290（骑海龙马 130／300）", "en": "Naval-issue spear · 120 / 290 (Sea Longma 130 / 300)" },
       "v": {
-        "zh": "对大型目标 +25；三个形态共用同一杆枪。不带魔法攻击，技能树里也没有一格补上——对上高魔抗目标是这一档的短板",
-        "en": "Bonus vs large +25; the same spear in all three forms. It is not magical, and no skill makes it so – targets with high magic resistance are this lord's weak spot"
+        "zh": "对大型目标 +25；四个形态共用同一杆枪。不带魔法攻击，技能树里也没有一格补上——对上高魔抗目标是这一档的短板",
+        "en": "Bonus vs large +25; the same spear in all four forms. It is not magical, and no skill makes it so – targets with high magic resistance are this lord's weak spot"
       }
     }
   ],
   "mounts": [
     {
-      "k": { "zh": "玉龙马（角色等级 10 自动获得）", "en": "Jade Longma (gained automatically at rank 10)" },
+      "k": { "zh": "战马（角色等级 5 自动获得）", "en": "Warhorse (gained automatically at rank 5)" },
       "v": {
-        "zh": "飞行坐骑：护甲 100→110、冲锋 30→70、生命值 +1212，近战防御与武器威力不变；速度升至 82（跑）／105（飞）；获得飞行与引发恐惧，失去抵御冲锋与森林隐蔽",
-        "en": "A flying mount: armour 100 → 110, charge 30 → 70, health +1212, melee defence and weapon strength unchanged; speed up to 82 run / 105 fly. Gains flight and Causes Fear, loses charge defence and Hide (forest)"
+        "zh": "地面坐骑：护甲 100→110、冲锋 30→50、生命值 +620；速度升至 78，保留森林隐蔽，失去抵御冲锋",
+        "en": "Ground mount: armour 100 → 110, charge 30 → 50, health +620; speed up to 78, keeps Hide (forest) and loses Charge Defence"
       }
     },
     {
-      "k": { "zh": "海龙马（角色等级 19 自动获得）", "en": "Sea Longma (gained automatically at rank 19)" },
+      "k": { "zh": "碧水金睛兽（角色等级 10 自动获得）", "en": "Golden-Eyed Beast (gained automatically at rank 10)" },
       "v": {
-        "zh": "终极飞行坐骑：近战攻击 56→58、冲锋 30→90、生命值 +1712，武器威力升至 130／300；速度升至 115（跑）／133（飞）；其余差异同玉龙马，另获得形态被动「踏浪惊涛」",
-        "en": "His finest flying mount: melee attack 56 → 58, charge 30 → 90, health +1712, weapon strength up to 130 / 300; speed up to 115 run / 133 fly. Otherwise as the Jade Longma, plus the Wake of Breaking Waves passive"
+        "zh": "地面灵兽：护甲 100→110、冲锋 30→70、生命值 +1212；速度升至 80；获得引发恐惧，失去抵御冲锋与森林隐蔽",
+        "en": "Ground spirit beast: armour 100 → 110, charge 30 → 70, health +1212; speed up to 80. Gains Causes Fear, loses Charge Defence and Hide (forest)"
+      }
+    },
+    {
+      "k": { "zh": "海龙马（角色等级 18 自动获得）", "en": "Sea Longma (gained automatically at rank 18)" },
+      "v": {
+        "zh": "终极飞行坐骑：近战攻击 56→58、护甲 100→110、冲锋 30→90、生命值 +1712，武器威力升至 130／300；速度升至 115（跑）／133（飞）；质量 2000，近战溅射最多 5 个目标，并获得飞行、引发恐惧与形态被动「踏浪惊涛」",
+        "en": "Finest flying mount: melee attack 56 → 58, armour 100 → 110, charge 30 → 90, health +1712, weapon strength 130 / 300; speed up to 115 run / 133 fly. Mass 2000, splashes up to 5 targets, and gains flight, Causes Fear and Wake of Breaking Waves"
       }
     }
   ],
   "traits": [
     { "k": { "zh": "鼓舞", "en": "Encourage" }, "v": { "zh": "全形态；提升周围友军领导力", "en": "All forms; raises the leadership of nearby allies" } },
     { "k": { "zh": "抵御冲锋（大型部队）", "en": "Charge Defence vs. Large" }, "v": { "zh": "仅徒步；长枪的固有能力", "en": "On foot only; comes with the spear" } },
-    { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "仅徒步", "en": "On foot only" } },
-    { "k": { "zh": "可以飞行", "en": "Can Fly" }, "v": { "zh": "仅两个骑乘形态", "en": "Both mounted forms" } },
-    { "k": { "zh": "引发恐惧", "en": "Causes Fear" }, "v": { "zh": "仅两个骑乘形态", "en": "Both mounted forms" } }
+    { "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" }, "v": { "zh": "仅徒步与战马", "en": "On foot and Warhorse only" } },
+    { "k": { "zh": "可以飞行", "en": "Can Fly" }, "v": { "zh": "仅骑海龙马", "en": "Sea Longma only" } },
+    { "k": { "zh": "引发恐惧", "en": "Causes Fear" }, "v": { "zh": "仅骑碧水金睛兽与海龙马", "en": "Golden-Eyed Beast and Sea Longma only" } }
   ],
   "abilities": [
+    {
+      "k": { "zh": "死士怒吼", "en": "Death-Defying Roar" },
+      "v": { "zh": "自身基础／破甲武器杀伤 +25%、近战攻击 +10、近战防御 +10，持续 25 秒，冷却 90 秒", "en": "Self: +25% base and AP weapon damage, +10 melee attack and +10 melee defence for 25s (90s cooldown)" },
+      "form": { "zh": "主动 · 技能树「死士怒吼」解锁", "en": "Active · from Death-Defying Roar" }
+    },
     {
       "k": { "zh": "龙骧舟师", "en": "Longxiang Sky-Flagship" },
       "v": { "zh": "召唤旗舰提供空中火力支援，每场战斗一次。", "en": "Summons the flagship for close air support once per battle." },
@@ -99,12 +487,12 @@
     {
       "k": { "zh": "耐久光环", "en": "Aura of Endurance" },
       "v": { "zh": "半径 35 米内友军近战防御 +5、远程抗性 +5%（原版昊天将军同款）", "en": "Allies within 35 m gain melee defence +5 and missile resistance +5% (as on the vanilla Celestial General)" },
-      "form": { "zh": "被动 · 技能树「身先士卒」解锁", "en": "Passive · from the Lead from the Front skill" }
+      "form": { "zh": "被动 · 技能树「身先士卒」解锁", "en": "Passive · from Lead from the Front (rank 11)" }
     },
     {
       "k": { "zh": "先锋部署", "en": "Vanguard Deployment" },
-      "v": { "zh": "全军所有单位获得先锋部署属性（与原版经略使同名技能同款）；「兵法韬略」是个人线末端的孤立节点，23 级解锁", "en": "Every unit in his army gains Vanguard Deployment (as from the Lord Magistrate's skill of the same name). The Art of War is a standalone node at the end of his unique line, open from rank 23" },
-      "form": { "zh": "全军 · 技能树「兵法韬略」解锁", "en": "Whole army · from The Art of War skill" }
+      "v": { "zh": "全军所有单位获得先锋部署属性（与原版经略使同名技能同款）；「兵法韬略」27 级解锁", "en": "Every unit in his army gains Vanguard Deployment; The Art of War unlocks at rank 27" },
+      "form": { "zh": "全军 · 技能树「兵法韬略」解锁", "en": "Whole army · from The Art of War (rank 27)" }
     },
     {
       "k": { "zh": "舷侧齐射", "en": "Broadside" },
@@ -122,8 +510,8 @@
     {
       "k": { "zh": "阴／阳", "en": "Yin / Yang" },
       "v": {
-        "zh": "全形态，随变体固定：先登、驭潮为阳，炮令为阴。计入所在军队的宁和，与玉海潮勇、云霄禁卫（阳）及潮汐禁卫、舰队铳手、沧溟巨炮（阴）同一套",
-        "en": "All forms, fixed by variant: First Aboard and Tide-Reader are Yang, Order to Fire is Yin. Counts towards his army's Harmony alongside the Jade Sea Warriors and Empyrean Guard (Yang) and the Tide Guard, Fleet Gunners and Abyssal Grand Cannon (Yin)"
+        "zh": "全形态，随变体固定：先登、驭潮为阳，炮令为阴",
+        "en": "All forms, fixed by variant: First Aboard and Tide-Reader are Yang, Order to Fire is Yin"
       }
     },
     {
@@ -134,43 +522,27 @@
   "tree": {
     "subject": "admiral-01",
     "note": {
-      "zh": "只列本 mod 原创的节点。原版复用的军团、战役与战斗三条线不列；三种变体的技能树相同，只有两匹坐骑的外观与天生特性（见上）不同。",
-      "en": "Only this mod's own nodes are listed. The vanilla army, campaign and combat lines are left out. All three variants share the same tree; only the mounts' looks and the innate trait above differ."
+      "zh": "只列本 mod 原创的节点。原版复用的军团、战役与战斗三条线不列。",
+      "en": "Only this mod's own nodes are listed; the vanilla army, campaign and combat lines are left out."
     },
     "branches": [
       {
         "indent": 1,
-        "label": { "zh": "水师方略", "en": "Naval Doctrine" },
-        "sub": {
-          "zh": "起点「水师枪术」9 级解锁，附带「舷侧齐射」。「先登」可按任意顺序点出接舷战法、铳炮教习、引航之术与市舶之利，四格全点才能取得战役技能「龙骧舟师」。另一条分支从「兵法韬略」接到同名的旗舰召唤技能。",
-          "en": "Naval Spearmanship opens at rank 9 and grants Broadside. First Aboard can take Boarding Tactics, Gunnery Instruction, The Pilot's Art and Maritime Trade in any order. All four lead to The Dragon-Prowed Fleet campaign skill. A separate branch runs from The Art of War to the Longxiang Sky-Flagship summon."
-        }
+        "label": { "zh": "水师方略", "en": "Naval Doctrine" }
       },
       {
         "indent": 3,
-        "label": { "zh": "提督亲战", "en": "Admiral in Battle" },
-        "sub": {
-          "zh": "他自己的近战武力：「破浪枪势」13 级解锁，接「一枪横江」；「身先士卒」是 11 级解锁的孤立节点。",
-          "en": "His own fighting power: Wave-Breaking Spearwork opens at rank 13 and leads into One Sweep Across the River; Lead from the Front is a standalone node from rank 11."
-        }
+        "label": { "zh": "提督亲战", "en": "Admiral in Battle" }
       },
       {
         "indent": 5,
         "only": "npex",
-        "label": { "zh": "战役线", "en": "Campaign" },
-        "sub": {
-          "zh": "原版战役线里被换掉的一格，只有「提督威名」是本 mod 的。",
-          "en": "The standard vanilla campaign line, with one node swapped out. Only Admiral's Renown is this mod's."
-        }
+        "label": { "zh": "战役线", "en": "Campaign" }
       },
       {
         "indent": 0,
         "only": "npex",
-        "label": { "zh": "坐骑与通用节点", "en": "Mounts and General" },
-        "sub": {
-          "zh": "两匹坐骑到等级自动获得：玉龙马 10 级、海龙马 19 级。「登峰造极」36 级开放，共 100 级、每级生命值 +1%，用来存放多出来的技能点。",
-          "en": "Both mounts arrive on their own: the Jade Longma at rank 10, the Sea Longma at rank 19. Beyond the Summit opens at rank 36 and has 100 levels of +1% health each, a place for surplus skill points."
-        }
+        "label": { "zh": "坐骑与通用节点", "en": "Mounts and General" }
       }
     ]
   },

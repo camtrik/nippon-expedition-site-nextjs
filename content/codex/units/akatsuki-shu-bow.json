@@ -18,15 +18,15 @@
     {
       "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
-        "zh": "① 地标「晓行之里」二级「晓行馆」及以上（御神木）；② 旗舰「晓行寮」（行 III，伊吹入队后解锁）；③ 经伊吹的同伴面板以名望征召",
-        "en": "① The Dawnbreakers' Haven landmark at the Sacred Tree, from its tier 2 building (Hall of the Dawnbreakers) up; ② the Dawnbreakers' Quarters aboard the flagship (row III, available once Ibuki has joined); ③ bought with Renown through Ibuki on the Expedition Companions panel"
+        "zh": "① 地标「晓行之里」二级「晓行馆」及以上（御神木）；② 旗舰亲卫营链「选锋舱」（行 III）及后续「帐前卫所」「凌霄台」（伊吹入队后解锁）；③ 经伊吹的同伴面板以名望征召",
+        "en": "① The Dawnbreakers' Haven landmark at the Sacred Tree, from its tier 2 building (Hall of the Dawnbreakers) up; ② Vanguard Berth (row III), Guard Post and Cloudpiercer Deck in the flagship's Admiral's Guard chain (available once Ibuki has joined); ③ bought with Renown through Ibuki on the Expedition Companions panel"
       }
     },
     {
       "k": { "zh": "解锁条件", "en": "Unlocked by" },
       "v": {
-        "zh": "① 御神木定居点 2 级并建成晓行馆；② 伊吹入队后旗舰提督居所升到行 III 并建成晓行寮（开链 3 发展点）；③ 伊吹羁绊第二档「信任」",
-        "en": "① The Sacred Tree at settlement level 2, with the Hall of the Dawnbreakers built; ② once Ibuki has joined, upgrade the flagship's Admiral's Residence to open row III and build the Dawnbreakers' Quarters (3 population surplus to open the chain); ③ the second tier of your Bond with Ibuki, Trusted"
+        "zh": "① 御神木定居点 2 级并建成晓行馆；② 伊吹入队后旗舰升至 3 级并建成选锋舱（开链 3 发展点）；③ 伊吹羁绊第二档「信任」",
+        "en": "① The Sacred Tree at settlement level 2, with the Hall of the Dawnbreakers built; ② once Ibuki has joined, upgrade the flagship to tier 3 and build Vanguard Berth (3 population surplus to open the chain); ③ the second tier of your Bond with Ibuki, Trusted"
       }
     },
     { "k": { "zh": "招募时间", "en": "Recruitment time" }, "v": { "zh": "1 回合", "en": "1 turn" } },

@@ -24,15 +24,15 @@
     {
       "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
-        "zh": "① 地标「晓行之里」三级「鬼灯楼」（御神木）；② 旗舰「晓行寮」链行 IV「鬼灯舱」（伊吹入队后解锁）；③ 经伊吹的同伴面板以名望征召",
-        "en": "① The Dawnbreakers' Haven landmark at the Sacred Tree, tier 3 building Tower of Oni Lanterns; ② the Oni Lantern Deck, row IV of the Dawnbreakers' Quarters chain aboard the flagship (available once Ibuki has joined); ③ bought with Renown through Ibuki on the Expedition Companions panel"
+        "zh": "① 地标「晓行之里」三级「鬼灯楼」（御神木）；② 旗舰舰炮链行 IV「陨铁重炮」（伊吹入队后解锁）；③ 经伊吹的同伴面板以名望征召",
+        "en": "① The Dawnbreakers' Haven landmark at the Sacred Tree, tier 3 building Tower of Oni Lanterns; ② Meteoric Steel Heavy Cannons, row IV of the flagship's Shipboard Cannons chain (available once Ibuki has joined); ③ bought with Renown through Ibuki on the Expedition Companions panel"
       }
     },
     {
       "k": { "zh": "解锁条件", "en": "Unlocked by" },
       "v": {
-        "zh": "① 御神木定居点 3 级并建成鬼灯楼；② 伊吹入队后旗舰提督居所升到行 IV 并建成鬼灯舱；③ 伊吹任务链第叁章「野太刀『无名』」完成（伊吹 12 级）",
-        "en": "① The Sacred Tree at settlement level 3, with the Tower of Oni Lanterns built; ② once Ibuki has joined, upgrade the flagship's Admiral's Residence to open row IV and build the Oni Lantern Deck; ③ completing Ibuki's Chapter III, \"The Nameless Odachi\" (Ibuki at rank 12)"
+        "zh": "① 御神木定居点 3 级并建成鬼灯楼；② 伊吹入队后旗舰升至 4 级并建成陨铁重炮；③ 伊吹任务链第叁章「野太刀『无名』」完成（伊吹 12 级）",
+        "en": "① The Sacred Tree at settlement level 3, with the Tower of Oni Lanterns built; ② once Ibuki has joined, upgrade the flagship to tier 4 and build Meteoric Steel Heavy Cannons; ③ completing Ibuki's Chapter III, \"The Nameless Odachi\" (Ibuki at rank 12)"
       }
     },
     { "k": { "zh": "招募时间", "en": "Recruitment time" }, "v": { "zh": "2 回合", "en": "2 turns" } },

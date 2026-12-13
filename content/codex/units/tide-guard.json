@@ -15,11 +15,11 @@
     {
       "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
-        "zh": "舰队统帅厅（4 级）／玉海旗舰厅（5 级），游牧主城建筑链",
-        "en": "Fleet Command Hall (tier 4) / Jade Sea Flagship Hall (5), in the main horde building chain"
+        "zh": "帐前卫所（4 级）／凌霄台（5 级），旗舰亲卫营建筑链",
+        "en": "Guard Post (tier 4) / Cloudpiercer Deck (5), in the flagship's Admiral's Guard chain"
       }
     },
-    { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "建至舰队统帅厅", "en": "Upgrading to the Fleet Command Hall" } },
+    { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "建至帐前卫所", "en": "Building the Guard Post" } },
     { "k": { "zh": "招募时间", "en": "Recruitment time" }, "v": { "zh": "2 回合", "en": "2 turns" } },
     { "k": { "zh": "数量限制", "en": "Unit cap" }, "v": { "zh": "无上限", "en": "None" } }
   ],

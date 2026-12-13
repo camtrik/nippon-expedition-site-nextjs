@@ -18,34 +18,89 @@
   ],
   "identity": [
     {
-      "k": {
-        "zh": "角色位阶",
-        "en": "Rank"
-      },
+      "k": { "zh": "角色位阶", "en": "Rank" },
+      "v": { "zh": "传奇领主", "en": "Legendary Lord" }
+    },
+    {
+      "k": { "zh": "定位", "en": "Role" },
       "v": {
-        "zh": "传奇领主",
-        "en": "Legendary Lord"
+        "zh": "混战游侠型传奇领主，兼擅天辰流长刀切入与六连发短铳 360° 移动射击；自有四本商船建筑树",
+        "en": "Hybrid melee and ranged Legendary Lord: blends Tianchen swordsmanship with 360° six-shot pistol fire on the move, and commands her own four-tier merchant ship chain"
       }
     },
     {
-      "k": {
-        "zh": "招募来源",
-        "en": "Recruited from"
-      },
+      "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
         "zh": "远征同伴面板结缘后进入领主招募池，可免费招募",
         "en": "Once Bound through the Expedition Companions panel, she joins the lord recruitment pool and can be recruited for free"
       }
     },
     {
-      "k": {
-        "zh": "数量限制",
-        "en": "Limit"
-      },
+      "k": { "zh": "数量限制", "en": "Limit" },
+      "v": { "zh": "唯一", "en": "Unique" }
+    },
+    {
+      "k": { "zh": "维持费", "en": "Upkeep" },
       "v": {
-        "zh": "唯一",
-        "en": "Unique"
+        "zh": "徒步／魔蟹 250；潮風陆行船 550",
+        "en": "On foot / Promethean 250; Shiokaze Land Ship 550"
       }
+    }
+  ],
+  "stats": {
+    "forms": [
+      { "zh": "徒步", "en": "On foot" },
+      { "zh": "骑魔蟹", "en": "Promethean" },
+      { "zh": "乘潮風陆行船", "en": "Shiokaze Land Ship" }
+    ],
+    "rows": [
+      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["45", "45", "90"] },
+      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["58", "58", "24"] },
+      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["50", "50", "18"] },
+      { "k": { "zh": "近战威力（基础／破甲）", "en": "Melee strength (base / AP)" }, "v": ["230／180", "230／180", "50／160"] },
+      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["35", "35", "80"] },
+      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4200", "4200", "10010"] },
+      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["75", "75", "100"] },
+      { "k": { "zh": "速度", "en": "Speed" }, "v": ["42", "45", "50"] },
+      { "k": { "zh": "射程", "en": "Range" }, "v": ["130", "130", "340"] },
+      {
+        "k": { "zh": "弹药", "en": "Ammunition" },
+        "v": ["144", "144", { "zh": "54（主炮）／120（副铳）", "en": "54 main / 120 pistol" }]
+      },
+      {
+        "k": { "zh": "远程威力（单发基础／破甲）", "en": "Missile damage (per shot)" },
+        "v": ["10／40", "10／40", "75／330"]
+      }
+    ],
+    "note": {
+      "zh": "徒步与魔蟹享 15% 远程抗性，短铳六连发每轮合计 60／240（基础装填 6 秒），360° 全向移动射击；潮風陆行船以射程 340 的船首重炮为主武器，琉華与甲板枪手另配 120 发副弹药。",
+      "en": "On foot and on the Promethean she has 15% missile resistance and fires six-round bursts for 60 / 240 total (6s base reload) in a 360° arc while moving. On the Shiokaze Land Ship, the 340-range bow culverin is the primary weapon while Ryuka and deck gunners share 120 secondary ammo."
+    }
+  },
+  "weapons": [
+    {
+      "k": { "zh": "名刀「道奥」 · 230／180", "en": "Dao'ao · 230 / 180" },
+      "v": {
+        "zh": "兼备高基础与破甲杀伤（3 人中型溅射），6 级自动获得专属装备",
+        "en": "High base and AP damage (3-target medium splash); her unique weapon gained automatically at rank 6"
+      },
+      "form": { "zh": "徒步、骑魔蟹", "en": "On foot, Promethean" }
+    },
+    {
+      "k": { "zh": "短铳「奇兵转轮」 · 10／40 × 6 发", "en": "Wonder-Revolver · 10 / 40 × 6" },
+      "v": {
+        "zh": "射程 130、六连发 360° 移动射击；10 级自动获得专属装备后命中附带「却敌」（10 秒内敌方近战攻击 −24、基础与破甲武器杀伤 −20%）",
+        "en": "130 range, 6-shot burst firing 360° on the move; once unlocked at rank 10, hits inflict Repulse (−24 melee attack and −20% base/AP weapon damage for 10s)"
+      },
+      "form": { "zh": "全形态", "en": "All forms" }
+    },
+    {
+      "k": { "zh": "船首重炮 · 75／330", "en": "Bow Culverin · 75 / 330" },
+      "v": {
+        "zh": "射程 340、54 发主炮弹药（基础装填 10 秒）；另有冲撞舰艏 50／160（对步兵 +10，6 人溅射）",
+        "en": "340 range, 54-round main battery (10s base reload), paired with a 50 / 160 ramming prow (+10 vs infantry, 6-target splash)"
+      },
+      "form": { "zh": "乘潮風陆行船", "en": "Shiokaze Land Ship" }
     }
   ],
   "tree": {
@@ -53,53 +108,124 @@
     "branches": [
       {
         "indent": 1,
-        "label": {
-          "zh": "潮風掌舵",
-          "en": "At Shiokaze’s Helm"
-        }
+        "label": { "zh": "潮風掌舵", "en": "At Shiokaze’s Helm" }
       },
       {
         "indent": 0,
         "only": "npex",
-        "label": {
-          "zh": "坐骑与通用节点",
-          "en": "Mounts and general skills"
-        }
+        "label": { "zh": "坐骑与通用节点", "en": "Mounts and general skills" }
       }
     ]
   },
   "mounts": [
     {
-      "k": {
-        "zh": "魔蟹",
-        "en": "Promethean"
-      },
+      "k": { "zh": "魔蟹（角色等级 6 自动解锁）", "en": "Promethean (gained automatically at rank 6)" },
       "v": {
-        "zh": "6 级自动解锁",
-        "en": "Automatically unlocked at rank 6"
+        "zh": "速度由 42 提至 45，保留名刀「道奥」、六连发短铳及全部个人技能",
+        "en": "Raises speed from 42 to 45 while keeping Dao'ao, her six-shot pistol and all personal abilities"
       }
     },
     {
-      "k": {
-        "zh": "潮風陆行船",
-        "en": "Shiokaze Land Ship"
-      },
+      "k": { "zh": "潮風陆行船（角色等级 16 自动解锁）", "en": "Shiokaze Land Ship (gained automatically at rank 16)" },
       "v": {
-        "zh": "16 级自动解锁",
-        "en": "Automatically unlocked at rank 16"
+        "zh": "生命值跃升至 10010、护甲 90、冲锋 80、速度 50、领导力 100（永不溃逃），搭载 340 射程船首重炮与 120 发甲板枪手副弹药，并获得「全力全开！」「弃船！」「乘风掠阵」",
+        "en": "Health surges to 10010, armour 90, charge 80, speed 50, leadership 100 (Unbreakable), mounting a 340-range bow culverin, 120 deck-gunner ammo, Full Power!, Abandon Ship! and Windward Maneuver"
       }
     }
   ],
   "traits": [
     {
-      "k": {
-        "zh": "同舟商约",
-        "en": "A Compact at Sea"
-      },
+      "k": { "zh": "同舟商约", "en": "A Compact at Sea" },
       "v": {
         "zh": "派系贸易收入 +5%／+10%／+15%／+20%；所领军队领导力固定 +6，各阶不累加",
         "en": "Faction trade income +5% / +10% / +15% / +20%; leadership +6 for her army at every tier. Tiers do not stack."
       }
+    },
+    {
+      "k": { "zh": "黑火药满溢", "en": "Extra Powder" },
+      "v": {
+        "zh": "弹药充足时远程基础与破甲威力 +20%",
+        "en": "+20% base and AP missile damage while ammunition reserves remain high"
+      }
+    },
+    {
+      "k": { "zh": "移动射击", "en": "Fire Whilst Moving" },
+      "v": {
+        "zh": "全速移动中向 360° 全方向开火",
+        "en": "Fires in a 360° arc while moving at full speed"
+      }
+    }
+  ],
+  "abilities": [
+    {
+      "k": { "zh": "天辰身法", "en": "Tianchen Footwork" },
+      "v": {
+        "zh": "生命值低于 50% 时自动生效：近战防御 +10、移动速度 +20%",
+        "en": "Active below 50% health: melee defence +10 and speed +20%"
+      },
+      "form": { "zh": "被动", "en": "Passive" }
+    },
+    {
+      "k": { "zh": "天辰乱舞式", "en": "Tianchen Sword-and-Pistol Dance" },
+      "v": {
+        "zh": "自身近战攻击 +24、近战防御 +24、装填技能 +50、基础与破甲武器威力 +20%，持续 25 秒（冷却 90 秒）",
+        "en": "Self: +24 melee attack, +24 melee defence, +50 reload skill and +20% base/AP weapon damage for 25s (90s cooldown)"
+      },
+      "form": { "zh": "主动 · 技能树「天辰乱舞式」解锁", "en": "Active · from Tianchen Sword-and-Pistol Dance" }
+    },
+    {
+      "k": { "zh": "时代号令", "en": "Command of a New Era" },
+      "v": {
+        "zh": "全军装填技能 +40、近战与远程基础及破甲威力 +50%、移动速度 +25%、领导力 +30，持续 30 秒（每场 1 次）",
+        "en": "Army-wide: +40 reload skill, +50% base/AP melee and missile damage, +25% speed and +30 leadership for 30s (1 use per battle)"
+      },
+      "form": { "zh": "主动 · 技能树「时代的潮風」解锁", "en": "Active · from Winds of a New Era" }
+    },
+    {
+      "k": { "zh": "龙之意志", "en": "Will of the Dragons" },
+      "v": { "zh": "光环内友军领导力 +4（原版震旦领主通用被动）", "en": "Allies within her aura gain +4 leadership (standard Cathayan lord passive)" },
+      "form": { "zh": "被动", "en": "Passive" }
+    },
+    {
+      "k": { "zh": "受创", "en": "Wounds" },
+      "v": { "zh": "生命值低于 25% 时武器威力 −20%、移速 −10%（原版单体单位通用减益）", "en": "Below 25% health: weapon strength −20% and speed −10% (standard single-entity penalty)" },
+      "form": { "zh": "被动", "en": "Passive" }
+    },
+    {
+      "k": { "zh": "全力全开！", "en": "Full Power!" },
+      "v": { "zh": "短时间内大幅提升引擎推进速度，随后引擎过热停顿", "en": "Temporarily surges engine speed at the cost of a brief overheat recovery" },
+      "form": { "zh": "主动 · 仅潮風陆行船", "en": "Active · Shiokaze Land Ship only" }
+    },
+    {
+      "k": { "zh": "乘风掠阵", "en": "Windward Maneuver" },
+      "v": { "zh": "常驻获得 15% 远程抗性", "en": "Grants 15% missile resistance" },
+      "form": { "zh": "被动 · 仅潮風陆行船", "en": "Passive · Shiokaze Land Ship only" }
+    }
+  ],
+  "attrs": [
+    {
+      "k": { "zh": "移动射击", "en": "Fire Whilst Moving" },
+      "v": { "zh": "全形态；360° 全向移动射击", "en": "All forms; 360° fire while moving" }
+    },
+    {
+      "k": { "zh": "激励友军", "en": "Encourage" },
+      "v": { "zh": "徒步、魔蟹；领导力光环", "en": "On foot, Promethean; leadership aura" }
+    },
+    {
+      "k": { "zh": "心理免疫", "en": "Immune to Psychology" },
+      "v": { "zh": "徒步、魔蟹；免疫恐惧与惊骇", "en": "On foot, Promethean; immune to fear and terror" }
+    },
+    {
+      "k": { "zh": "于森林中隐蔽", "en": "Hide (forest)" },
+      "v": { "zh": "徒步、魔蟹；可在森林中隐蔽", "en": "On foot, Promethean; can hide in forests" }
+    },
+    {
+      "k": { "zh": "引起恐惧", "en": "Causes Fear" },
+      "v": { "zh": "仅潮風陆行船；降低周围敌军领导力", "en": "Shiokaze Land Ship only; lowers nearby enemy leadership" }
+    },
+    {
+      "k": { "zh": "永不战败", "en": "Unbreakable" },
+      "v": { "zh": "仅潮風陆行船；绝不溃逃", "en": "Shiokaze Land Ship only; never routs" }
     }
   ],
   "companion": {

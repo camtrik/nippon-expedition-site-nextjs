@@ -60,8 +60,8 @@
           "en": "Voices"
         },
         "note": {
-          "zh": "给沈长风和纱代配上语音。纱代可以在 MCT 里选中文或日语。",
-          "en": "Voice lines for Shen Changfeng and Sayo. Sayo can speak Chinese or Japanese, set in MCT."
+          "zh": "为沈长风、叶清霜、殷翎、水师提督提供中文配音；为巫女、立花直虎、伊吹、琉華、武士大将提供日语配音；纱代默认日语，可在 MCT 切换中文。",
+          "en": "Chinese voices for Shen Changfeng, Ye Qingshuang, Yin Ling and Fleet Admirals; Japanese voices for the Miko, Tachibana Naotora, Ibuki, Ryuka and the Samurai Taisho; Sayo defaults to Japanese and can switch to Chinese in MCT."
         }
       },
       {

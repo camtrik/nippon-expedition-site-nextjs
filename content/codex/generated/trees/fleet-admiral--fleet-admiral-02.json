@@ -1,0 +1,957 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 按 content/codex/chars 里的 tree.branches 从 data/vanilla/skills 生成。",
+  "subject": "admiral-02",
+  "branches": [
+    {
+      "indent": 1,
+      "nodes": [
+        {
+          "key": "cth_npex_skill_admiral_unique_0",
+          "name": {
+            "zh": "水师枪术",
+            "en": "Naval Spearmanship"
+          },
+          "desc": {
+            "zh": "一寸长，一寸强。长枪如此，炮亦如此。",
+            "en": "An inch longer, an inch stronger. It is true of the spear, and it is true of the gun."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『舷侧齐射』",
+                  "en": "Ability: \"Broadside\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_unique_0.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 9 解锁",
+            "en": "Unlocks at rank 9"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_unique_2",
+          "name": {
+            "zh": "铳炮教习",
+            "en": "Gunnery Drill"
+          },
+          "desc": {
+            "zh": "炮令统帅下的士兵往往动作娴熟且精准。",
+            "en": "Under the gunnery admiral's command, every movement is practised and precise."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "远程威力：远程部队+10%（领主军队）",
+                  "en": "Missile strength: +10% for missile units (Lord's army)"
+                },
+                {
+                  "zh": "装弹时间降低：远程部队+10%（领主军队）",
+                  "en": "Reload time reduction: +10% for missile units (Lord's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_unique_2.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：水师枪术",
+            "en": "Requires Naval Spearmanship"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_unique_gunnery_supply",
+          "name": {
+            "zh": "弹药整备",
+            "en": "Ammunition Reserves"
+          },
+          "desc": {
+            "zh": "底舱火药铅弹储备充沛，战阵前线随时补给。",
+            "en": "Powder and shot fill the holds, ready to replenish the firing line."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『补弹！』",
+                  "en": "Ability \"Restock!\""
+                },
+                {
+                  "zh": "弹药容量：鹤铳手、南皋霹雳手、铁炮足轻与巨炮等指定部队+15%（领主军队）",
+                  "en": "Ammunition: +15% for eligible units such as Crane Gunners, Nan-Gau Grenadiers, Matchlock Ashigaru and Grand Cannons (Lord's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_unique_gunnery_supply.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：水师枪术",
+            "en": "Requires Naval Spearmanship"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_unique_3",
+          "name": {
+            "zh": "引航之术",
+            "en": "The Pilot's Art"
+          },
+          "desc": {
+            "zh": "暗礁和季风杀的船比敌人多。而优秀的领航者会把他们当航标。",
+            "en": "Reefs and monsoons sink more ships than any enemy ever does. A good pilot uses them as seamarks."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "战略地图移动距离：+10%（领主军队）",
+                  "en": "Campaign movement range: +10% (Lord's army)"
+                },
+                {
+                  "zh": "部队损耗：深海与暗礁部队损耗-50%（领主军队）",
+                  "en": "Attrition: -50% casualties suffered from high seas and reef attrition (Lord's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_unique_3.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：水师枪术",
+            "en": "Requires Naval Spearmanship"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_unique_4",
+          "name": {
+            "zh": "市舶之利",
+            "en": "Profits of the Sea Trade"
+          },
+          "desc": {
+            "zh": "提督的印能签调令，也能签提货单。",
+            "en": "An admiral's seal signs marching orders. It signs bills of lading just as well."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "战后掳掠收入：+15%",
+                  "en": "Income from post-battle loot: +15%"
+                },
+                {
+                  "zh": "港口收入产值：+10%（派系范围）",
+                  "en": "Income from Ports: +10% (factionwide)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_unique_4.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：水师枪术",
+            "en": "Requires Naval Spearmanship"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_unique_5",
+          "name": {
+            "zh": "远洋雄师",
+            "en": "Oceanic Armada"
+          },
+          "desc": {
+            "zh": "凡碧帆所向，皆为王土。凡舟师所至，皆为内海。",
+            "en": "Wherever the jade sails turn is the Emperor's land. Wherever the armada reaches is an inland sea."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "打赢战斗后，恢复10%战役地图移动距离",
+                  "en": "Replenishes 10% campaign movement range after winning a battle"
+                },
+                {
+                  "zh": "维持费：-10%（领主军队）",
+                  "en": "Upkeep: -10% (Lord's army)"
+                },
+                {
+                  "zh": "新募部队等级：所有部队+2（领主军队）",
+                  "en": "Recruit rank: +2 for all units (Lord's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_unique_5.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：铳炮教习、引航之术、市舶之利、弹药整备",
+            "en": "Requires Gunnery Drill, The Pilot's Art, Profits of the Sea Trade, Ammunition Reserves"
+          },
+          "hub": {
+            "zh": "需 4/4",
+            "en": "4 of 4"
+          }
+        },
+        {
+          "key": "cth_npex_skill_admiral_artofwar_paoling",
+          "name": {
+            "zh": "兵法韬略",
+            "en": "The Art of War"
+          },
+          "desc": {
+            "zh": "兵者，诡道也。乘潮夜进，偃旗息鼓，敌未成列而炮已齐鸣。",
+            "en": "All warfare is deception. Advance on the tide with colours struck and oars muffled, and let the broadsides speak before the enemy can form."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "解锁属性：先锋部署（领主军队）",
+                  "en": "Attribute: Vanguard Deployment (Lord's army)"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_artofwar_paoling.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 21 解锁 · 前置：远洋雄师",
+            "en": "Unlocks at rank 21 · Requires Oceanic Armada"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_longxiang",
+          "name": {
+            "zh": "龙骧舟师",
+            "en": "Longxiang Sky-Flagship"
+          },
+          "desc": {
+            "zh": "水师提督可召唤座舰「龙骧舟师」加入战斗。这艘蓝金旗舰以船首重炮与双舷炮列压制敌阵，引领舟师穿过云海。",
+            "en": "The Admiral can summon the flagship Longxiang Sky-Flagship to join the battle. This blue-and-gold warship leads the armada through the clouds with bow guns and heavy broadsides."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "技能：『龙骧舟师』",
+                  "en": "Ability: \"Longxiang Sky-Flagship\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_longxiang.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 30 解锁 · 前置：兵法韬略",
+            "en": "Unlocks at rank 30 · Requires The Art of War"
+          },
+          "hub": null
+        }
+      ]
+    },
+    {
+      "indent": 3,
+      "nodes": [
+        {
+          "key": "wh2_dlc11_skill_all_magic_deep_02_tidecall_lord",
+          "name": {
+            "zh": "海潮之唤",
+            "en": "Tidecall"
+          },
+          "desc": {
+            "zh": "潮水会减慢敌人的前进速度",
+            "en": "The tidal currents shall slow the foe's advance."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术：『海潮之唤』",
+                  "en": "Spell: \"Tidecall\""
+                },
+                {
+                  "zh": "增幅法术：『高级海潮之唤』",
+                  "en": "Overcast spell: \"Tidecall Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『海潮之唤』-30%",
+                  "en": "Cooldown: -30% to \"Tidecall\""
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "增幅法术：『高级海潮之唤』",
+                  "en": "Overcast spell: \"Tidecall Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『海潮之唤』-50%",
+                  "en": "Cooldown: -50% to \"Tidecall\""
+                },
+                {
+                  "zh": "魔法之风耗费：『海潮之唤』-1",
+                  "en": "Winds of Magic cost: -1 for \"Tidecall\""
+                },
+                {
+                  "zh": "魔法之风耗费：『高级海潮之唤』-2",
+                  "en": "Winds of Magic cost: -2 for \"Tidecall Upgraded\""
+                },
+                {
+                  "zh": "法术失误基础概率：『高级海潮之唤』-15%",
+                  "en": "Miscast base chance: -15% for \"Tidecall Upgraded\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_dlc11_skill_all_magic_deep_02_tidecall_lord.png",
+          "reuse": true,
+          "unlock": null,
+          "hub": null
+        },
+        {
+          "key": "wh3_main_skill_cth_magic_yin_05_power_of_yin",
+          "name": {
+            "zh": "阴之力",
+            "en": "Power of Yin"
+          },
+          "desc": {
+            "zh": "当施放法术时，阴系法术的毁灭性魔力可以降低敌人的护甲强度",
+            "en": "The crushing power of the Lore of Yin reduces enemy armour strength whenever a spell is cast."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "被动技能：『阴之力』",
+                  "en": "Passive ability: \"Power of Yin\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_cth_magic_yin_05_power_of_yin.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：海潮之唤",
+            "en": "Requires Tidecall"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh3_main_skill_cth_magic_yin_03_blossom_wind_lord",
+          "name": {
+            "zh": "和风诀",
+            "en": "Blossom Wind"
+          },
+          "desc": {
+            "zh": "落英缤纷，拂过战场，以超自然之怒切割敌人，令其失明",
+            "en": "A wind of leaves and blossoms rolls across the battlefield, cutting into the enemy with supernatural power and blinding them with its fury."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术：『和风诀』",
+                  "en": "Spell: \"Blossom Wind\""
+                },
+                {
+                  "zh": "增幅法术：『高级和风诀』",
+                  "en": "Overcast spell: \"Blossom Wind Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『和风诀』-30%",
+                  "en": "Cooldown: -30% to \"Blossom Wind\""
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "增幅法术：『高级和风诀』",
+                  "en": "Overcast spell: \"Blossom Wind Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『和风诀』-50%",
+                  "en": "Cooldown: -50% to \"Blossom Wind\""
+                },
+                {
+                  "zh": "魔法之风耗费：『和风诀』-2",
+                  "en": "Winds of Magic cost: -2 for \"Blossom Wind\""
+                },
+                {
+                  "zh": "魔法之风耗费：『高级和风诀』-3",
+                  "en": "Winds of Magic cost: -3 for \"Blossom Wind Upgraded\""
+                },
+                {
+                  "zh": "法术失误基础概率：『高级和风诀』-15%",
+                  "en": "Miscast base chance: -15% for \"Blossom Wind Upgraded\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_cth_magic_yin_03_blossom_wind_lord.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：海潮之唤",
+            "en": "Requires Tidecall"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh3_main_skill_cth_magic_yin_04_missile_mirror_lord",
+          "name": {
+            "zh": "退箭诀",
+            "en": "Missile Mirror"
+          },
+          "desc": {
+            "zh": "莫测的黑暗与呼啸的狂风凌空阻碍敌人的箭矢，并将其偏转回它们的主人之处",
+            "en": "A magical of shifting darkness and howling wind snatches the enemy’s missiles from the air, even as they are fired, and hurls them back at their owners."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术：『退箭诀』",
+                  "en": "Spell: \"Missile Mirror\""
+                },
+                {
+                  "zh": "增幅法术：『高级退箭诀』",
+                  "en": "Overcast spell: \"Missile Mirror Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『退箭诀』-30%",
+                  "en": "Cooldown: -30% to \"Missile Mirror\""
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "增幅法术：『高级退箭诀』",
+                  "en": "Overcast spell: \"Missile Mirror Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『退箭诀』-50%",
+                  "en": "Cooldown: -50% to \"Missile Mirror\""
+                },
+                {
+                  "zh": "魔法之风耗费：『退箭诀』-2",
+                  "en": "Winds of Magic cost: -2 for \"Missile Mirror\""
+                },
+                {
+                  "zh": "魔法之风耗费：『高级退箭诀』-3",
+                  "en": "Winds of Magic cost: -3 for \"Missile Mirror Upgraded\""
+                },
+                {
+                  "zh": "法术失误基础概率：『高级退箭诀』-15%",
+                  "en": "Miscast base chance: -15% for \"Missile Mirror Upgraded\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_cth_magic_yin_04_missile_mirror_lord.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：海潮之唤",
+            "en": "Requires Tidecall"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_paoling_cloak_of_jet",
+          "name": {
+            "zh": "墨衣诀",
+            "en": "Cloak of Jet"
+          },
+          "desc": {
+            "zh": "阴暗的阴之力屏障能够驱散敌人的魔法，以午夜的怀抱屏护其内的部队，使其免受精气之风的伤害",
+            "en": "This shadowy barrier of dark Yin energy turns aside enemy sorceries, protecting those within its midnight embrace from the elemental winds."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术：『墨衣诀』",
+                  "en": "Spell: \"Cloak of Jet\""
+                },
+                {
+                  "zh": "增幅法术：『高级墨衣诀』",
+                  "en": "Overcast spell: \"Cloak of Jet Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『墨衣诀』-30%",
+                  "en": "Cooldown: -30% to \"Cloak of Jet\""
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "增幅法术：『高级墨衣诀』",
+                  "en": "Overcast spell: \"Cloak of Jet Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『墨衣诀』-50%",
+                  "en": "Cooldown: -50% to \"Cloak of Jet\""
+                },
+                {
+                  "zh": "魔法之风耗费：『墨衣诀』-1",
+                  "en": "Winds of Magic cost: -1 for \"Cloak of Jet\""
+                },
+                {
+                  "zh": "魔法之风耗费：『高级墨衣诀』-2",
+                  "en": "Winds of Magic cost: -2 for \"Cloak of Jet Upgraded\""
+                },
+                {
+                  "zh": "法术失误基础概率：『高级墨衣诀』-15%",
+                  "en": "Miscast base chance: -15% for \"Cloak of Jet Upgraded\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_paoling_cloak_of_jet.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "前置：海潮之唤",
+            "en": "Requires Tidecall"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_magic_all_06_evasion",
+          "name": {
+            "zh": "闪避",
+            "en": "Evasion"
+          },
+          "desc": {
+            "zh": "拥有这一技能的人能在战斗中轻松闪避掉敌人的攻击或摆脱缠斗，当然，前提是他们觉得战术上有必要这么做",
+            "en": "Those with such skills can evade enemy attacks with ease and break from combat, should they feel that it is tactically important to do so."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "被动技能：『闪避』",
+                  "en": "Passive ability: \"Evasion\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_magic_all_06_evasion.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：阴之力、和风诀、退箭诀、墨衣诀",
+            "en": "Requires Power of Yin, Blossom Wind, Missile Mirror, Cloak of Jet"
+          },
+          "hub": {
+            "zh": "需 4/4",
+            "en": "4 of 4"
+          }
+        },
+        {
+          "key": "wh2_dlc11_skill_all_magic_deep_10_ghost_ship_lord",
+          "name": {
+            "zh": "瓦格赫斯特的复仇",
+            "en": "Vangheist’s Revenge"
+          },
+          "desc": {
+            "zh": "这艘鬼气森森的船上，竟是空无一人",
+            "en": "No one sails this ship of fools."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术：『瓦格赫斯特的复仇』",
+                  "en": "Spell: \"Vangheist's Revenge\""
+                },
+                {
+                  "zh": "增幅法术：『高级瓦格赫斯特的复仇』",
+                  "en": "Overcast spell: \"Vangheist's Revenge Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『瓦格赫斯特的复仇』-30%",
+                  "en": "Cooldown: -30% to \"Vangheist's Revenge\""
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "增幅法术：『高级瓦格赫斯特的复仇』",
+                  "en": "Overcast spell: \"Vangheist's Revenge Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『瓦格赫斯特的复仇』-50%",
+                  "en": "Cooldown: -50% to \"Vangheist's Revenge\""
+                },
+                {
+                  "zh": "魔法之风耗费：『瓦格赫斯特的复仇』-3",
+                  "en": "Winds of Magic cost: -3 for \"Vangheist's Revenge\""
+                },
+                {
+                  "zh": "魔法之风耗费：『高级瓦格赫斯特的复仇』-3",
+                  "en": "Winds of Magic cost: -3 for \"Vangheist's Revenge Upgraded\""
+                },
+                {
+                  "zh": "法术失误基础概率：『高级瓦格赫斯特的复仇』-15%",
+                  "en": "Miscast base chance: -15% for \"Vangheist's Revenge Upgraded\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh2_dlc11_skill_all_magic_deep_10_ghost_ship_lord.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：闪避",
+            "en": "Requires Evasion"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh3_main_skill_cth_magic_yin_08_ancestral_warriors_lord",
+          "name": {
+            "zh": "先魂诀",
+            "en": "Ancestral Warriors"
+          },
+          "desc": {
+            "zh": "战士们的先祖应召由地下世界而出，猛攻向敌，直至再次于世间消逝",
+            "en": "The warriors' ancestors are summoned from the underworld, rising up to strike at the enemy with a furious assault before vanishing into the earth once more."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术：『先魂诀』",
+                  "en": "Spell: \"Ancestral Warriors\""
+                },
+                {
+                  "zh": "增幅法术：『高级先魂诀』",
+                  "en": "Overcast spell: \"Ancestral Warriors Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『先魂诀』-30%",
+                  "en": "Cooldown: -30% to \"Ancestral Warriors\""
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "增幅法术：『高级先魂诀』",
+                  "en": "Overcast spell: \"Ancestral Warriors Upgraded\""
+                },
+                {
+                  "zh": "冷却速率：『先魂诀』-50%",
+                  "en": "Cooldown: -50% to \"Ancestral Warriors\""
+                },
+                {
+                  "zh": "魔法之风耗费：『先魂诀』-2",
+                  "en": "Winds of Magic cost: -2 for \"Ancestral Warriors\""
+                },
+                {
+                  "zh": "魔法之风耗费：『高级先魂诀』-3",
+                  "en": "Winds of Magic cost: -3 for \"Ancestral Warriors Upgraded\""
+                },
+                {
+                  "zh": "法术失误基础概率：『高级先魂诀』-15%",
+                  "en": "Miscast base chance: -15% for \"Ancestral Warriors Upgraded\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh3_main_skill_cth_magic_yin_08_ancestral_warriors_lord.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：闪避",
+            "en": "Requires Evasion"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_magic_all_07_earthing",
+          "name": {
+            "zh": "缚风大地",
+            "en": "Earthing"
+          },
+          "desc": {
+            "zh": "将法杖或是某种奥术导体插入大地之后，有经验的施法者便会有效地束缚魔法之风，从而大大降低施法事故的触发概率",
+            "en": "By stabbing a staff or some arcane conduit into the ground, an accomplished magic-user can earth or tether the Winds and hopefully reduce a chance of miscasting."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "法术失误基础概率：-15%",
+                  "en": "Miscast base chance: -15%"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_magic_all_07_earthing.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：闪避",
+            "en": "Requires Evasion"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_magic_all_08_power_drain",
+          "name": {
+            "zh": "魔力储备",
+            "en": "Magical Reserves"
+          },
+          "desc": {
+            "zh": "一些魔法使用者有能力储存魔法之风以备日后使用，从而强化他们的施法能力",
+            "en": "A few magic-users have the ability to store the Winds of Magic for later use, increasing their spellcasting power when it really counts."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "魔法之风法力储量：+5",
+                  "en": "Winds of Magic power reserve capacity: +5"
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_magic_all_08_power_drain.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：闪避",
+            "en": "Requires Evasion"
+          },
+          "hub": null
+        },
+        {
+          "key": "wh_main_skill_all_magic_all_11_arcane_conduit",
+          "name": {
+            "zh": "奥术导体",
+            "en": "Arcane Conduit"
+          },
+          "desc": {
+            "zh": "要引导魔法之风必须要有强大的心灵。那些拥有这种天赋的人便成为了奥术导体，将魔法的风暴导向他们的敌人",
+            "en": "A strong mind is needed to channel the Winds of Magic. Those that have such a gift become arcane conduits – funnelling the magical tempests to their cause."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "被动技能：『奥术导体』",
+                  "en": "Passive ability: \"Arcane Conduit\""
+                }
+              ]
+            }
+          ],
+          "icon": "wh_main_skill_all_magic_all_11_arcane_conduit.png",
+          "reuse": true,
+          "unlock": {
+            "zh": "前置：瓦格赫斯特的复仇、先魂诀、缚风大地、魔力储备",
+            "en": "Requires Vangheist’s Revenge, Ancestral Warriors, Earthing, Magical Reserves"
+          },
+          "hub": {
+            "zh": "需 4/4",
+            "en": "4 of 4"
+          }
+        }
+      ]
+    },
+    {
+      "indent": 5,
+      "nodes": [
+        {
+          "key": "cth_npex_skill_admiral_ship_renown",
+          "name": {
+            "zh": "提督威名",
+            "en": "Admiral's Renown"
+          },
+          "desc": {
+            "zh": "水手挑船不看船，看站在船头的人是谁。",
+            "en": "A sailor picking a berth does not look at the ship. He looks at who is standing on her bow."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "龙舰舰员发展：+1",
+                  "en": "Dragonship crew growth: +1"
+                }
+              ]
+            },
+            {
+              "level": 2,
+              "lines": [
+                {
+                  "zh": "龙舰舰员发展：+2",
+                  "en": "Dragonship crew growth: +2"
+                }
+              ]
+            },
+            {
+              "level": 3,
+              "lines": [
+                {
+                  "zh": "龙舰舰员发展：+3",
+                  "en": "Dragonship crew growth: +3"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_ship_renown.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 9 解锁 · 前置：赶路人",
+            "en": "Unlocks at rank 9 · Requires Route Marcher"
+          },
+          "hub": null
+        }
+      ]
+    },
+    {
+      "indent": 0,
+      "nodes": [
+        {
+          "key": "cth_npex_skill_admiral_mount_warhorse_02",
+          "name": {
+            "zh": "战马",
+            "en": "Warhorse"
+          },
+          "desc": {
+            "zh": "久经阵战的震旦战马，闻鼓不惊。",
+            "en": "A battle-seasoned Cathayan warhorse, unshaken by the drums of war."
+          },
+          "levels": [],
+          "icon": "cth_npex_skill_admiral_mount_warhorse_02.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 5 解锁",
+            "en": "Unlocks at rank 5"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_mount_jade_longma_02",
+          "name": {
+            "zh": "玉龙马",
+            "en": "Jade Longma"
+          },
+          "desc": {
+            "zh": "朝廷配给提督的官坐骑，随印一同发下。",
+            "en": "The court's own mount, issued to an admiral along with their seal."
+          },
+          "levels": [],
+          "icon": "cth_npex_skill_admiral_mount_jade_longma_02.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 11 解锁",
+            "en": "Unlocks at rank 11"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_admiral_mount_sea_longma_02",
+          "name": {
+            "zh": "海龙马",
+            "en": "Sea Longma"
+          },
+          "desc": {
+            "zh": "台风退去后立在礁石上的那一群。没有谁把它们发给舰队，是舰队自己收拢的。",
+            "en": "The herd that stood upon the reefs once the typhoon had passed. No one issued them to the fleet; the fleet gathered them in itself."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "被动技能：『踏浪惊涛』",
+                  "en": "Passive ability: \"Wake of Breaking Waves\""
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_admiral_mount_sea_longma_02.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 18 解锁",
+            "en": "Unlocks at rank 18"
+          },
+          "hub": null
+        },
+        {
+          "key": "cth_npex_skill_dump",
+          "name": {
+            "zh": "登峰造极",
+            "en": "Beyond the Summit"
+          },
+          "desc": {
+            "zh": "武艺已臻极境，再多的历练也只能化入筋骨。专为存放多余的技能点而设。",
+            "en": "Their art has reached its peak; any further training can only harden the body. A sink for surplus skill points."
+          },
+          "levels": [
+            {
+              "level": 1,
+              "lines": [
+                {
+                  "zh": "生命值：+1%",
+                  "en": "Hit points: +1%"
+                }
+              ]
+            },
+            {
+              "level": 100,
+              "lines": [
+                {
+                  "zh": "生命值：+100%",
+                  "en": "Hit points: +100%"
+                }
+              ]
+            }
+          ],
+          "icon": "cth_npex_skill_dump.png",
+          "reuse": false,
+          "unlock": {
+            "zh": "角色等级 36 解锁",
+            "en": "Unlocks at rank 36"
+          },
+          "hub": null
+        }
+      ]
+    }
+  ]
+}

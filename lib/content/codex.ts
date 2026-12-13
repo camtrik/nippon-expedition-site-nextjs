@@ -57,7 +57,12 @@ export type Unit = CodexUnitData & LocText & {
   cost: { recruit: number; upkeep: number }
   statRows: StatRow[]
 }
-export type Char = CodexCharData & LocText & { gen?: GenTreeData; gameTraits?: GenTraitsData }
+export type Char = CodexCharData & LocText & {
+  gen?: GenTreeData
+  variantTrees?: Record<string, GenTreeData>
+  variantTexts?: Record<string, { desc: LocText['desc']; story: LocText['story'] }>
+  gameTraits?: GenTraitsData
+}
 
 // ---- 兵种数值：手写的标签 + DB 的数 --------------------------------------------
 
@@ -233,11 +238,32 @@ export const allChars: Char[] = [...charFiles.values()]
     if (!text) throw new Error(`content/codex/generated/chars/${c.slug}.json 不存在——跑一次 pnpm export:codex`)
     const gen = genTrees.get(c.slug)
     if (c.tree && !gen) throw new Error(`content/codex/generated/trees/${c.slug}.json 不存在——跑一次 pnpm export:codex`)
+    const variantTrees: Record<string, GenTreeData> = {}
+    const variantTexts: NonNullable<Char['variantTexts']> = {}
+    for (const look of c.looks) {
+      if (look.variant?.unit) {
+        const vt = genChars.get(`${c.slug}--${look.key}`)
+        if (!vt) throw new Error(`content/codex/generated/chars/${c.slug}--${look.key}.json 不存在——跑一次 pnpm export:codex`)
+        variantTexts[look.key] = { desc: vt.desc, story: vt.story ?? undefined }
+      }
+      if (!look.variant?.tree) continue
+      const vg = genTrees.get(`${c.slug}--${look.key}`)
+      if (!vg) throw new Error(`content/codex/generated/trees/${c.slug}--${look.key}.json 不存在——跑一次 pnpm export:codex`)
+      variantTrees[look.key] = vg
+    }
     const gameTraits = genTraits.get(c.slug)
     if ((c.tree || c.traitsFrom) && !gameTraits) {
       throw new Error(`content/codex/generated/traits/${c.slug}.json 不存在——跑一次 pnpm export:codex`)
     }
-    return { ...c, desc: text.desc, story: text.story ?? undefined, gen, gameTraits }
+    return {
+      ...c,
+      desc: text.desc,
+      story: text.story ?? undefined,
+      gen,
+      variantTrees: Object.keys(variantTrees).length ? variantTrees : undefined,
+      variantTexts,
+      gameTraits,
+    }
   })
 
 export const charBySlug = (slug: string) => allChars.find((c) => c.slug === slug)

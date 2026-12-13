@@ -687,10 +687,25 @@
   display: none;
 }
 
-#look-0:checked ~ .looks__stage .looks__full--0,
-#look-1:checked ~ .looks__stage .looks__full--1,
-#look-2:checked ~ .looks__stage .looks__full--2,
-#look-3:checked ~ .looks__stage .looks__full--3 {
+#look-0:checked ~ .detail__top .looks__full--0,
+#look-1:checked ~ .detail__top .looks__full--1,
+#look-2:checked ~ .detail__top .looks__full--2,
+#look-3:checked ~ .detail__top .looks__full--3 {
+  display: block;
+}
+
+.look-panel {
+  display: none;
+}
+
+#look-0:checked ~ .look-panel--0,
+#look-1:checked ~ .look-panel--1,
+#look-2:checked ~ .look-panel--2,
+#look-3:checked ~ .look-panel--3,
+#look-0:checked ~ * .look-panel--0,
+#look-1:checked ~ * .look-panel--1,
+#look-2:checked ~ * .look-panel--2,
+#look-3:checked ~ * .look-panel--3 {
   display: block;
 }
 
@@ -725,20 +740,20 @@
   opacity: 0.85;
 }
 
-#look-0:checked ~ .looks__thumbs .looks__thumb--0,
-#look-1:checked ~ .looks__thumbs .looks__thumb--1,
-#look-2:checked ~ .looks__thumbs .looks__thumb--2,
-#look-3:checked ~ .looks__thumbs .looks__thumb--3 {
+#look-0:checked ~ .detail__top .looks__thumb--0,
+#look-1:checked ~ .detail__top .looks__thumb--1,
+#look-2:checked ~ .detail__top .looks__thumb--2,
+#look-3:checked ~ .detail__top .looks__thumb--3 {
   opacity: 1;
   color: var(--clay);
   font-weight: 700;
 }
 
 /* radio 本身看不见，键盘焦点画在对应的缩略图上 */
-#look-0:focus-visible ~ .looks__thumbs .looks__thumb--0,
-#look-1:focus-visible ~ .looks__thumbs .looks__thumb--1,
-#look-2:focus-visible ~ .looks__thumbs .looks__thumb--2,
-#look-3:focus-visible ~ .looks__thumbs .looks__thumb--3 {
+#look-0:focus-visible ~ .detail__top .looks__thumb--0,
+#look-1:focus-visible ~ .detail__top .looks__thumb--1,
+#look-2:focus-visible ~ .detail__top .looks__thumb--2,
+#look-3:focus-visible ~ .detail__top .looks__thumb--3 {
   outline: 2px solid var(--clay);
   outline-offset: 3px;
 }

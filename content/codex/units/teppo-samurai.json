@@ -15,8 +15,8 @@
     {
       "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
-        "zh": "武者屋形（1 级）／侍大将屋形（2 级）／侍所（1 级）／旗本番（2 级）／鉄守锻冶场（地标）；另可经立花直虎的同伴面板以名望征召",
-        "en": "Warrior's Manor (tier 1) / Samurai Taisho's Manor (2) / Samurai Hall (1) / Hatamoto Guard (2) / Tetsu Fortress Forge (landmark); also bought with Renown through Tachibana Naotora on the Expedition Companions panel"
+        "zh": "武者屋形（1 级）／侍大将屋形（2 级）／侍所（1 级）／旗本番（2 级）／镇海火炮（3 级）／陨铁重炮（4 级）／鉄守锻冶场（地标）；另可经立花直虎的同伴面板以名望征召",
+        "en": "Warrior's Manor (tier 1) / Samurai Taisho's Manor (2) / Samurai Hall (1) / Hatamoto Guard (2) / Sea-Quelling Cannons (3) / Meteoric Steel Heavy Cannons (4) / Tetsu Fortress Forge (landmark); also bought with Renown through Tachibana Naotora on the Expedition Companions panel"
       }
     },
     {
@@ -53,8 +53,7 @@
   ],
   "traits": [
     { "name": { "zh": "装备重甲", "en": "Armoured" }, "desc": { "zh": "护甲 70 达重甲阈值", "en": "Armour 70 counts as heavy armour" } },
-    { "name": { "zh": "破甲杀伤", "en": "Armour-Piercing" }, "desc": { "zh": "铅丸破甲 24 为主", "en": "The lead shot deals mostly armour-piercing damage (24)" } },
-    { "name": { "zh": "反步兵部队", "en": "Anti-Infantry" }, "desc": { "zh": "佩刀对步兵杀伤加成 14", "en": "The katana has a bonus vs infantry of 14" } }
+    { "name": { "zh": "破甲杀伤", "en": "Armour-Piercing" }, "desc": { "zh": "铅丸破甲 24 为主", "en": "The lead shot deals mostly armour-piercing damage (24)" } }
   ],
   "effects": {
     "cth_npex_unit_passive_bushido": {

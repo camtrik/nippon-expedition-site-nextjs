@@ -21,8 +21,8 @@
     {
       "k": { "zh": "招募来源", "en": "Recruited from" },
       "v": {
-        "zh": "提督议事厅（3 级）／舰队统帅厅（4 级）／玉海旗舰厅（5 级），玉海舰队游牧主城建筑链",
-        "en": "Admiral's Council Hall (tier 3) / Fleet Command Hall (4) / Jade Sea Flagship Hall (5), in the main horde building chain"
+        "zh": "镇海火炮（3 级）／陨铁重炮（4 级），旗舰舰炮建筑链",
+        "en": "Sea-Quelling Cannons (tier 3) / Meteoric Steel Heavy Cannons (4), in the flagship's Shipboard Cannons chain"
       }
     },
     { "k": { "zh": "解锁条件", "en": "Unlocked by" }, "v": { "zh": "建成上述任一建筑", "en": "Building any of the above" } },

@@ -15,7 +15,7 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 
-import { CodexChar, CodexUnit, type GenAbilityData, type GenNodeData } from '../lib/content/schema'
+import { CodexChar, CodexUnit, type CodexCharData, type GenAbilityData, type GenNodeData } from '../lib/content/schema'
 
 const ROOT = join(__dirname, '..')
 const VANILLA = join(ROOT, 'data/vanilla')
@@ -169,6 +169,12 @@ for (const f of readdirSync(join(ROOT, 'content/codex/chars')).sort()) {
     ...locText(c.unit, `content/codex/chars/${f}`),
   }
   outputs.set(`content/codex/generated/chars/${c.slug}.json`, JSON.stringify(gen, null, 2) + '\n')
+  for (const look of c.looks) {
+    const unit = look.variant?.unit
+    if (!unit) continue
+    const variant = { _comment: gen._comment, unit, ...locText(unit, `content/codex/chars/${f}`) }
+    outputs.set(`content/codex/generated/chars/${c.slug}--${look.key}.json`, JSON.stringify(variant, null, 2) + '\n')
+  }
 }
 
 // ---- 技能树 --------------------------------------------------------------------
@@ -215,17 +221,15 @@ const skillNodes = (subject: string): Node[] => {
 /** 游戏技能树里放特性的那一行：character_skill_nodes.indent = 6，visible_in_ui = false */
 const TRAIT_INDENT = 6
 
-for (const f of readdirSync(join(ROOT, 'content/codex/chars')).sort()) {
-  const c = CodexChar.parse(readJson(join(ROOT, 'content/codex/chars', f)))
-  if (!c.tree) continue
-  const nodes = skillNodes(c.tree.subject)
+function buildTree(tree: NonNullable<CodexCharData['tree']>) {
+  const nodes = skillNodes(tree.subject)
   const byNode = new Map(nodes.map((n) => [n.node, n]))
   const skillName = (nodeKey: string) => {
     const n = byNode.get(nodeKey)
     return n?.skill ? nameOf(n.skill) : { zh: nodeKey, en: nodeKey }
   }
 
-  const branches = c.tree.branches.map((b) => {
+  const branches = tree.branches.map((b) => {
     const row = nodes
       .filter((n) => n.visible_in_ui && n.indent === b.indent && n.skill)
       .filter((n) => b.only !== 'npex' || assets[n.skill!]?.source === 'npex')
@@ -246,7 +250,7 @@ for (const f of readdirSync(join(ROOT, 'content/codex/chars')).sort()) {
         }
 
         return genNode(
-          c.tree!.subject,
+          tree.subject,
           skill,
           bits.length ? { zh: bits.map((x) => x.zh).join(' · '), en: bits.map((x) => x.en).join(' · ') } : null,
           parents.length > 1 ? { zh: `需 ${need}/${parents.length}`, en: `${need} of ${parents.length}` } : null,
@@ -255,12 +259,26 @@ for (const f of readdirSync(join(ROOT, 'content/codex/chars')).sort()) {
     }
   })
 
-  const gen = {
+  return {
     _comment: '生成物，别手改。scripts/export-codex.ts 按 content/codex/chars 里的 tree.branches 从 data/vanilla/skills 生成。',
-    subject: c.tree.subject,
+    subject: tree.subject,
     branches,
   }
-  outputs.set(`content/codex/generated/trees/${c.slug}.json`, JSON.stringify(gen, null, 2) + '\n')
+}
+
+for (const f of readdirSync(join(ROOT, 'content/codex/chars')).sort()) {
+  const c = CodexChar.parse(readJson(join(ROOT, 'content/codex/chars', f)))
+  if (c.tree) {
+    outputs.set(`content/codex/generated/trees/${c.slug}.json`, JSON.stringify(buildTree(c.tree), null, 2) + '\n')
+  }
+  for (const look of c.looks) {
+    if (look.variant?.tree) {
+      outputs.set(
+        `content/codex/generated/trees/${c.slug}--${look.key}.json`,
+        JSON.stringify(buildTree(look.variant.tree), null, 2) + '\n',
+      )
+    }
+  }
 }
 
 // ---- 特性 ----------------------------------------------------------------------

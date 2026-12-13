@@ -29,25 +29,37 @@
     }
   ],
   "stats": {
-    "forms": [{ "zh": "步行（唯一形态）", "en": "On foot (only form)" }],
-    "rows": [
-      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["65"] },
-      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["70"] },
-      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["55"] },
-      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["180／340"] },
-      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["55"] },
-      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4956"] },
-      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["80"] },
-      { "k": { "zh": "速度", "en": "Speed" }, "v": ["58"] }
+    "forms": [
+      { "zh": "步行", "en": "On foot" },
+      { "zh": "骑黑云", "en": "Kurokumo" }
     ],
-    "note": { "zh": "魔法攻击；物理抗性 20%。", "en": "Magical attacks; 20% physical resistance." }
+    "rows": [
+      { "k": { "zh": "护甲", "en": "Armour" }, "v": ["65", "80"] },
+      { "k": { "zh": "近战攻击", "en": "Melee attack" }, "v": ["70", "70"] },
+      { "k": { "zh": "近战防御", "en": "Melee defence" }, "v": ["55", "55"] },
+      { "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" }, "v": ["180／340", "180／340"] },
+      { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["55", "90"] },
+      { "k": { "zh": "生命值", "en": "Health" }, "v": ["4956", "5356"] },
+      { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["80", "80"] },
+      { "k": { "zh": "速度", "en": "Speed" }, "v": ["58", "95"] }
+    ],
+    "note": { "zh": "全形态魔法攻击；物理抗性 20%。", "en": "Magical attacks in both forms; 20% physical resistance." }
   },
   "weapons": [
     {
       "k": { "zh": "紫电 · 180／340 · 魔法攻击", "en": "Shiden · 180 / 340 · magical" },
       "v": {
-        "zh": "双刀共用一名、合计一件武器；对步兵 +20，对大型无加成。即专属装备「紫电」，召集即自带",
-        "en": "Two blades under one name, counted as a single weapon; +20 against infantry, no bonus against large. This is Shiden, her signature weapon, which she brings with her"
+        "zh": "双刀共用一名、合计一件武器；对步兵 +20，对大型无加成。即专属装备「紫电」，14 级自动获得",
+        "en": "Two blades under one name, counted as a single weapon; +20 against infantry, no bonus against large. This is Shiden, her signature weapon, gained automatically at rank 14"
+      }
+    }
+  ],
+  "mounts": [
+    {
+      "k": { "zh": "黑云（角色等级 8 自动获得）", "en": "Kurokumo (gained automatically at rank 8)" },
+      "v": {
+        "zh": "护甲 +15、生命值 +400、冲锋 55→90、速度 58→95；立花家最出众的战马，漆黑的毛色据说与当年雷神的坐骑如出一辙",
+        "en": "Armour +15, health +400, charge 55 → 90, speed 58 → 95. The finest warhorse of the Tachibana stables, whose jet-black coat is said to match the steed the Thunder God once rode"
       }
     }
   ],
@@ -78,11 +90,6 @@
     {
       "k": { "zh": "英武必杀", "en": "Heroic Killing Blow" },
       "v": { "zh": "近战中有几率对单体目标一击必杀（原版通用被动）", "en": "A chance to slay a single-entity target outright in melee (the standard vanilla passive)" },
-      "form": { "zh": "被动", "en": "Passive" }
-    },
-    {
-      "k": { "zh": "狂暴", "en": "Frenzy" },
-      "v": { "zh": "不计个人安危、狂热投入战斗（原版通用被动）", "en": "Hurls herself into the fight with no thought for her own safety (the standard vanilla passive)" },
       "form": { "zh": "被动", "en": "Passive" }
     }
   ],

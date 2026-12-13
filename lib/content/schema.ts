@@ -291,6 +291,44 @@ export const CodexUnit = obj({
 
 export const CHAR_RANKS = ['legendary-lord', 'legendary-hero', 'lord', 'hero'] as const
 
+const CharStats = obj({
+  forms: z.array(Bilingual).min(1),
+  rows: z.array(obj({ k: Bilingual, v: z.array(Cell) })),
+  note: Bilingual.optional(),
+}).refine((s) => s.rows.every((r) => r.v.length === s.forms.length), {
+  message: '数值表每一行的格数要和 forms 一样多',
+})
+
+const CharTree = obj({
+  /** data/vanilla/skills/<subject>.json */
+  subject: z.string(),
+  note: Bilingual.optional(),
+  branches: z.array(
+    obj({
+      /** 游戏技能树里的第几行（character_skill_nodes.indent） */
+      indent: z.number(),
+      /** 'npex'：这一行只列原创节点（原版战斗线里夹着一个专属节点的那种） */
+      only: z.literal('npex').optional(),
+      label: Bilingual,
+      sub: Bilingual.optional(),
+    }),
+  ),
+})
+
+const CharLookVariant = obj({
+  /** 这套外观自己的 land_units key：简介与长文按它取，不写就沿用人物的 */
+  unit: z.string().optional(),
+  rankLabel: Bilingual.optional(),
+  identity: z.array(KV).optional(),
+  stats: CharStats.optional(),
+  weapons: z.array(Row).optional(),
+  mounts: z.array(Row).optional(),
+  traits: z.array(Row).optional(),
+  abilities: z.array(Row).optional(),
+  attrs: z.array(Row).optional(),
+  tree: CharTree.optional(),
+})
+
 export const CodexChar = obj({
   slug: z.string(),
   rank: z.enum(CHAR_RANKS),
@@ -300,40 +338,18 @@ export const CodexChar = obj({
   /** 标题上方的药丸：位阶 · 定位 */
   rankLabel: Bilingual,
   /** 外观。key 对应 assets/chars/<key>.webp 与 assets/chars/full/<key>.webp；第一个是默认 */
-  looks: z.array(obj({ key: z.string(), label: Bilingual.optional() })).min(1),
+  looks: z.array(obj({ key: z.string(), label: Bilingual.optional(), variant: CharLookVariant.optional() })).min(1),
   /** land_units key（_0 那一个）。兵牌短文 / 图鉴长文由 export:codex 按它从 loc 生成 */
   unit: z.string(),
   identity: z.array(KV),
-  stats: obj({
-    forms: z.array(Bilingual).min(1),
-    rows: z.array(obj({ k: Bilingual, v: z.array(Cell) })),
-    note: Bilingual.optional(),
-  })
-    .refine((s) => s.rows.every((r) => r.v.length === s.forms.length), {
-      message: '数值表每一行的格数要和 forms 一样多',
-    })
-    .optional(),
+  stats: CharStats.optional(),
   weapons: z.array(Row).default([]),
   mounts: z.array(Row).default([]),
   traits: z.array(Row).default([]),
   abilities: z.array(Row).default([]),
   attrs: z.array(Row).default([]),
   /** 技能树。只列本 mod 原创的那几行；整行原版复用的不列 */
-  tree: obj({
-    /** data/vanilla/skills/<subject>.json */
-    subject: z.string(),
-    note: Bilingual.optional(),
-    branches: z.array(
-      obj({
-        /** 游戏技能树里的第几行（character_skill_nodes.indent） */
-        indent: z.number(),
-        /** 'npex'：这一行只列原创节点（原版战斗线里夹着一个专属节点的那种） */
-        only: z.literal('npex').optional(),
-        label: Bilingual,
-        sub: Bilingual.optional(),
-      }),
-    ),
-  }).optional(),
+  tree: CharTree.optional(),
   /** 游戏里的「特性」（开局特性 / 随机天性）从哪几套技能树取，默认就是 tree.subject。
       多套 = 招募面板上的几位候选各带一项（水师提督三席） */
   traitsFrom: z.array(z.string()).min(1).optional(),
@@ -416,6 +432,7 @@ export const GenTraits = z.strictObject({
 
 export type CodexUnitData = z.infer<typeof CodexUnit>
 export type CodexCharData = z.infer<typeof CodexChar>
+export type CharLookVariantData = z.infer<typeof CharLookVariant>
 export type GenUnitData = z.infer<typeof GenUnit>
 export type GenCharData = z.infer<typeof GenChar>
 export type GenTreeData = z.infer<typeof GenTree>

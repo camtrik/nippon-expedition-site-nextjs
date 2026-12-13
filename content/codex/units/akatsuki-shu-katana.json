@@ -9,11 +9,11 @@
     { "k": { "zh": "兵种类别", "en": "Class" }, "v": { "zh": "步兵 · 近战", "en": "Infantry · melee" } },
     {
       "k": { "zh": "武器配置", "en": "Equipment" },
-      "v": { "zh": "太刀（双手持握；破甲为主，带对步兵加成）", "en": "Katana, held two-handed (mostly armour-piercing, with a bonus vs infantry)" }
+      "v": { "zh": "太刀（双手持握；基础杀伤为主，带对步兵加成）", "en": "Katana, held two-handed (mostly base damage, with a bonus vs infantry)" }
     },
     {
       "k": { "zh": "护甲与盾牌", "en": "Armour and shield" },
-      "v": { "zh": "轻甲 40（行者布衣，配笼手与草摺）；无盾", "en": "Light armour 40 (a wanderer's cloth garb with gauntlets and tassets); no shield" }
+      "v": { "zh": "轻甲 30（行者布衣，配笼手与草摺）；无盾", "en": "Light armour 30 (a wanderer's cloth garb with gauntlets and tassets); no shield" }
     },
     { "k": { "zh": "训练等级", "en": "Training" }, "v": { "zh": "训练有素", "en": "Trained" } }
   ],
@@ -42,12 +42,12 @@
     }
   ],
   "stats": [
-    { "k": { "zh": "近战攻击", "en": "Melee attack" }, "stat": "melee_attack", "n": { "zh": "破晓之志生效时 47", "en": "47 with Will of the Dawnbreakers active" } },
+    { "k": { "zh": "近战攻击", "en": "Melee attack" }, "stat": "melee_attack", "n": { "zh": "破晓之志生效时 51", "en": "51 with Will of the Dawnbreakers active" } },
     { "k": { "zh": "近战防御", "en": "Melee defence" }, "stat": "melee_defence" },
     {
       "k": { "zh": "武器威力（基础／破甲）", "en": "Weapon strength (base / AP)" },
       "stat": "melee_damage",
-      "n": { "zh": "合计 {melee_total}，破甲为主；破晓之志生效时 ×1.05", "en": "{melee_total} in total, mostly armour-piercing; ×1.05 with Will of the Dawnbreakers active" }
+      "n": { "zh": "合计 {melee_total}，基础杀伤为主；破晓之志生效时 ×1.05", "en": "{melee_total} in total, mostly base damage; ×1.05 with Will of the Dawnbreakers active" }
     },
     { "k": { "zh": "对步兵加成", "en": "Bonus vs Infantry" }, "stat": "bonus_v_infantry" },
     { "k": { "zh": "近战攻击间隔", "en": "Melee attack interval" }, "stat": "melee_interval" },
@@ -67,8 +67,8 @@
     { "k": { "zh": "人数", "en": "Unit size" }, "stat": "num_men", "n": { "zh": "大规模下显示 60", "en": "60 at Large unit size" } }
   ],
   "traits": [
-    { "name": { "zh": "反步兵部队", "en": "Anti-Infantry" }, "desc": { "zh": "太刀对步兵加成 16", "en": "The katana has a bonus vs infantry of 16" } },
-    { "name": { "zh": "破甲杀伤", "en": "Armour-Piercing" }, "desc": { "zh": "太刀破甲 30 为主", "en": "The katana deals mostly armour-piercing damage (30)" } },
+    { "name": { "zh": "反步兵部队", "en": "Anti-Infantry" }, "desc": { "zh": "太刀对步兵加成 10", "en": "The katana has a bonus vs infantry of 10" } },
+    { "name": { "zh": "高基础杀伤", "en": "High Base Damage" }, "desc": { "zh": "太刀基础杀伤 41 为主，破甲 18", "en": "The katana deals mostly base damage (41), with 18 armour-piercing" } },
     { "name": { "zh": "先锋部署", "en": "Vanguard Deployment" }, "desc": { "zh": "可在部署区外部署", "en": "Can deploy outside the deployment zone" } }
   ],
   "effects": {

@@ -35,8 +35,8 @@
         "en": "Armour and shield"
       },
       "v": {
-        "zh": "板甲 100；无盾",
-        "en": "Plate armour 100; no shield"
+        "zh": "板甲 80；无盾",
+        "en": "Plate armour 80; no shield"
       }
     },
     {
@@ -179,8 +179,8 @@
         "en": "Armoured"
       },
       "desc": {
-        "zh": "护甲 100",
-        "en": "Armour 100"
+        "zh": "护甲 80",
+        "en": "Armour 80"
       }
     },
     {
@@ -199,8 +199,8 @@
         "en": "Armour-Piercing"
       },
       "desc": {
-        "zh": "关刀破甲 68 为主",
-        "en": "Mostly armour-piercing (68 AP damage)"
+        "zh": "关刀破甲 77 为主",
+        "en": "Mostly armour-piercing (77 AP damage)"
       }
     },
     {
@@ -209,8 +209,8 @@
         "en": "Anti-Large"
       },
       "desc": {
-        "zh": "对大型单位 +15",
-        "en": "+15 bonus vs. large"
+        "zh": "对大型单位 +23",
+        "en": "+23 bonus vs. large"
       }
     },
     {

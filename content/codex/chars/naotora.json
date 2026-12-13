@@ -60,8 +60,8 @@
     {
       "k": { "zh": "武士道", "en": "Bushido" },
       "v": {
-        "zh": "生命值降至 50% 或以下时激活，残血期间常驻：基础／破甲武器杀伤 +15%、近战攻击 +10，并获得「永不战败」",
-        "en": "Activates once her health falls to 50% or lower and lasts while she stays there: base and armour-piercing weapon damage +15%, melee attack +10, and Unbreakable"
+        "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5，并获得「永不战败」，持续 25 秒",
+        "en": "Triggers once per battle when her leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
       },
       "form": { "zh": "被动", "en": "Passive" }
     },

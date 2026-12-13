@@ -49,7 +49,7 @@
   ],
   "traits": [
     { "name": { "zh": "装备重甲", "en": "Armoured" }, "desc": { "zh": "护甲 100 达重甲阈值", "en": "Armour 100 counts as heavy armour" } },
-    { "name": { "zh": "破甲杀伤", "en": "Armour-Piercing" }, "desc": { "zh": "大太刀破甲 35 为主", "en": "The odachi deals mostly armour-piercing damage (35)" } },
+    { "name": { "zh": "破甲杀伤", "en": "Armour-Piercing" }, "desc": { "zh": "大太刀破甲 38 为主", "en": "The odachi deals mostly armour-piercing damage (38)" } },
     {
       "name": { "zh": "斩箭术", "en": "Deflect Shots" },
       "desc": {
@@ -60,8 +60,8 @@
   ],
   "effects": {
     "cth_npex_unit_passive_bushido": {
-      "zh": "生命值降至 50% 或以下时自动激活：基础／破甲武器杀伤 +15%、近战攻击 +10、永不败逃，持续 25 秒",
-      "en": "Triggers at 50% health or below: base and armour-piercing weapon damage +15%, melee attack +10 and Unbreakable, for 25 seconds"
+      "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+      "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
     },
     "cth_npex_unit_passive_blade_unison": {
       "zh": "生命值高于 25% 时常驻：近战攻击 +10、近战防御 +10，生命跌破 25% 自动失效",

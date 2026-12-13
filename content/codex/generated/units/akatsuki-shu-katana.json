@@ -118,19 +118,19 @@
     "recruit_cost": 950,
     "upkeep_cost": 238,
     "num_men": 80,
-    "melee_attack": 42,
-    "melee_defence": 36,
-    "charge_bonus": 32,
-    "leadership": 78,
-    "armour": 40,
+    "melee_attack": 46,
+    "melee_defence": 38,
+    "charge_bonus": 35,
+    "leadership": 75,
+    "armour": 30,
     "hp": 105,
     "bonus_hp": 97,
     "speed": 40,
     "melee_damage": [
-      16,
-      30
+      41,
+      18
     ],
     "melee_interval": 4,
-    "bonus_v_infantry": 16
+    "bonus_v_infantry": 10
   }
 }

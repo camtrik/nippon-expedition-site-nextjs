@@ -8,7 +8,7 @@
   "type": [
     { "k": { "zh": "兵种类别", "en": "Class" }, "v": { "zh": "步兵 · 近战", "en": "Infantry · melee" } },
     { "k": { "zh": "武器配置", "en": "Equipment" }, "v": { "zh": "双持水师战刀（对步兵 +6）", "en": "Dual naval sabres (+6 vs. infantry)" } },
-    { "k": { "zh": "护甲与盾牌", "en": "Armour and shield" }, "v": { "zh": "护甲 40（皮甲）；无盾", "en": "Armour 40 (leather); no shield" } },
+    { "k": { "zh": "护甲与盾牌", "en": "Armour and shield" }, "v": { "zh": "护甲 30（皮甲）；无盾", "en": "Armour 30 (leather); no shield" } },
     { "k": { "zh": "训练等级", "en": "Training" }, "v": { "zh": "训练有素", "en": "Trained" } }
   ],
   "recruit": [

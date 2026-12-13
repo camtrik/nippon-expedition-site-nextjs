@@ -35,8 +35,8 @@
         "en": "Armour and shield"
       },
       "v": {
-        "zh": "板甲 90；无盾",
-        "en": "Plate armour 90; no shield"
+        "zh": "板甲 110；无盾",
+        "en": "Plate armour 110; no shield"
       }
     },
     {
@@ -179,8 +179,8 @@
         "en": "Armoured"
       },
       "desc": {
-        "zh": "护甲 90",
-        "en": "Armour 90"
+        "zh": "护甲 110",
+        "en": "Armour 110"
       }
     },
     {

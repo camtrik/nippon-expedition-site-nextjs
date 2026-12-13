@@ -58,16 +58,16 @@
     "upkeep_cost": 200,
     "num_men": 32,
     "melee_attack": 30,
-    "melee_defence": 29,
-    "charge_bonus": 40,
+    "melee_defence": 24,
+    "charge_bonus": 28,
     "leadership": 75,
-    "armour": 120,
+    "armour": 110,
     "hp": 180,
     "bonus_hp": 172,
     "speed": 65,
     "melee_damage": [
-      15,
-      38
+      12,
+      34
     ],
     "melee_interval": 4.2
   }

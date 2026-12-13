@@ -85,22 +85,22 @@
     }
   ],
   "stats_from_db": {
-    "recruit_cost": 1650,
-    "upkeep_cost": 412,
+    "recruit_cost": 1600,
+    "upkeep_cost": 400,
     "num_men": 16,
     "melee_attack": 46,
     "melee_defence": 38,
-    "charge_bonus": 50,
+    "charge_bonus": 44,
     "leadership": 78,
-    "armour": 100,
+    "armour": 80,
     "hp": 528,
     "bonus_hp": 520,
     "speed": 80,
     "melee_damage": [
-      28,
-      68
+      33,
+      77
     ],
     "melee_interval": 4,
-    "bonus_v_large": 15
+    "bonus_v_large": 23
   }
 }

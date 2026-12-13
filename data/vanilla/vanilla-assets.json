@@ -79,7 +79,6 @@
       "has_icon": false,
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
-        "units/akatsuki-shu-katana.json",
         "units/hatamoto-raijin.json",
         "units/jinjing-riders.json",
         "units/kunikuzushi-oni.json",
@@ -14271,6 +14270,23 @@
         {
           "level": 1,
           "effect": "wh3_dlc26_effect_stance_availability_settle_enable",
+          "effect_source": "vanilla",
+          "scope": "character_to_force_own_unseen",
+          "value": 1.0,
+          "text": null,
+          "template": null,
+          "priority": 0,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/teleport.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "wh3_dlc26_effect_stance_availability_tunneling_enable",
           "effect_source": "vanilla",
           "scope": "character_to_force_own_unseen",
           "value": 1.0,

@@ -40,7 +40,7 @@
     {
       "k": { "zh": "远程武器威力（基础／破甲）", "en": "Missile strength (base / AP)" },
       "stat": "missile_damage",
-      "n": { "zh": "铅丸破甲为主；命中附加「破甲」减益", "en": "Mostly armour-piercing; hits inflict Sundered Armour" }
+      "n": { "zh": "铅丸破甲为主", "en": "Mostly armour-piercing" }
     },
     { "k": { "zh": "射程", "en": "Range" }, "stat": "range" },
     { "k": { "zh": "弹药", "en": "Ammunition" }, "stat": "ammo" },
@@ -58,8 +58,8 @@
   ],
   "effects": {
     "cth_npex_unit_passive_bushido": {
-      "zh": "生命值降至 50% 或以下时自动激活：基础／破甲武器杀伤 +15%、近战攻击 +10、永不败逃，持续 25 秒",
-      "en": "Triggers at 50% health or below: base and armour-piercing weapon damage +15%, melee attack +10 and Unbreakable, for 25 seconds"
+      "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+      "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
     },
     "cth_npex_passive_teppo_drill": {
       "zh": "常驻被动，静止（未移动）时启用：射击精度 +40、装填技能 +10",

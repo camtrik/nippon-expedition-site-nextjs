@@ -20,8 +20,10 @@ const processor = unified().use(remarkParse)
 
 /** 一条改动。子 mod 条目的日期挂在这里；本体条目没有日期，日期在整条 entry 上。 */
 export type Change = { date?: string; body: Inline; sub: Inline[] }
+/** `#### 标题` 加它下面的列表：默认收起，点标题展开（数值明细用）。 */
+export type Fold = { summary: string; items: Change[] }
 /** 本体条目里 `### 新增` 这样的一组。note 是小标题下、列表前的那段说明。 */
-export type Group = { head: string; note?: Inline; items: Change[] }
+export type Group = { head: string; note?: Inline; items: Change[]; fold?: Fold }
 
 export type MainBody = { lede?: Inline; groups: Group[] }
 export type SubmodBody = { lede?: Inline; changes: Change[] }
@@ -83,8 +85,16 @@ function parseMain(tree: Root): MainBody {
   const groups: Group[] = []
   for (const node of tree.children) {
     if (node.type === 'heading') {
-      if (node.depth !== 3) throw new Error(`本体条目里只允许 ### 小标题，出现了 h${node.depth}`)
-      groups.push({ head: segsFrom(node.children).segs.map((s) => s.text).join(''), items: [] })
+      const head = segsFrom(node.children).segs.map((s) => s.text).join('')
+      if (node.depth === 4) {
+        const owner = groups[groups.length - 1]
+        if (!owner) throw new Error(`「#### ${head}」前面缺一个 ### 小标题`)
+        if (owner.fold) throw new Error(`「${owner.head}」下出现了第二个 #### 折叠块，版式只排得下一个`)
+        owner.fold = { summary: head, items: [] }
+        continue
+      }
+      if (node.depth !== 3) throw new Error(`本体条目里只允许 ### 小标题和 #### 折叠块，出现了 h${node.depth}`)
+      groups.push({ head, items: [] })
       continue
     }
     const g = groups[groups.length - 1]
@@ -92,6 +102,7 @@ function parseMain(tree: Root): MainBody {
       const seg = segsFrom(node.children)
       // ### 之前的那段是整条的导语；之后的是这一组的说明
       if (!g) lede = seg
+      else if (g.fold) throw new Error(`「${g.fold.summary}」折叠块里只能放一个列表`)
       else if (g.note) throw new Error(`「${g.head}」下出现了第二段说明，版式只排得下一段`)
       else if (g.items.length) throw new Error(`「${g.head}」的列表后面还有一段文字，版式没有这个位置`)
       else g.note = seg
@@ -99,11 +110,13 @@ function parseMain(tree: Root): MainBody {
     }
     if (node.type === 'list') {
       if (!g) throw new Error('本体条目的正文以列表开头，缺一个 ### 小标题')
-      g.items.push(...node.children.map((c) => parseItem(c, true)))
+      ;(g.fold?.items ?? g.items).push(...node.children.map((c) => parseItem(c, true)))
       continue
     }
     throw new Error(`更新记录正文里出现了没处理的 ${node.type}`)
   }
+  const empty = groups.find((g) => g.fold && !g.fold.items.length)
+  if (empty) throw new Error(`「${empty.fold!.summary}」折叠块下面缺列表`)
   return { ...(lede && { lede }), groups }
 }
 

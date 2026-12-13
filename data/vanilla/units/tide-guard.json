@@ -95,7 +95,7 @@
     "upkeep_cost": 300,
     "num_men": 80,
     "melee_attack": 31,
-    "melee_defence": 38,
+    "melee_defence": 33,
     "charge_bonus": 10,
     "leadership": 80,
     "armour": 70,

@@ -72,8 +72,8 @@
     {
       "k": { "zh": "武士道", "en": "Bushido" },
       "v": {
-        "zh": "生命值降至 50% 或以下时自动激活：基础与破甲武器杀伤 +15%、近战攻击 +10，持续 25 秒；期间永不败逃（不受领导力下降惩罚、绝不溃逃），生命值回升到 50% 以上即失效",
-        "en": "Triggers when his health falls to 50% or below: base and armour-piercing weapon damage +15%, melee attack +10 for 25 seconds, during which he is Unbreakable (no leadership penalties, never routs). Ends if his health climbs back above 50%"
+        "zh": "士气动摇时自动激活，每场一次：基础与破甲武器杀伤 +10%、近战攻击 +5，持续 25 秒；期间永不败逃（不受领导力下降惩罚、绝不溃逃）",
+        "en": "Triggers once per battle when his leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 for 25 seconds, during which he is Unbreakable (no leadership penalties, never routs)"
       },
       "form": { "zh": "被动", "en": "Passive" }
     },

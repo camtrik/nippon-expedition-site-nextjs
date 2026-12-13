@@ -8,7 +8,7 @@
   "type": [
     { "k": { "zh": "兵种类别", "en": "Class" }, "v": { "zh": "步兵 · 近战", "en": "Infantry · melee" } },
     { "k": { "zh": "武器配置", "en": "Equipment" }, "v": { "zh": "长枪（双手长杆，破甲为主）", "en": "Yari (two-handed spear, mostly armour-piercing)" } },
-    { "k": { "zh": "护甲与盾牌", "en": "Armour and shield" }, "v": { "zh": "锁子甲 70；无盾", "en": "Chainmail, armour 70; no shield" } },
+    { "k": { "zh": "护甲与盾牌", "en": "Armour and shield" }, "v": { "zh": "锁子甲 80；无盾", "en": "Chainmail, armour 80; no shield" } },
     { "k": { "zh": "训练等级", "en": "Training" }, "v": { "zh": "训练有素", "en": "Trained" } }
   ],
   "recruit": [
@@ -45,15 +45,15 @@
     { "k": { "zh": "人数", "en": "Unit size" }, "stat": "num_men" }
   ],
   "traits": [
-    { "name": { "zh": "装备重甲", "en": "Armoured" }, "desc": { "zh": "护甲 70 达重甲阈值", "en": "Armour 70 counts as heavy armour" } },
+    { "name": { "zh": "装备重甲", "en": "Armoured" }, "desc": { "zh": "护甲 80 达重甲阈值", "en": "Armour 80 counts as heavy armour" } },
     { "name": { "zh": "破甲杀伤", "en": "Armour-Piercing" }, "desc": { "zh": "长枪破甲 20 为主", "en": "The yari deals mostly armour-piercing damage (20)" } },
     { "name": { "zh": "反大型部队", "en": "Anti-Large" }, "desc": { "zh": "对大型单位杀伤加成 16", "en": "Bonus vs Large of 16" } },
     { "name": { "zh": "抵御冲锋（所有冲锋）", "en": "Charge Defence Against All" }, "desc": { "zh": "抵御所有方向的冲锋", "en": "Braces against every charge" } }
   ],
   "effects": {
     "cth_npex_unit_passive_bushido": {
-      "zh": "生命值降至 50% 或以下时自动激活：基础／破甲武器杀伤 +15%、近战攻击 +10、永不败逃，持续 25 秒",
-      "en": "Triggers at 50% health or below: base and armour-piercing weapon damage +15%, melee attack +10 and Unbreakable, for 25 seconds"
+      "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+      "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
     }
   }
 }

@@ -114,8 +114,8 @@
    },
    "stat": "melee_damage",
    "n": {
-    "zh": "长枪，破甲占 33%",
-    "en": "Yari; a third armour-piercing"
+    "zh": "长枪，破甲占 67%",
+    "en": "Yari; two thirds armour-piercing"
    }
   },
   {
@@ -193,8 +193,8 @@
  ],
  "effects": {
   "cth_npex_unit_passive_bushido": {
-   "zh": "生命值降至 50% 或以下时自动激活：基础／破甲武器杀伤 +15%、近战攻击 +10、永不败逃，持续 25 秒",
-   "en": "Triggers at 50% health or below: base and armour-piercing weapon damage +15%, melee attack +10 and Unbreakable, for 25 seconds"
+   "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+   "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
   }
  }
 }

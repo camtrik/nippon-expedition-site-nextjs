@@ -66,12 +66,12 @@
           "en": "Cathay Mechanics Compatibility"
         },
         "tag": {
-          "zh": "搭配 五行罗盘大修 / 南皋工坊",
-          "en": "For Compass Overhaul / Nan-Gau"
+          "zh": "搭配 南皋工坊",
+          "en": "For Nan-Gau"
         },
         "note": {
-          "zh": "玉海舰队也能用上八向罗盘和南皋工坊的面板。",
-          "en": "The fleet gets the eight-direction compass and the Nan-Gau Workshop panel too."
+          "zh": "玉海舰队也能用上南皋工坊的面板。",
+          "en": "The fleet gets the Nan-Gau Workshop panel too."
         }
       },
       {

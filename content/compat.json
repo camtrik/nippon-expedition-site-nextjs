@@ -239,7 +239,7 @@
     },
     {
       "key": "compass",
-      "group": "full",
+      "group": "ok",
       "name": {
         "zh": "五行罗盘大修",
         "en": "Cathay Compass Overhaul"
@@ -249,17 +249,10 @@
         "en": "Compass Overhaul"
       },
       "note": {
-        "zh": "玉海舰队用上八向罗盘面板。",
-        "en": "The Jade Sea Fleet gets the eight-direction compass panel."
+        "zh": "不需要兼容包。玉海舰队用本体的星月罗盘，五行罗盘大修照常作用于其他震旦派系。",
+        "en": "No patch needed. The Jade Sea Fleet uses the main mod's Star and Moon Compass, and the overhaul still applies to other Cathay factions."
       },
-      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3727513610",
-      "via": {
-        "label": {
-          "zh": "震旦机制兼容包",
-          "en": "Cathay Mechanics Compatibility Patch"
-        },
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792252212"
-      }
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3727513610"
     },
     {
       "key": "nangau",
@@ -312,23 +305,6 @@
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3817854329"
       },
       "tbd": true
-    },
-    {
-      "key": "star_moon_compass",
-      "group": "ok",
-      "name": {
-        "zh": "星月罗盘 Beta",
-        "en": "Star and Moon Compass Beta"
-      },
-      "short": {
-        "zh": "星月罗盘 Beta",
-        "en": "Compass Beta"
-      },
-      "note": {
-        "zh": "远征尼朋的可选测试子包，仅替换玉海舰队的五行罗盘。英文客户端请同时启用星月罗盘英文附包。",
-        "en": "An optional test submod for Nippon Expedition that replaces the Wu Xing Compass for the Jade Sea Fleet. Also enable the Star and Moon Compass English Translation when playing in English."
-      },
-      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851202241"
     },
     {
       "key": "mct",

@@ -107,14 +107,12 @@ function MainRelease({ entry, latest }: { entry: MainEntry; latest: boolean }) {
                 <Segs segs={g.note.segs} />
               </p>
             )}
-            {g.items.length > 0 && (
-              <ul>
-                {g.items.map((item, j) => (
-                  <li key={j}>
-                    <ChangeBody change={item} />
-                  </li>
-                ))}
-              </ul>
+            {g.items.length > 0 && <ChangeList items={g.items} />}
+            {g.fold && (
+              <details className="release-fold">
+                <summary className="release-fold__summary">{g.fold.summary}</summary>
+                <ChangeList items={g.fold.items} />
+              </details>
             )}
           </section>
         ))}
@@ -163,6 +161,18 @@ function SubmodRelease({ entry }: { entry: SubmodEntry }) {
         </ul>
       </div>
     </article>
+  )
+}
+
+function ChangeList({ items }: { items: readonly Change[] }) {
+  return (
+    <ul>
+      {items.map((item, i) => (
+        <li key={i}>
+          <ChangeBody change={item} />
+        </li>
+      ))}
+    </ul>
   )
 }
 

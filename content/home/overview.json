@@ -11,8 +11,8 @@
         "en": "A new playable Grand Cathay faction, landing near Shugen-ji in Nippon on the IEE map"
       },
       {
-        "zh": "3 名传奇领主、5 名传奇英雄、33 种兵种，巫女法系、水师府与远征同伴系统",
-        "en": "3 Legendary Lords, 5 Legendary Heroes, 33 units, the Lore of the Miko, the Jade Sea Admiralty and the Expedition Companions system"
+        "zh": "3 名传奇领主、5 名传奇英雄、33 种兵种，巫女法系、水师府、远征同伴与星月罗盘系统",
+        "en": "3 Legendary Lords, 5 Legendary Heroes, 33 units, the Lore of the Miko, the Jade Sea Admiralty, the Expedition Companions system and the Star and Moon Compass"
       }
     ],
     "packs_label": {
@@ -131,23 +131,6 @@
         "note": {
           "zh": "在游戏里改本 mod 的设置，比如关掉领主搬家、换纱代的配音语言。",
           "en": "Change the mod's settings in game, like turning off lord relocation or switching Sayo's voice language."
-        }
-      },
-      {
-        "cover": "compass",
-        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851202241",
-        "tone": "optional",
-        "name": {
-          "zh": "星月罗盘 Beta",
-          "en": "Star and Moon Compass Beta"
-        },
-        "tag": {
-          "zh": "测试子包",
-          "en": "Test submod"
-        },
-        "note": {
-          "zh": "还在测试。玩玉海舰队时，五行罗盘会换成星月罗盘。英文玩家还要装[英文附包](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)。",
-          "en": "Still in testing. When you play the Jade Sea Fleet, the Wu Xing Compass becomes the Star and Moon Compass. English players also need the [English translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3851202965)."
         }
       }
     ]

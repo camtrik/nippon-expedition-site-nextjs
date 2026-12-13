@@ -63,21 +63,21 @@
     "upkeep_cost": 188,
     "num_men": 100,
     "melee_attack": 32,
-    "melee_defence": 30,
-    "charge_bonus": 23,
-    "leadership": 68,
-    "armour": 45,
-    "hp": 72,
-    "bonus_hp": 64,
+    "melee_defence": 28,
+    "charge_bonus": 12,
+    "leadership": 65,
+    "armour": 40,
+    "hp": 73,
+    "bonus_hp": 65,
     "speed": 40,
     "melee_damage": [
-      19,
-      12
+      21,
+      7
     ],
     "melee_interval": 4.2,
     "missile_damage": [
-      6,
-      14
+      5,
+      12
     ],
     "range": 120,
     "ammo": 22,

@@ -1,0 +1,69 @@
+{
+  "compass": {
+    "_comment": "正文是作者定的说法，只讲星象、月相、星月交辉三件事，不写各星位的数值（2026-12-13）。星名、月相名、「星月交辉 / Star-Moon Radiance」「star sign / lunar phase / sector」取自游戏内 loc（cth_npex_smc_*）。示意图的方位照游戏盘面：星在四正（北玄冥、东天市、南破军、西天枢），月相在四维（西北朔月、东北上弦、东南望月、西南下弦），月针每回合顺时针走 22.5°，4 回合一相；stars 与 moons 按这个顺序排，同序号的星与月相共振。",
+    "title": {
+      "zh": "星月罗盘",
+      "en": "Star and Moon Compass"
+    },
+    "body": [
+      {
+        "zh": "星月罗盘分为**星象**和**月相**。月相随回合自动变化，星象可以自由调整。",
+        "en": "The Star and Moon Compass has two parts, the **star sign** and the **lunar phase**. The lunar phase changes on its own as turns pass, and you set the star sign freely."
+      },
+      {
+        "zh": "星象与月相处于同一区间时，触发**星月交辉**。共有四种不同的星月交辉效果。",
+        "en": "When the star sign and the lunar phase fall in the same sector, they trigger **Star-Moon Radiance**. There are four different Star-Moon Radiance effects."
+      }
+    ],
+    "stars": [
+      { "zh": "玄冥", "en": "Xuanming" },
+      { "zh": "天市", "en": "Tianshi" },
+      { "zh": "破军", "en": "Pojun" },
+      { "zh": "天枢", "en": "Tianshu" }
+    ],
+    "moons": [
+      { "zh": "朔月", "en": "New Moon" },
+      { "zh": "上弦", "en": "First Quarter" },
+      { "zh": "望月", "en": "Full Moon" },
+      { "zh": "下弦", "en": "Last Quarter" }
+    ],
+    "dial": {
+      "label": {
+        "zh": "星月罗盘示意图",
+        "en": "Star and Moon Compass diagram"
+      },
+      "turn": {
+        "zh": "第 {n} 回合",
+        "en": "Turn {n}"
+      },
+      "phase": {
+        "zh": "月相",
+        "en": "Lunar phase"
+      },
+      "star": {
+        "zh": "星象",
+        "en": "Star sign"
+      },
+      "radiance": {
+        "zh": "星月交辉",
+        "en": "Star-Moon Radiance"
+      },
+      "apart": {
+        "zh": "星月未合",
+        "en": "Not aligned"
+      },
+      "hint": {
+        "zh": "点一颗星，拨动星针",
+        "en": "Pick a star to turn the needle"
+      },
+      "play": {
+        "zh": "播放",
+        "en": "Play"
+      },
+      "pause": {
+        "zh": "暂停",
+        "en": "Pause"
+      }
+    }
+  }
+}

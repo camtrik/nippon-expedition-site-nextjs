@@ -8,7 +8,7 @@ import { allChars, allUnits } from '../lib/content/codex'
 import { compatPage } from '../lib/content/compat-page'
 import { faq } from '../lib/content/faq'
 import { lore } from '../lib/content/lore'
-import { hero, overview, admirals, companions, generic, units, victory, campaign, compat, credits } from '../lib/content/home'
+import { hero, overview, admirals, companions, generic, units, victory, compass, campaign, compat, credits } from '../lib/content/home'
 import { latestReleased, mainReleases, submodReleases } from '../lib/content/releases'
 import { inline } from '../lib/content/inline'
 import { TAGS } from '../lib/content/schema'
@@ -38,7 +38,7 @@ function sweep(node: unknown, path: string) {
   for (const [k, v] of Object.entries(o)) if (k !== '_comment') sweep(v, `${path}.${k}`)
 }
 
-const home = { hero, overview, admirals, companions, generic, units, victory, campaign, compat, credits }
+const home = { hero, overview, admirals, companions, generic, units, victory, compass, campaign, compat, credits }
 sweep(home, 'home')
 sweep(faq, 'faq')
 sweep(lore, 'lore')

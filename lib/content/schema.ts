@@ -109,6 +109,25 @@ export const Victory = obj({
   routes: z.array(VictoryCard),
 })
 
+/** 星月罗盘。stars 按北东南西、moons 按西北东北东南西南排，同序号的星与月相共振（示意图靠这个顺序画）。 */
+export const Compass = obj({
+  title: Bilingual,
+  body: z.array(Bilingual),
+  stars: z.array(Bilingual).length(4),
+  moons: z.array(Bilingual).length(4),
+  dial: obj({
+    label: Bilingual,
+    turn: Bilingual,
+    phase: Bilingual,
+    star: Bilingual,
+    radiance: Bilingual,
+    apart: Bilingual,
+    hint: Bilingual,
+    play: Bilingual,
+    pause: Bilingual,
+  }),
+})
+
 // more / more_link / more_tail 是手工拆开的「句子—链接—句子」，别归一化成一个字符串。
 export const Campaign = obj({
   title: Bilingual,
@@ -195,6 +214,7 @@ export type CompanionsData = z.infer<typeof Companions>
 export type GenericData = z.infer<typeof Generic>
 export type UnitsData = z.infer<typeof Units>
 export type VictoryData = z.infer<typeof Victory>
+export type CompassData = z.infer<typeof Compass>
 export type CampaignData = z.infer<typeof Campaign>
 export type CompatData = z.infer<typeof Compat>
 export type CreditsData = z.infer<typeof Credits>

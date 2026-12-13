@@ -1,0 +1,238 @@
+/* 星月罗盘（夜板）。.cd-* 是示意图本身，工坊出图（art_source/workshop_page/build.py）
+   把这个文件原样内联，所以示意图只用 00-tokens.css 里夜板那几个变量，不依赖别的层。 */
+
+/* ---- 区块版式：左文右图，窄了图落到文字下面 ---- */
+
+.compass {
+  display: grid;
+  gap: var(--s-5) var(--gutter);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  align-items: center;
+}
+
+.compass__body p {
+  margin: 0;
+  font-size: var(--prose-size);
+  line-height: var(--prose-leading);
+  color: var(--foam-dim);
+}
+
+.compass__body p + p {
+  margin-top: var(--s-2);
+}
+
+.compass__body strong {
+  color: var(--ember);
+  font-weight: 500;
+}
+
+/* 夜板接夜板（胜利目标之后）：中间只留一条细线，不再重复整块的上下留白 */
+.plate--night + .plate--night {
+  border-top: 1px solid var(--deep-line);
+}
+
+/* ---- 示意图：游戏贴图按游戏面板坐标叠放（坐标在组件里换成百分比），盘外的字和按钮走官网样式 ---- */
+
+.cd {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.cd__stage {
+  position: relative;
+  aspect-ratio: 1;
+  /* 星位名字号跟着盘子缩放 */
+  container-type: inline-size;
+}
+
+.cd-layer {
+  position: absolute;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+  user-select: none;
+}
+
+.cd-disc {
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--deep-line), 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+
+.cd-glow,
+.cd-beam,
+.cd-hand {
+  transition: transform 1.5s cubic-bezier(0.45, 0, 0.25, 1), opacity 0.8s ease;
+}
+
+.cd-hand--moon {
+  transition-duration: 0.9s;
+}
+
+.cd-glow--res,
+.cd-beam {
+  opacity: 0;
+}
+
+.cd.is-radiant .cd-glow--res,
+.cd.is-radiant .cd-beam {
+  opacity: 1;
+}
+
+.cd.is-radiant .cd-glow--res {
+  animation: cd-breathe 3.2s ease-in-out infinite;
+}
+
+@keyframes cd-breathe {
+  50% {
+    opacity: 0.65;
+  }
+}
+
+.cd-moon {
+  transition: opacity 0.6s ease;
+}
+
+.cd-star {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cd--still .cd-star {
+  cursor: default;
+}
+
+.cd-star__bg,
+.cd-star__icon {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+
+.cd-star__bg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* 原版按钮 63 见方，图标 51 见方、偏 (6, 5) */
+.cd-star__icon {
+  left: 9.52%;
+  top: 7.94%;
+  width: 80.95%;
+  height: 80.95%;
+  filter: drop-shadow(0 1px 2px #000);
+}
+
+.cd-star:not(.is-on) .cd-star__icon {
+  filter: drop-shadow(0 1px 2px #000) saturate(0.7) brightness(0.85);
+}
+
+.cd-star:hover .cd-star__icon {
+  filter: drop-shadow(0 1px 2px #000);
+}
+
+.cd-star__name {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  transform: translate(-50%, 4px);
+  padding: 1px 9px;
+  border: 1px solid var(--deep-line);
+  border-radius: var(--r-pill, 999px);
+  background: rgba(19, 30, 44, 0.82);
+  font-size: clamp(11px, 2.7cqw, 13.5px);
+  line-height: 1.6;
+  white-space: nowrap;
+  color: var(--foam-dim);
+  transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+.cd-star.is-on .cd-star__name {
+  border-color: rgba(228, 192, 143, 0.6);
+  color: var(--ember);
+}
+
+/* 盘下：回合与当前状态 */
+.cd__status {
+  /* 南边星位的名字挂在盘外框下面，留出它的高度 */
+  margin-top: calc(var(--s-2) + 24px);
+  text-align: center;
+}
+
+.cd__turn {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--foam-dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.cd__sep {
+  margin: 0 0.6em;
+  opacity: 0.5;
+}
+
+.cd__state {
+  display: inline-block;
+  margin: 10px 0 0;
+  padding: 4px 16px;
+  border: 1px solid var(--deep-line);
+  border-radius: var(--r-pill, 999px);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: var(--foam-dim);
+  transition: background-color 0.5s ease, color 0.5s ease, border-color 0.5s ease;
+}
+
+.cd.is-radiant .cd__state {
+  border-color: var(--ember);
+  background: var(--ember);
+  color: var(--deep);
+}
+
+.cd__controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: var(--s-2);
+}
+
+.cd__hint {
+  font-size: 13px;
+  color: var(--foam-dim);
+}
+
+.cd__play {
+  padding: 5px 16px;
+  border: 1px solid var(--deep-line);
+  border-radius: var(--r-pill);
+  background: none;
+  font: inherit;
+  font-size: 13px;
+  color: var(--foam-dim);
+  cursor: pointer;
+}
+
+.cd__play:hover {
+  color: var(--foam);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-glow,
+  .cd-beam,
+  .cd-hand,
+  .cd-moon {
+    transition: none;
+  }
+
+  .cd.is-radiant .cd-glow--res {
+    animation: none;
+  }
+}

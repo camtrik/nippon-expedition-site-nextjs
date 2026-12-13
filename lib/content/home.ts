@@ -9,11 +9,12 @@ import companionsJson from '@/content/home/companions.json'
 import genericJson from '@/content/home/generic.json'
 import unitsJson from '@/content/home/units.json'
 import victoryJson from '@/content/home/victory.json'
+import compassJson from '@/content/home/compass.json'
 import campaignJson from '@/content/home/campaign.json'
 import compatJson from '@/content/home/compat.json'
 import creditsJson from '@/content/home/credits.json'
 
-import { Admirals, Campaign, Companions, Compat, Credits, Generic, Hero, Overview, Units, Victory } from './schema'
+import { Admirals, Campaign, Companions, Compass, Compat, Credits, Generic, Hero, Overview, Units, Victory } from './schema'
 
 /** 校验失败时把是哪个文件说清楚——不然 Zod 的路径是从 items[3] 开始的，找不着北。 */
 function parse<T>(name: string, schema: { parse: (v: unknown) => T }, raw: unknown): T {
@@ -31,6 +32,7 @@ export const companions = parse('companions', Companions, companionsJson.compani
 export const generic = parse('generic', Generic, genericJson.generic)
 export const units = parse('units', Units, unitsJson.units)
 export const victory = parse('victory', Victory, victoryJson.victory)
+export const compass = parse('compass', Compass, compassJson.compass)
 export const campaign = parse('campaign', Campaign, campaignJson.campaign)
 export const compat = parse('compat', Compat, compatJson.compat)
 export const credits = parse('credits', Credits, creditsJson.credits)

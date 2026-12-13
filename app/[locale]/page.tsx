@@ -6,10 +6,11 @@ import type { ReactNode } from 'react'
 import harbour from '@/assets/site/harbour-1800.webp'
 import mon from '@/assets/site/mon.webp'
 import { ArtCard, PackCover, Portrait } from '@/components/art'
+import { CompassDial } from '@/components/CompassDial'
 import { Segs } from '@/components/Seg'
 import { VictoryRoutes } from '@/components/VictoryRoutes'
 import { Link } from '@/i18n/navigation'
-import { admirals, campaign, companions, compat, credits, generic, hero, overview, units, victory } from '@/lib/content/home'
+import { admirals, campaign, companions, compass, compat, credits, generic, hero, overview, units, victory } from '@/lib/content/home'
 import { charBySlug } from '@/lib/content/codex'
 import { inline } from '@/lib/content/inline'
 import type { Bi, PackCardData } from '@/lib/content/schema'
@@ -22,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 // 区块的分布照工坊页（nippon_expedition/steam_description_*.txt 与 art_source/workshop_page/build.py）：
-// 简介 → 水师提督 → 远征同伴 → 通用领主与英雄 → 兵种 → 胜利目标（夜板）→ 战役调整 → 兼容子 mod → 鸣谢。
+// 简介 → 水师提督 → 远征同伴 → 通用领主与英雄 → 兵种 → 胜利目标（夜板）→ 星月罗盘（夜板）→ 战役调整 → 兼容子 mod → 鸣谢。
 // 语言不走 props：每个区块自己 useLocale() 读内容、useTranslations() 读词表。
 export default function HomePage() {
   const locale = useLocale()
@@ -49,6 +50,7 @@ export default function HomePage() {
 
       {/* 夜板：战役自己的故事，和它转折的那个分叉 */}
       <Victory />
+      <Compass />
 
       <Band id="campaign" title={pick(campaign.title, locale)}>
         <Campaign />
@@ -360,6 +362,44 @@ function Victory() {
         </div>
         <div className="rail__body">
           <VictoryRoutes />
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/** 星月罗盘：左边作者定的那两段话，右边可以拨的示意图 */
+function Compass() {
+  const locale = useLocale()
+  const d = compass.dial
+  const labels = {
+    stars: compass.stars.map((s) => pick(s, locale)),
+    moons: compass.moons.map((m) => pick(m, locale)),
+    label: pick(d.label, locale),
+    turn: pick(d.turn, locale),
+    phase: pick(d.phase, locale),
+    star: pick(d.star, locale),
+    radiance: pick(d.radiance, locale),
+    apart: pick(d.apart, locale),
+    hint: pick(d.hint, locale),
+    play: pick(d.play, locale),
+    pause: pick(d.pause, locale),
+  }
+  return (
+    <section className="band plate--night" id="compass" data-anchor>
+      <div className="measure rail">
+        <div className="rail__head">
+          <h2 className="rail__title">{pick(compass.title, locale)}</h2>
+        </div>
+        <div className="rail__body compass">
+          <div className="compass__body">
+            {compass.body.map((p, i) => (
+              <p key={i}>
+                <Segs segs={inline(pick(p, locale)).segs} />
+              </p>
+            ))}
+          </div>
+          <CompassDial labels={labels} />
         </div>
       </div>
     </section>

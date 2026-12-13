@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 // 区块的分布照工坊页（nippon_expedition/steam_description_*.txt 与 art_source/workshop_page/build.py）：
-// 简介 → 水师提督 → 远征同伴 → 通用领主与英雄 → 兵种 → 胜利目标（夜板）→ 星月罗盘（夜板）→ 战役调整 → 兼容子 mod → 鸣谢。
+// 简介 → 水师提督 → 远征同伴 → 星月罗盘（夜板）→ 通用领主与英雄 → 兵种 → 胜利目标（夜板）→ 战役调整 → 兼容子 mod → 鸣谢。
 // 语言不走 props：每个区块自己 useLocale() 读内容、useTranslations() 读词表。
 export default function HomePage() {
   const locale = useLocale()
@@ -41,6 +41,9 @@ export default function HomePage() {
       <Band id="companions" title={pick(companions.title, locale)}>
         <Companions />
       </Band>
+      {/* 夜板：派系机制。插在一长串日板中间，正好把人物和兵种隔开 */}
+      <Compass />
+
       <Band id="generic" title={pick(generic.title, locale)}>
         <Generic />
       </Band>
@@ -50,7 +53,6 @@ export default function HomePage() {
 
       {/* 夜板：战役自己的故事，和它转折的那个分叉 */}
       <Victory />
-      <Compass />
 
       <Band id="campaign" title={pick(campaign.title, locale)}>
         <Campaign />
@@ -368,7 +370,7 @@ function Victory() {
   )
 }
 
-/** 星月罗盘：左边作者定的那两段话，右边可以拨的示意图 */
+/** 星月罗盘：左边作者定的那两段话和盘面读数，右边可以拨的示意图 */
 function Compass() {
   const locale = useLocale()
   const d = compass.dial
@@ -392,14 +394,13 @@ function Compass() {
           <h2 className="rail__title">{pick(compass.title, locale)}</h2>
         </div>
         <div className="rail__body compass">
-          <div className="compass__body">
+          <CompassDial labels={labels}>
             {compass.body.map((p, i) => (
               <p key={i}>
                 <Segs segs={inline(pick(p, locale)).segs} />
               </p>
             ))}
-          </div>
-          <CompassDial labels={labels} />
+          </CompassDial>
         </div>
       </div>
     </section>

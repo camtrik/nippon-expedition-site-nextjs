@@ -14,7 +14,7 @@
  * 同一份组件也给工坊页出图：art_source/workshop_page/build.py 调 scripts/export-compass-dial.tsx，
  * 用 still 定格在交辉状态、base 换成本地路径渲染成静态 HTML。样式在 styles/55-compass.css。
  */
-import type { CSSProperties } from 'react'
+import type { CSSProperties, ReactNode } from 'react'
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 
 export type CompassDialLabels = {
@@ -32,10 +32,11 @@ export type CompassDialLabels = {
 }
 
 const STAR_KEYS = ['xuanming', 'tianshi', 'pojun', 'tianshu'] as const
+const MOON_KEYS = ['new', 'first', 'full', 'last'] as const
 
 /** 开场：月针在朔月区间第 2 回合，星针指天市——再走三步月相进入上弦，访客能看到一次交辉亮起来 */
 const START = { count: 1, star: 1 }
-const STEP_MS = 1800
+const STEP_MS = 3000
 
 // ---- 游戏面板坐标（盘面 486 见方，原点在盘面左上角）----
 const DISC = 486
@@ -84,8 +85,11 @@ export function CompassDial({
   labels,
   still,
   base = '/compass/',
+  children,
 }: {
   labels: CompassDialLabels
+  /** 盘旁的说明文字。给了就排成「左：说明 + 读数，右：盘面」，没给（工坊出图）就是盘面在上、读数在下 */
+  children?: ReactNode
   /** 定格（工坊出图）：不出控件，不走针 */
   still?: { count: number; star: number }
   /** 贴图目录。工坊出图时换成本地 file:// 路径 */
@@ -101,6 +105,8 @@ export function CompassDial({
   const playing = !still && (choice ?? !reduced)
   const [visible, setVisible] = useState(false)
   const root = useRef<HTMLDivElement>(null)
+  const lit = useRef<HTMLImageElement>(null)
+  const litRaf = useRef(0)
 
 
   // 只在看得见的时候走针
@@ -118,13 +124,54 @@ export function CompassDial({
   }, [still, playing, visible])
 
   const phase = Math.floor(count / 4) % 4
+  const step = count % 4 // 本相第几回合，0–3
   const moonAngle = -45 + 22.5 * count
   const radiant = star === phase
   const src = (name: string) => `${base}${name}.webp`
 
+  /**
+   * 换向时盘面「拓印光」闪一下，照游戏（cth_npex_smc_lit）与样机 flashLit：
+   * 0.54 秒内一道光圈从盘心扩到盘沿把纹路刷亮，停到 0.9 秒，再在 1.5 秒时渐隐。
+   */
+  const flash = () => {
+    const el = lit.current
+    if (!el || reduced) return
+    cancelAnimationFrame(litRaf.current)
+    let t0 = -1 // 取第一帧的时间戳当起点
+    const SHOW = 540
+    const HOLD = 900
+    const END = 1500
+    const frame = (now: number) => {
+      if (t0 < 0) t0 = now
+      const dt = now - t0
+      if (dt >= END) {
+        el.style.opacity = '0'
+        el.style.maskImage = ''
+        return
+      }
+      if (dt < SHOW) {
+        const p = dt / SHOW
+        const r = 12 + 108 * (1 - (1 - p) * (1 - p))
+        el.style.maskImage = `radial-gradient(circle at 50% 50%, #000 ${Math.max(0, r - 28)}%, rgba(0,0,0,.85) ${Math.max(0, r - 8)}%, transparent ${r}%)`
+        el.style.opacity = (0.95 * Math.min(1, p * 2.6)).toFixed(3)
+      } else if (dt < HOLD) {
+        el.style.maskImage = ''
+        el.style.opacity = (0.95 - 0.12 * ((dt - SHOW) / (HOLD - SHOW))).toFixed(3)
+      } else {
+        const k = (dt - HOLD) / (END - HOLD)
+        el.style.opacity = (0.83 * (1 - k) * (1 - k)).toFixed(3)
+      }
+      litRaf.current = requestAnimationFrame(frame)
+    }
+    litRaf.current = requestAnimationFrame(frame)
+  }
+  useEffect(() => () => cancelAnimationFrame(litRaf.current), [])
+
   const pickStar = (s: number) => {
+    if (s === star) return
     setStar(s)
     setStarAngle((a) => nearest(a, s * 90))
+    flash()
   }
 
   const turnStar: CSSProperties = { transform: `rotate(${starAngle}deg)` }
@@ -132,8 +179,11 @@ export function CompassDial({
 
   return (
     <div className={`cd${radiant ? ' is-radiant' : ''}${still ? ' cd--still' : ''}`} ref={root}>
+      {children && <div className="cd__copy">{children}</div>}
+
       <div className="cd__stage" role="group" aria-label={labels.label}>
         <img className="cd-layer cd-disc" src={src('disc')} alt="" style={whole} />
+        <img className="cd-layer cd-lit" ref={lit} src={src('lit')} alt="" style={whole} />
         {/* 星针所指的一格亮一片柔光，月针走进来再叠一层金白的；两张都以正北为准，跟着星针转 */}
         <img className="cd-layer cd-glow" src={src('glow')} alt="" style={{ ...whole, ...turnStar }} />
         <img className="cd-layer cd-glow cd-glow--res" src={src('glow_res')} alt="" style={{ ...whole, ...turnStar }} />
@@ -191,25 +241,31 @@ export function CompassDial({
         })}
       </div>
 
-      <div className="cd__status" aria-live="polite">
-        <p className="cd__turn">
-          {labels.turn.replace('{n}', String(count + 1))}
-          <span className="cd__sep" aria-hidden="true">·</span>
-          {labels.phase} {labels.moons[phase]}
-          <span className="cd__sep" aria-hidden="true">·</span>
-          {labels.star} {labels.stars[star]}
+      {/* 盘下的图注：回合与月相进度（游戏里的进度珠）一行，此刻是否交辉一行。
+          星象和月相本身在盘面上就看得到（亮起的星位、发光的月相刻位），不再重复 */}
+      <div className="cd__caption">
+        <p className="cd__when" aria-live="polite">
+          <span>{labels.turn.replace('{n}', String(count + 1))}</span>
+          <span className="cd__phase">
+            <img src={src(`moon_${MOON_KEYS[phase]}`)} alt="" />
+            {labels.moons[phase]}
+          </span>
+          <span className="cd__pips" aria-hidden="true">
+            {[0, 1, 2, 3].map((i) => (
+              <img key={i} src={src(i < step ? 'pip_passed' : i === step ? 'pip_current' : 'pip_empty')} alt="" />
+            ))}
+          </span>
         </p>
         <p className="cd__state">{radiant ? labels.radiance : labels.apart}</p>
+        {!still && (
+          <p className="cd__controls">
+            {labels.hint}
+            <button type="button" className="cd__play" onClick={() => setChoice(!playing)}>
+              {playing ? labels.pause : labels.play}
+            </button>
+          </p>
+        )}
       </div>
-
-      {!still && (
-        <div className="cd__controls">
-          <span className="cd__hint">{labels.hint}</span>
-          <button type="button" className="cd__play" onClick={() => setChoice(!playing)}>
-            {playing ? labels.pause : labels.play}
-          </button>
-        </div>
-      )}
     </div>
   )
 }

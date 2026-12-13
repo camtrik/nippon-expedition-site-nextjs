@@ -15,7 +15,7 @@
  * 用 still 定格在交辉状态、base 换成本地路径渲染成静态 HTML。样式在 styles/55-compass.css。
  */
 import type { CSSProperties, ReactNode } from 'react'
-import { useEffect, useId, useRef, useState, useSyncExternalStore } from 'react'
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 
 export type CompassDialLabels = {
   stars: string[] // 北、东、南、西
@@ -44,8 +44,11 @@ const DISC = 486
 const C = DISC / 2
 const RADIUS = 236 // 星位按钮圆心到盘心
 const BTN = 63
-const PAD = 40 // 四颗星位按钮伸出盘外，外框四周各留这么多
-const FRAME = DISC + PAD * 2
+// 外框：四颗星位按钮伸出盘外，按钮外侧再写星名。左右要放下横排的英文名，比上下宽
+const PAD_X = 112
+const PAD_Y = 58
+const FRAME_W = DISC + PAD_X * 2
+const FRAME_H = DISC + PAD_Y * 2
 /** 游戏里四个月相刻位的圆心（smc_assets.moon_slot_positions，盘面贴图上逐个实测） */
 const MOON_SLOTS = [
   [155.66, 153.85],
@@ -61,13 +64,25 @@ const STAR_DIR = [
 ]
 
 /** 盘面坐标 → 外框百分比，外框随容器缩放 */
-const pct = (v: number) => `${+((v / FRAME) * 100).toFixed(4)}%`
+const pct = (v: number, of: number) => `${+((v / of) * 100).toFixed(4)}%`
 const box = (x: number, y: number, w: number, h: number): CSSProperties => ({
-  left: pct(x + PAD),
-  top: pct(y + PAD),
-  width: pct(w),
-  height: pct(h),
+  left: pct(x + PAD_X, FRAME_W),
+  top: pct(y + PAD_Y, FRAME_H),
+  width: pct(w, FRAME_W),
+  height: pct(h, FRAME_H),
 })
+
+/** 星名写在按钮外侧：北在上、南在下、东在右、西在左，离按钮边 12 */
+const NAME_GAP = 12
+function namePos(s: number) {
+  const out = RADIUS + BTN / 2 + NAME_GAP
+  const [dx, dy] = STAR_DIR[s]
+  return {
+    x: C + dx * out,
+    y: C + dy * (out + 8),
+    anchor: dx > 0 ? 'start' : dx < 0 ? 'end' : 'middle',
+  } as const
+}
 
 const REDUCED = '(prefers-reduced-motion: reduce)'
 function subscribeReduced(cb: () => void) {
@@ -76,21 +91,6 @@ function subscribeReduced(cb: () => void) {
   return () => mq.removeEventListener('change', cb)
 }
 const readReduced = () => window.matchMedia(REDUCED).matches
-
-/** 星名所在的圆：半径取在星位按钮内侧、月相内环外侧之间 */
-const R_NAME = 186
-/**
- * 一整圈的圆路径。顺时针的从正南起（西 25%、北 50%、东 75%），逆时针的从正北起（南 50%），
- * 这样每个名字都落在路径中段，居中时不会有半截跑到起点之前被截掉
- */
-function arc(cw: boolean) {
-  const y0 = cw ? C + R_NAME : C - R_NAME
-  const sweep = cw ? 1 : 0
-  return (
-    `M ${C} ${y0} A ${R_NAME} ${R_NAME} 0 1 ${sweep} ${C} ${2 * C - y0} ` +
-    `A ${R_NAME} ${R_NAME} 0 1 ${sweep} ${C - 0.01} ${y0}`
-  )
-}
 
 /** 星针转到新方向时走最短的那一边，不整圈倒转 */
 function nearest(from: number, to: number) {
@@ -121,8 +121,7 @@ export function CompassDial({
   const playing = !still && (choice ?? !reduced)
   const [visible, setVisible] = useState(false)
   const root = useRef<HTMLDivElement>(null)
-  const uid = useId().replace(/:/g, '')
-  const lit = useRef<HTMLImageElement>(null)
+    const lit = useRef<HTMLImageElement>(null)
   const litRaf = useRef(0)
 
 
@@ -224,21 +223,26 @@ export function CompassDial({
         />
         <img className="cd-layer" src={src('star_center')} alt="" style={box(215, 215, 56, 56)} />
 
-        {/* 星名刻在盘沿内侧，顺着圆弧走，像罗盘盘面上本来就有的字：
-            上半圈和左右用顺时针的圆，字头朝外；下半圈另用一条逆时针的圆，免得破军倒着写 */}
-        <svg className="cd-layer cd-names" viewBox={`0 0 ${DISC} ${DISC}`} style={whole} aria-hidden="true">
-          <defs>
-            <path id={`${uid}-cw`} d={arc(true)} />
-            <path id={`${uid}-ccw`} d={arc(false)} />
-          </defs>
+        {/* 星名在盘外、按钮外侧，没有底和框；所指的那颗亮成余烬金。点名字和点按钮一样 */}
+        <svg
+          className="cd-layer cd-names"
+          viewBox={`${-PAD_X} ${-PAD_Y} ${FRAME_W} ${FRAME_H}`}
+          style={{ left: 0, top: 0, width: '100%', height: '100%' }}
+          aria-hidden="true"
+        >
           {labels.stars.map((name, s) => {
-            const down = s === 2
-            const at = down ? 50 : [50, 75, 0, 25][s]
+            const p = namePos(s)
             return (
-              <text key={s} className={`cd-name${s === star ? ' is-on' : ''}`} dominantBaseline="central">
-                <textPath href={`#${uid}-${down ? 'ccw' : 'cw'}`} startOffset={`${at}%`} textAnchor="middle">
-                  {name}
-                </textPath>
+              <text
+                key={s}
+                className={`cd-name${s === star ? ' is-on' : ''}`}
+                x={p.x}
+                y={p.y}
+                textAnchor={p.anchor}
+                dominantBaseline="central"
+                onClick={still ? undefined : () => pickStar(s)}
+              >
+                {name}
               </text>
             )
           })}

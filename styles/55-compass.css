@@ -2,7 +2,7 @@
    把这个文件原样内联，所以示意图只用 00-tokens.css 里夜板那几个变量，不依赖别的层。 */
 
 /* ---- 区块版式 ----
-   宽屏两栏：左边说明在上、图注在下，右边是盘子；窄了改成一列，图注紧跟在盘子下面。
+   宽屏两栏：左边说明在上、图注紧跟其后，都顶部对齐；右边是盘子；窄了改成一列，图注紧跟在盘子下面。
    工坊出图没有说明文字（.cd--still），走下面示意图本身的单列。 */
 
 .compass {
@@ -11,17 +11,17 @@
 
 .compass .cd {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 600px);
   grid-template-areas:
     "copy stage"
     "caption stage";
-  grid-template-rows: 1fr auto;
+  grid-template-rows: auto 1fr;
   gap: var(--s-4) var(--gutter);
   max-width: none;
 }
 
-.compass .cd__copy { grid-area: copy; align-self: end; }
-.compass .cd__stage { grid-area: stage; align-self: center; }
+.compass .cd__copy { grid-area: copy; align-self: start; }
+.compass .cd__stage { grid-area: stage; align-self: start; }
 .compass .cd__caption { grid-area: caption; align-self: start; }
 
 @container (max-width: 760px) {
@@ -33,7 +33,7 @@
 
   .compass .cd__stage {
     width: 100%;
-    max-width: 480px;
+    max-width: 600px;
     margin: 0 auto;
   }
 }
@@ -59,13 +59,13 @@
 
 .cd {
   width: 100%;
-  max-width: 480px;
+  max-width: 600px;
   margin: 0 auto;
 }
 
 .cd__stage {
   position: relative;
-  aspect-ratio: 1;
+  aspect-ratio: 710 / 602; /* 外框 = 盘面 486 + 左右各 112、上下各 58，和组件里的 PAD_X / PAD_Y 一致 */
   /* 星位名字号跟着盘子缩放 */
   container-type: inline-size;
 }
@@ -178,24 +178,41 @@
   filter: drop-shadow(0 1px 2px #000);
 }
 
-/* 盘沿上的星名：没有底和框，像刻在盘面上的字；所指的那颗亮成余烬金 */
-.cd-name {
-  font-size: 15px;
-  letter-spacing: 0.18em;
+/* 盘外的星名：没有底和框；所指的那颗亮成余烬金 */
+.cd-names .cd-name {
+  font-size: 21px;
+  letter-spacing: 0.12em;
   fill: var(--foam-dim);
-  paint-order: stroke;
-  stroke: rgba(10, 18, 30, 0.85);
-  stroke-width: 3px;
-  stroke-linejoin: round;
+  cursor: pointer;
+  pointer-events: auto;
   transition: fill 0.5s ease;
 }
 
-:lang(en) .cd-name {
-  font-size: 13px;
-  letter-spacing: 0.06em;
+:lang(en) .cd-names .cd-name {
+  font-size: 18px;
+  letter-spacing: 0.02em;
 }
 
-.cd-name.is-on {
+/* 窄屏上盘子缩到 350 上下，名字按外框比例会小到 9px，放大一档 */
+@container (max-width: 520px) {
+  .cd-names .cd-name {
+    font-size: 26px;
+  }
+
+  :lang(en) .cd-names .cd-name {
+    font-size: 23px;
+  }
+}
+
+.cd--still .cd-names .cd-name {
+  cursor: default;
+}
+
+.cd-names .cd-name:hover {
+  fill: var(--foam);
+}
+
+.cd-names .cd-name.is-on {
   fill: var(--ember);
 }
 

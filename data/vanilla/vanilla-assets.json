@@ -24987,56 +24987,6 @@
         "units/tamed-cold-ones.json"
       ]
     },
-    "wh3_cp1_skill_cth_all_unique_harmony_yang": {
-      "kind": "character_skill",
-      "source": "vanilla",
-      "pack": null,
-      "name": {
-        "zh": "宁和之临（阳）",
-        "en": "Harmonious Presence (Yang)"
-      },
-      "desc": {
-        "zh": "这位崇奉阳之道的修士，怀着一股急迫而充沛的劲头，主动出手恢复平衡，亲手将秩序重新缔造出来",
-        "en": "With an urgent, energetic drive to proactively bring back balance, this adherent of Yang takes charge to shape order back into being."
-      },
-      "icon": {
-        "source": "vanilla",
-        "file": "icons/campaign ui/skills/wh3_main_yang.png",
-        "size": "72x72",
-        "origin": "ui/campaign ui/skills",
-        "from": "game ui pack"
-      },
-      "unlocked_at_rank": "0",
-      "level_ranks": null,
-      "referenced_by": [
-        "skills/ryuka.json"
-      ],
-      "effects": [
-        {
-          "level": 1,
-          "effect": "wh3_main_pooled_resource_harmony_characters_yang",
-          "effect_source": "vanilla",
-          "scope": "building_to_province_own",
-          "value": 1.0,
-          "text": {
-            "zh": "宁和：[[col:white]]阳[[/col]]+1\\n（所在行省）",
-            "en": "Harmony: +1 [[col:white]]Yang[[/col]]\\n(local province)"
-          },
-          "template": {
-            "zh": "宁和：[[col:white]]阳[[/col]]+1",
-            "en": "Harmony: +1 [[col:white]]Yang[[/col]]"
-          },
-          "priority": 502,
-          "icon": {
-            "source": "vanilla",
-            "file": "icons/campaign ui/effect_bundles/cathay_yang.png",
-            "size": "24x24",
-            "origin": "ui/campaign ui/effect_bundles",
-            "from": "game ui pack"
-          }
-        }
-      ]
-    },
     "wh3_cp1_skill_cth_all_unique_harmony_yin": {
       "kind": "character_skill",
       "source": "vanilla",
@@ -27010,7 +26960,7 @@
         "from": "game ui pack"
       },
       "referenced_by": [
-        "skills/ryuka.json"
+        "skills/yin-ling.json"
       ]
     },
     "wh3_main_lord_passive_strategist": {
@@ -29326,7 +29276,6 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
-        "skills/ryuka.json",
         "skills/yin-ling.json"
       ],
       "effects": [
@@ -29389,7 +29338,6 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/miko.json",
-        "skills/ryuka.json",
         "skills/samurai-taisho-black.json",
         "skills/samurai-taisho.json",
         "skills/sayo-lord.json",
@@ -29456,7 +29404,6 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/miko.json",
-        "skills/ryuka.json",
         "skills/samurai-taisho-black.json",
         "skills/samurai-taisho.json",
         "skills/sayo-lord.json",

@@ -459,6 +459,12 @@ function Compat() {
     <>
       <p className="band__lede">{pick(compat.lede, locale)}</p>
       <PackShelf packs={compat.packs} />
+      {compat.langs && (
+        <>
+          <p className="shelf__group">{pick(compat.langs.title, locale)}</p>
+          <PackShelf packs={compat.langs.packs} />
+        </>
+      )}
       <Link className="units__more" href="/compat">
         {pick(compat.more, locale)} →
       </Link>

@@ -146,7 +146,14 @@ export const Campaign = obj({
   }),
 })
 
-export const Compat = obj({ title: Bilingual, lede: Bilingual, packs: z.array(PackCard), more: Bilingual })
+export const Compat = obj({
+  title: Bilingual,
+  lede: Bilingual,
+  packs: z.array(PackCard),
+  /** 其他语言：我们的日语版和玩家译本，排在兼容包下面。 */
+  langs: obj({ title: Bilingual, packs: z.array(PackCard) }).optional(),
+  more: Bilingual,
+})
 
 export const Credits = obj({
   title: Bilingual,

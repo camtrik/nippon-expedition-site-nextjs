@@ -139,6 +139,38 @@
         }
       },
       {
+        "cover": "cyg",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855064575",
+        "name": {
+          "zh": "合邦就能用兼容包",
+          "en": "Confederation Compatibility"
+        },
+        "tag": {
+          "zh": "搭配 合邦就能用",
+          "en": "For Confederating You Can Get"
+        },
+        "note": {
+          "zh": "合邦白虎之爪能用虎人宫廷和上阳诸军，合邦元伯能用国是。",
+          "en": "Confederate the White Tiger for the Tiger Court and the Armies of Shang-Yang, or Yuan Bo for Matters of State."
+        }
+      },
+      {
+        "cover": "moon",
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857075936",
+        "name": {
+          "zh": "月后使臣兼容包",
+          "en": "Moon Envoys Compatibility"
+        },
+        "tag": {
+          "zh": "搭配 月后使臣：四海行商",
+          "en": "For Moon Envoys: Rogue Trader"
+        },
+        "note": {
+          "zh": "玉海舰队也能用月后使臣的地标，招朱阙卫和青丘狐妖。",
+          "en": "The fleet can use the Moon Envoys landmarks and recruit Zhuque Guards and Qingqiu Fox Demons."
+        }
+      },
+      {
         "cover": "ai",
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3790907897",
         "name": {
@@ -155,6 +187,78 @@
         }
       }
     ],
+    "langs": {
+      "title": {
+        "zh": "其他语言",
+        "en": "Other Languages"
+      },
+      "packs": [
+        {
+          "cover": "ja",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3839996301",
+          "name": {
+            "zh": "远征尼朋 · 日语翻译",
+            "en": "Nippon Expedition · Japanese Translation"
+          },
+          "tag": {
+            "zh": "日语",
+            "en": "Japanese"
+          },
+          "note": {
+            "zh": "我们自己做的日语版。还要订阅日语字体 mod。",
+            "en": "Our own Japanese version. Also needs the Japanese Language MOD for fonts."
+          }
+        },
+        {
+          "cover": "ru",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3819284624",
+          "name": {
+            "zh": "俄语翻译",
+            "en": "Russian Translation"
+          },
+          "tag": {
+            "zh": "俄语 · Garakh",
+            "en": "Russian · Garakh"
+          },
+          "note": {
+            "zh": "玩家做的主 mod 俄语译本。",
+            "en": "A community Russian translation of the main mod."
+          }
+        },
+        {
+          "cover": "ko",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3827639147",
+          "name": {
+            "zh": "韩语翻译",
+            "en": "Korean Translation"
+          },
+          "tag": {
+            "zh": "韩语 · AAA",
+            "en": "Korean · AAA"
+          },
+          "note": {
+            "zh": "玩家做的主 mod 韩语译本。",
+            "en": "A community Korean translation of the main mod."
+          }
+        },
+        {
+          "cover": "uk",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3823328327",
+          "name": {
+            "zh": "乌克兰语翻译",
+            "en": "Ukrainian Translation"
+          },
+          "tag": {
+            "zh": "乌克兰语",
+            "en": "Ukrainian"
+          },
+          "note": {
+            "zh": "玩家做的主 mod 和子 mod 乌克兰语译本。",
+            "en": "A community Ukrainian translation of the main mod and its submods."
+          }
+        }
+      ]
+    },
     "more": {
       "zh": "完整兼容关系与已知冲突",
       "en": "Full compatibility notes and known conflicts"

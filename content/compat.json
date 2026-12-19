@@ -307,6 +307,54 @@
       "tbd": true
     },
     {
+      "key": "cyg",
+      "group": "full",
+      "name": {
+        "zh": "合邦就能用",
+        "en": "Confederating You Can Get"
+      },
+      "short": {
+        "zh": "合邦就能用",
+        "en": "Confederation"
+      },
+      "note": {
+        "zh": "社区兼容包。玉海舰队合邦白虎之爪可获得虎人宫廷与上阳诸军，合邦元伯可获得国是。",
+        "en": "A community patch. When the Jade Sea Fleet confederates the White Tiger it gains the Tiger Court and the Armies of Shang-Yang; confederating Yuan Bo grants Matters of State."
+      },
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2882587644",
+      "via": {
+        "label": {
+          "zh": "合邦就能用兼容包",
+          "en": "Confederation Compatibility"
+        },
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855064575"
+      }
+    },
+    {
+      "key": "moon",
+      "group": "full",
+      "name": {
+        "zh": "月后使臣：四海行商",
+        "en": "Moon Envoys: Rogue Trader"
+      },
+      "short": {
+        "zh": "月后使臣",
+        "en": "Moon Envoys"
+      },
+      "note": {
+        "zh": "社区兼容包。玉海舰队可以使用月后使臣派系的地标，包括其中的兵种和英雄，并能招募朱阙卫与青丘狐妖。",
+        "en": "A community patch. The Jade Sea Fleet can use the Moon Envoys faction's landmarks, including their units and heroes, and can recruit Zhuque Guards and Qingqiu Fox Demons."
+      },
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847263193",
+      "via": {
+        "label": {
+          "zh": "月后使臣兼容包",
+          "en": "Moon Envoys Compatibility"
+        },
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857075936"
+      }
+    },
+    {
       "key": "mct",
       "group": "ok",
       "name": {

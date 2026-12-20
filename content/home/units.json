@@ -62,6 +62,20 @@
             }
           },
           {
+            "slug": "wave-queller-guard",
+            "name": {
+              "zh": "镇澜御卫",
+              "en": "Wave-Queller Guard"
+            }
+          },
+          {
+            "slug": "cloudpiercer-dragon-riders",
+            "name": {
+              "zh": "凌霄龙骧",
+              "en": "Cloudpiercer Dragon Riders"
+            }
+          },
+          {
             "slug": "abyssal-grand-cannon",
             "name": {
               "zh": "沧溟巨炮",
@@ -190,6 +204,13 @@
             }
           },
           {
+            "slug": "tachibana-samidareshu",
+            "name": {
+              "zh": "立花五月雨众",
+              "en": "Tachibana Samidareshu"
+            }
+          },
+          {
             "slug": "yari-cavalry",
             "name": {
               "zh": "枪骑马武士",
@@ -204,6 +225,13 @@
             }
           },
           {
+            "slug": "narukami-retinue",
+            "name": {
+              "zh": "鸣神众",
+              "en": "Narukami Retinue"
+            }
+          },
+          {
             "slug": "misaki-crow",
             "name": {
               "zh": "御先烏",
@@ -215,6 +243,13 @@
             "name": {
               "zh": "麒麟",
               "en": "Kirin"
+            }
+          },
+          {
+            "slug": "kirin-horoshu",
+            "name": {
+              "zh": "麒麟母衣众",
+              "en": "Kirin Horoshu"
             }
           }
         ]

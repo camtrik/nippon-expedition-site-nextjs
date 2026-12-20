@@ -1,0 +1,160 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
+  "unit": "cth_npex_jinjun_kirin_horoshu_0",
+  "name": {
+    "zh": "麒麟母衣众",
+    "en": "Kirin Horoshu"
+  },
+  "desc": {
+    "zh": "背负母衣、驾驭麒麟的精锐武者。他们跨乘神兽疾驰破阵，独角与枪刃间奔涌着惊雷。",
+    "en": "Elite warriors bearing horo cloaks and riding kirin into battle. Astride these divine beasts they charge through enemy lines as thunder surges between horn and spear."
+  },
+  "story": [
+    {
+      "zh": "母衣众历来由大名麾下功勋最著的精锐武士充任，司传令护驾之职；其背负的母衣随疾驰鼓风张开，是主将旗号的象征。而麒麟性情孤高，向来唯正气之师肯相随；及至神兽宫深处的御麟殿落成，方有历代母衣众中最具勇略者得神兽认可，得以与其相随。他们身披黑漆金铠，手执十字长枪与佩刀，与座下神兽心意相通。每当绣有金日纹样的母衣在硝烟中猎猎鼓荡，武者与麒麟便已携着轰鸣的天雷纵横于敌阵深处。",
+      "en": "The Horoshu have always been chosen from among a daimyo's most decorated samurai to serve as messengers and bodyguards; billowing with the wind as they ride, the horo on their backs stands as an emblem of their lord's banner. Proud and aloof, kirin consent to accompany only righteous hosts, and it was not until the Kirin Riders' Hall was raised deep within the Divine Beast Sanctum that the boldest and shrewdest among the Horoshu earned the divine beasts' acceptance and rode alongside them. Clad in black-lacquered gold armour and armed with cross-bladed spears and swords, they move in complete accord with their mounts. Whenever those horo embroidered with golden suns snap and billow through the gunsmoke, rider and kirin are already tearing deep into the enemy's midst amid rolling thunder."
+    }
+  ],
+  "abilities": [
+    {
+      "key": "cth_npex_unit_passive_bushido",
+      "source": "npex",
+      "name": {
+        "zh": "武士道",
+        "en": "Bushido"
+      },
+      "desc": {
+        "zh": "若无法守护应当守护之人，纵使苟活，武士亦与死人无异。",
+        "en": "A samurai who cannot protect those they are duty-bound to protect is no different from the dead, even if they cling to life."
+      },
+      "icon": "cth_npex_unit_passive_bushido.png"
+    },
+    {
+      "key": "cth_npex_unit_passive_kirin_horo",
+      "source": "npex",
+      "name": {
+        "zh": "母衣",
+        "en": "Horo"
+      },
+      "desc": {
+        "zh": "背上鼓风张开的母衣是主将旗号的象征，只要它在硝烟中猎猎作响，身旁的友军便不会轻易退却。",
+        "en": "Billowing on the wind, the horo stands as an emblem of the commander's banner; so long as it snaps above the smoke, nearby allies will not easily give ground."
+      },
+      "icon": "cth_npex_unit_passive_kirin_horo.png"
+    },
+    {
+      "key": "cth_npex_unit_passive_thunder_echo",
+      "source": "npex",
+      "name": {
+        "zh": "天雷回响",
+        "en": "Thunder Echo"
+      },
+      "desc": {
+        "zh": "麒麟振鬃而鸣，天雷循其角端回应，轰击近旁敌阵。",
+        "en": "The Kirin tosses its mane and roars, and heaven's thunder answers at the tip of its horn, crashing down upon the enemy ranks nearby."
+      },
+      "icon": "cth_npex_unit_passive_thunder_echo.png"
+    }
+  ],
+  "attrs": [
+    {
+      "key": "causes_fear",
+      "source": "vanilla",
+      "name": {
+        "zh": "引发恐惧",
+        "en": "Causes Fear"
+      },
+      "desc": {
+        "zh": "这支部队可以对所有敌军部队引发恐惧，令附近敌军遭受领导力惩罚。同时这支部队自身也对恐惧效果免疫。恐惧惩罚不能叠加",
+        "en": "This unit frightens all enemy units, reducing their leadership when nearby. It is also immune to fear. Fear penalties do not stack."
+      },
+      "icon": "causes_fear.png"
+    },
+    {
+      "key": "causes_terror",
+      "source": "vanilla",
+      "name": {
+        "zh": "惊骇敌军",
+        "en": "Causes Terror"
+      },
+      "desc": {
+        "zh": "这支部队可惊骇敌军，令其近战目标溃逃一段时间。对于能够造成惊骇的部队来说，其自身也将免疫恐惧与惊骇效果",
+        "en": "This unit can cause terror, making its melee target rout for a short time. Units that cause terror are immune to terror and fear themselves."
+      },
+      "icon": "causes_terror.png"
+    },
+    {
+      "key": "fatigue_immune",
+      "source": "vanilla",
+      "name": {
+        "zh": "体力充沛",
+        "en": "Perfect Vigour"
+      },
+      "desc": {
+        "zh": "纵使执行的是最令人筋疲力尽的行动，这支部队也永远不会损失体力",
+        "en": "Even when performing the most fatiguing actions, this unit never loses vigour."
+      },
+      "icon": "fatigue_immune.png"
+    },
+    {
+      "key": "glorious_charge",
+      "source": "vanilla",
+      "name": {
+        "zh": "荣光冲锋",
+        "en": "Glorious Charge"
+      },
+      "desc": {
+        "zh": "当冲入敌方部队时：冲锋加成持续时间翻倍敌方部队受到等同于受到侧袭时的领导力惩罚",
+        "en": "When charging into an enemy unit: Charge Bonus duration is doubled. Enemy units take a Leadership penalty as if they have been attacked in the flank."
+      },
+      "icon": "glorious_charge.png"
+    },
+    {
+      "key": "immune_to_psychology",
+      "source": "vanilla",
+      "name": {
+        "zh": "心理免疫",
+        "en": "Immune to Psychology"
+      },
+      "desc": {
+        "zh": "这支部队免疫心理攻击（恐惧与惊骇）",
+        "en": "The unit is immune to psychological attacks (Fear & Terror)."
+      },
+      "icon": "immune_to_psychology.png"
+    },
+    {
+      "key": "strider",
+      "source": "vanilla",
+      "name": {
+        "zh": "地形适性",
+        "en": "Strider"
+      },
+      "desc": {
+        "zh": "这支部队不受因地形导致的速度与战斗惩罚",
+        "en": "Speed and combat penalties caused by terrain are ignored by this unit."
+      },
+      "icon": "strider.png"
+    }
+  ],
+  "stats": {
+    "recruit_cost": 3300,
+    "upkeep_cost": 725,
+    "num_men": 4,
+    "melee_attack": 58,
+    "melee_defence": 46,
+    "charge_bonus": 80,
+    "leadership": 90,
+    "armour": 130,
+    "hp": 2592,
+    "bonus_hp": 2584,
+    "speed": 110,
+    "melee_damage": [
+      140,
+      240
+    ],
+    "melee_interval": 3.8,
+    "bonus_v_large": 20,
+    "resist_magic": 25,
+    "resist_missile": 30
+  }
+}

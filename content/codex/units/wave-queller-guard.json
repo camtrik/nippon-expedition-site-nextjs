@@ -1,0 +1,277 @@
+{
+  "_comment": "来源：mod 仓库 _docs/data/units/镇澜御卫兵种设计.md；兵种名、兵牌短文、图鉴长文由 export:codex 从 loc 生成。",
+  "slug": "wave-queller-guard",
+  "unit": "cth_npex_jinjun_zhenlan_0",
+  "group": "fleet",
+  "kind": "ranged",
+  "role": {
+    "zh": "御前禁军精锐混合步兵 · T5 · 沈长风的贴身女卫",
+    "en": "Imperial Guard elite hybrid infantry · T5 · Shen Changfeng's personal female guard"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "步兵 · 远程为主的混合",
+        "en": "Infantry · hybrid, mainly missile"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "长柄刀（魔法近战，反大型）＋和弓（魔法箭，命中处小范围溅射）",
+        "en": "Glaive (magical melee, anti-large) and bow (magical arrows with small splash on impact)"
+      }
+    },
+    {
+      "k": {
+        "zh": "护甲与盾牌",
+        "en": "Armour and shield"
+      },
+      "v": {
+        "zh": "护甲 110（重甲）；无盾",
+        "en": "Armour 110 (heavy); no shield"
+      }
+    },
+    {
+      "k": {
+        "zh": "训练等级",
+        "en": "Training"
+      },
+      "v": {
+        "zh": "训练有素",
+        "en": "Trained"
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "招募来源",
+        "en": "Recruited from"
+      },
+      "v": {
+        "zh": "沈长风旗舰亲卫营 V「御前凌霄台」",
+        "en": "The High Admiral's Cloudpiercer Deck (tier 5 of Shen Changfeng's flagship Guard chain)"
+      }
+    },
+    {
+      "k": {
+        "zh": "解锁条件",
+        "en": "Unlocked by"
+      },
+      "v": {
+        "zh": "建成御前凌霄台",
+        "en": "Building the High Admiral's Cloudpiercer Deck"
+      }
+    },
+    {
+      "k": {
+        "zh": "招募时间",
+        "en": "Recruitment time"
+      },
+      "v": {
+        "zh": "2 回合（沈长风水师功业 III 阶起，在她的军团中为 1 回合）",
+        "en": "2 turns (1 turn in Shen Changfeng's army from Naval Merit III)"
+      }
+    },
+    {
+      "k": {
+        "zh": "数量限制",
+        "en": "Unit cap"
+      },
+      "v": {
+        "zh": "全派系上限 +2（御前凌霄台提供）",
+        "en": "+2 faction-wide, provided by the High Admiral's Cloudpiercer Deck"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack",
+      "n": {
+        "zh": "魔法攻击",
+        "en": "Magical attacks"
+      }
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "武器威力（基础／破甲）",
+        "en": "Weapon strength (base / AP)"
+      },
+      "stat": "melee_damage"
+    },
+    {
+      "k": {
+        "zh": "对大型单位加成",
+        "en": "Bonus vs. large"
+      },
+      "stat": "bonus_v_large"
+    },
+    {
+      "k": {
+        "zh": "冲锋加成",
+        "en": "Charge bonus"
+      },
+      "stat": "charge_bonus"
+    },
+    {
+      "k": {
+        "zh": "远程武器威力（基础／破甲）",
+        "en": "Missile strength (base / AP)"
+      },
+      "stat": "missile_damage"
+    },
+    {
+      "k": {
+        "zh": "射程",
+        "en": "Range"
+      },
+      "stat": "range"
+    },
+    {
+      "k": {
+        "zh": "弹药",
+        "en": "Ammo"
+      },
+      "stat": "ammo"
+    },
+    {
+      "k": {
+        "zh": "装填时间",
+        "en": "Reload time"
+      },
+      "stat": "reload"
+    },
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour",
+      "n": {
+        "zh": "重甲",
+        "en": "Heavy"
+      }
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "速度",
+        "en": "Speed"
+      },
+      "stat": "speed"
+    },
+    {
+      "k": {
+        "zh": "单模型生命值",
+        "en": "Health per model"
+      },
+      "stat": "hp",
+      "n": {
+        "zh": "{num_men} 人合计 {hp_total}",
+        "en": "{hp_total} across {num_men} guards"
+      }
+    },
+    {
+      "k": {
+        "zh": "人数",
+        "en": "Unit size"
+      },
+      "stat": "num_men"
+    },
+    {
+      "k": {
+        "zh": "法术抗性",
+        "en": "Spell resistance"
+      },
+      "stat": "resist_magic"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "禁军",
+        "en": "Imperial Guard"
+      },
+      "desc": {
+        "zh": "沈长风的贴身女卫",
+        "en": "Shen Changfeng's personal female guard"
+      }
+    },
+    {
+      "name": {
+        "zh": "装备重甲",
+        "en": "Armoured"
+      },
+      "desc": {
+        "zh": "护甲 110",
+        "en": "Armour 110"
+      }
+    },
+    {
+      "name": {
+        "zh": "魔法攻击",
+        "en": "Magical Attacks"
+      },
+      "desc": {
+        "zh": "近战和远程都是魔法伤害",
+        "en": "Both melee and missile attacks are magical"
+      }
+    },
+    {
+      "name": {
+        "zh": "对抗大型单位",
+        "en": "Anti-Large"
+      },
+      "desc": {
+        "zh": "长柄刀对大型单位有加成",
+        "en": "The glaive grants a bonus against large targets"
+      }
+    },
+    {
+      "name": {
+        "zh": "远程溅射",
+        "en": "Missile Splash"
+      },
+      "desc": {
+        "zh": "箭矢命中处有小范围溅射，不伤友军",
+        "en": "Arrows splash in a small area on impact, without harming friendly units"
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_fb_unit_passive_guard_bearing_ex": {
+      "zh": "生命值高于 25% 时常驻：近战攻击 +16、近战防御 +16、近战武器基础与破甲杀伤各 +20%；生命跌破 25% 自动失效",
+      "en": "Always on above 25% health: melee attack +16, melee defence +16, base and armour-piercing melee damage +20%; lost once health drops below 25%"
+    },
+    "wh3_main_unit_passive_battle_harmony_yin": {
+      "zh": "阴阳宁和生效时：速度 +4%、领导力 +4、装填技能 +12",
+      "en": "While in Battle Harmony: speed +4%, leadership +4, reload skill +12"
+    }
+  },
+  "attrsExtra": []
+}

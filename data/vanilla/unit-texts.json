@@ -687,6 +687,76 @@
         "en": "The golden-eyed beasts are rare spirit creatures that dwell on the remote islands and sea cliffs of the deep Jade Sea. Proud and savage, with eyes of cold golden light, they bow only to the bravest of warriors. Their roar can leave the boldest warhorse paralysed with terror, and the riders on their backs are veterans of a hundred battles. Here the fury of the beast and the will of hardened elites become one."
       }
     },
+    "cth_npex_jinjun_kirin_horoshu_0": {
+      "name": {
+        "zh": "麒麟母衣众",
+        "en": "Kirin Horoshu"
+      },
+      "desc": {
+        "zh": "背负母衣、驾驭麒麟的精锐武者。他们跨乘神兽疾驰破阵，独角与枪刃间奔涌着惊雷。",
+        "en": "Elite warriors bearing horo cloaks and riding kirin into battle. Astride these divine beasts they charge through enemy lines as thunder surges between horn and spear."
+      },
+      "story": {
+        "zh": "母衣众历来由大名麾下功勋最著的精锐武士充任，司传令护驾之职；其背负的母衣随疾驰鼓风张开，是主将旗号的象征。而麒麟性情孤高，向来唯正气之师肯相随；及至神兽宫深处的御麟殿落成，方有历代母衣众中最具勇略者得神兽认可，得以与其相随。他们身披黑漆金铠，手执十字长枪与佩刀，与座下神兽心意相通。每当绣有金日纹样的母衣在硝烟中猎猎鼓荡，武者与麒麟便已携着轰鸣的天雷纵横于敌阵深处。",
+        "en": "The Horoshu have always been chosen from among a daimyo's most decorated samurai to serve as messengers and bodyguards; billowing with the wind as they ride, the horo on their backs stands as an emblem of their lord's banner. Proud and aloof, kirin consent to accompany only righteous hosts, and it was not until the Kirin Riders' Hall was raised deep within the Divine Beast Sanctum that the boldest and shrewdest among the Horoshu earned the divine beasts' acceptance and rode alongside them. Clad in black-lacquered gold armour and armed with cross-bladed spears and swords, they move in complete accord with their mounts. Whenever those horo embroidered with golden suns snap and billow through the gunsmoke, rider and kirin are already tearing deep into the enemy's midst amid rolling thunder."
+      }
+    },
+    "cth_npex_jinjun_lingxiao_0": {
+      "name": {
+        "zh": "凌霄龙骧",
+        "en": "Cloudpiercer Dragon Riders"
+      },
+      "desc": {
+        "zh": "自云霄禁卫中严选而出的御前飞骑。自云端俯冲而下，以浪涛与魔雨撕裂敌阵。",
+        "en": "An elite flying guard chosen from the ranks of the Empyrean Guard. Plunging from the clouds, they tear enemy formations apart with crashing waves and magical rain."
+      },
+      "story": {
+        "zh": "唯有久经战阵、驾驭与枪术皆出类拔萃的老兵，方有机会被沈长风召入云帆号上的御前凌霄台，编为「凌霄龙骧」。全队虽仅数骑，所乘却皆是海龙马中极为罕见的高大异种。高空盘旋之际，他们周身凝结的云雾比寻常云霄禁卫更为厚重；一旦收翼俯冲，落地时便会在阵前推起巨浪，云中随之降下密集的魔法水箭，足以正面撕开敌军防线。",
+        "en": "Only battle-tested veterans of peerless skill in both horsemanship and the spear earn Shen Changfeng's summons to the High Admiral's Cloudpiercer Deck aboard the Cloud Sail, there to be inducted into the Cloudpiercer Dragon Riders. Though the unit numbers only a handful of riders, every mount is a rare, towering specimen among Sea Longma. Circling high above the battlefield, they gather far denser storm-clouds than ordinary Empyrean Guard; once they fold their wings and dive, their landing hurls a surging wave across the enemy front while dense volleys of magical water-bolts rain from the clouds, enough to tear a battle line open head-on."
+      }
+    },
+    "cth_npex_jinjun_narukami_0": {
+      "name": {
+        "zh": "鸣神众",
+        "en": "Narukami Retinue"
+      },
+      "desc": {
+        "zh": "身经百战，剑技已臻化境的精锐旗本，磨损的阵羽织是历战之证。",
+        "en": "Battle-hardened elite Hatamoto whose swordsmanship has reached its pinnacle; their frayed jinbaori bear witness to countless campaigns."
+      },
+      "story": {
+        "zh": "雷刃旗本本已是尼朋大名麾下百战余生的近卫，而「鸣神众」则是此脉武道中最为精绝的一支。能入此列者皆是历经百战的老练旗本，所着重铠刀痕斑驳，身披的阵羽织早已在无数次血战与雷火中磨损焦裂。唯有身怀百战之功、剑技已臻化境者，方得登临引雷之峰绝顶的鸣神祭坛，在彻夜不息的雷暴中屹立不动，以血肉之躯承接天威、以天火重淬大太刀。出阵之时，他们头戴白鬃银鬼面，手持雷纹常炽的大太刀。立定迎敌则稳如磐石，纵遇重骑巨兽亦难撼其分毫；突入敌阵则披厚重札甲却迅猛如霆，身随紫电疾进破阵，刀锋所及之处雷劲透甲蚀骨，令敌手肢体麻痹、进退失据。两军阵前，但闻惊雷滚地、见那袭历经雷火磨损的紫纹羽织破阵而来，便知鸣神众已至。",
+        "en": "The Thunderblade Hatamoto are already battle-hardened retainers in the service of Nippon's daimyo, and the Narukami Retinue stands as the finest expression of their martial path. Those admitted to its ranks are seasoned veterans whose heavy armour is scarred by blades and whose jinbaori have been frayed and scorched through countless battles and storms. Only Hatamoto of proven prowess whose swordsmanship has reached its pinnacle may ascend to the Altar of Narukami atop the summit of Thunder-Drawing Peak, standing motionless through an unbroken night of lightning to endure heaven's wrath in the flesh and temper their odachi anew in celestial fire. In battle they wear white-maned silver oni masks and wield odachi ever aglow with lightning. Braced to receive a charge they stand unmoved even against heavy cavalry and great beasts; charging into the fray, they surge forward with the speed of a thunderbolt despite their heavy lamellar armour, cleaving formations amidst violet lightning whose shock pierces steel to numb limbs and rob foes of their footing. When rolling thunder sounds across the field and those scorched, purple-patterned jinbaori tear through the enemy line, all know the Narukami Retinue has arrived."
+      }
+    },
+    "cth_npex_jinjun_tachibana_samidareshu_0": {
+      "name": {
+        "zh": "立花五月雨众",
+        "en": "Tachibana Samidareshu"
+      },
+      "desc": {
+        "zh": "立花家直属的女子铁炮亲卫，改良的铳火如五月梅雨般连绵不息。在家城保卫战中名声大噪后又销声匿迹。",
+        "en": "House Tachibana's personal guard of female teppo warriors, whose modified matchlocks pour forth fire as relentless as early summer rain. After winning renown in the defence of their clan's castle, they vanished from sight."
+      },
+      "story": {
+        "zh": "尼朋铁炮始终受制于火绳铳装填迟缓之弊。立花家当年在鉄守锻冶场深处辟建秘坊「立花铁炮所」，延请铸铳名家改良铳身与药池，以改良的铁炮组成了亲卫队，号「五月雨众」。她们身着黑花具足与深色阵羽织，胸前成排悬配预先定量封好的早合药筒，临阵装填击发一气呵成，射速远非寻常铁炮武士可比。昔年家城保卫战中，五月雨众铅丸如初夏梅雨般倾泻不断，以极少的人数给敌军精锐造成重创。此战令五月雨众声名远扬，然而随着尼朋内战中立花家败亡、铁炮所毁于兵火，这支亲卫也随之销声匿迹。",
+        "en": "Nipponese teppo formations have always suffered from the slow reloading of matchlocks. Years ago, House Tachibana established a hidden workshop, the Tachibana Teppo Foundry, deep within Tetsu Fortress Forge, summoning master gunsmiths to refine the barrel and priming pan and forming a personal guard armed with these improved matchlocks, known as the Samidareshu. Clad in black-patterned armour and dark jinbaori, they wear rows of pre-measured haya-go powder cartridges across their chests, loading and firing in one seamless motion at a pace far beyond ordinary Teppo Samurai. During the defence of their clan's castle, the Samidareshu loosed lead shot as ceaselessly as early summer rain, inflicting heavy losses upon the enemy's finest despite their small numbers. The battle won them widespread renown, yet when House Tachibana fell in the Nipponese civil war and the foundry burned to ruins, this guard vanished from history."
+      }
+    },
+    "cth_npex_jinjun_zhenlan_0": {
+      "name": {
+        "zh": "镇澜御卫",
+        "en": "Wave-Queller Guard"
+      },
+      "desc": {
+        "zh": "自潮汐禁卫中严选而出的御前禁军。她们的水魔法与箭术都已登峰造极。",
+        "en": "An Imperial Guard hand-picked from the Tide Guard. Their mastery of water magic and archery alike has reached its zenith."
+      },
+      "story": {
+        "zh": "潮汐禁卫历来是震旦水师中的精锐，而镇澜御卫则是从禁卫中由沈长风再度挑选出的佼佼者，并以名器「镇澜」赐号。相比寻常潮汐禁卫，镇澜御卫对水魔法的驾驭更为精深。她们射出的箭矢缠绕着蓄势待发的暗流，穿透目标时骤然炸开，浪花席卷。",
+        "en": "The Tide Guard have long stood among the finest warriors of the Cathayan navy, and the Wave-Queller Guard are the elite chosen from their ranks by Shen Changfeng herself, named in honour of her famed relic, the Wave-Queller. Compared to ordinary Tide Guard, their command of water magic runs far deeper. Each arrow they loose is bound with a coiled undercurrent that bursts violently upon piercing its mark, sweeping across nearby foes in a surge of spray."
+      }
+    },
     "cth_npex_kirin_0": {
       "name": {
         "zh": "麒麟",

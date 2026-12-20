@@ -1,0 +1,120 @@
+{
+  "unit": "cth_npex_jinjun_lingxiao_0",
+  "name_cn": "凌霄龙骧",
+  "slug": "cloudpiercer-dragon-riders",
+  "doc": "_docs/data/units/凌霄龙骧兵种设计.md",
+  "abilities": [
+    {
+      "ref": "cth_npex_fb_unit_passive_guard_bearing_ex",
+      "source": "npex"
+    },
+    {
+      "ref": "cth_npex_unit_passive_lingxiao_skywave",
+      "source": "npex"
+    },
+    {
+      "ref": "cth_npex_unit_passive_lingxiao_tidecall",
+      "source": "npex"
+    },
+    {
+      "ref": "wh3_main_unit_passive_battle_harmony_yang",
+      "source": "vanilla"
+    }
+  ],
+  "attributes_from_db": [
+    {
+      "ref": "causes_fear"
+    },
+    {
+      "ref": "fatigue_immune"
+    },
+    {
+      "ref": "flying"
+    },
+    {
+      "ref": "immune_to_psychology"
+    },
+    {
+      "ref": "yang"
+    }
+  ],
+  "traits_from_doc": [
+    {
+      "doc_name": "禁军",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "装备重甲",
+      "ref": "armoured",
+      "section": "特性"
+    },
+    {
+      "doc_name": "魔法攻击",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "对抗大型单位",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "可以飞行",
+      "ref": "flying",
+      "section": "特性"
+    },
+    {
+      "doc_name": "可以飞行",
+      "ref": "flying",
+      "section": "特性"
+    },
+    {
+      "doc_name": "引发恐惧",
+      "ref": "causes_fear",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "心理免疫",
+      "ref": "immune_to_psychology",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "精力充沛",
+      "ref": "fatigue_immune",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "宁和：阳",
+      "ref": "yang",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "攻城者",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    }
+  ],
+  "stats_from_db": {
+    "recruit_cost": 3600,
+    "upkeep_cost": 800,
+    "num_men": 4,
+    "melee_attack": 46,
+    "melee_defence": 34,
+    "charge_bonus": 90,
+    "leadership": 90,
+    "armour": 120,
+    "hp": 2592,
+    "bonus_hp": 2584,
+    "speed": 115,
+    "fly_speed": 133,
+    "melee_damage": [
+      110,
+      250
+    ],
+    "melee_interval": 3.8,
+    "bonus_v_large": 25,
+    "resist_magic": 25,
+    "resist_physical": 10
+  }
+}

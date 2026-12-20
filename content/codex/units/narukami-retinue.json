@@ -1,0 +1,246 @@
+{
+  "_comment": "来源：mod 仓库 _docs/data/units/鸣神众兵种设计.md；兵种名、兵牌短文、图鉴长文由 export:codex 从 loc 生成。",
+  "slug": "narukami-retinue",
+  "unit": "cth_npex_jinjun_narukami_0",
+  "group": "nippon",
+  "kind": "melee",
+  "role": {
+    "zh": "五阶禁军重装步兵，正面破阵 · T5",
+    "en": "Imperial Guard heavy infantry that breaks the line head-on · T5"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "重装步兵 · 近战",
+        "en": "Heavy infantry · melee"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "双手大太刀（魔法近战，侧重破甲，命中附带雷蚀）",
+        "en": "Two-handed ōdachi (magical melee, mostly armour-piercing, with a Thunder Erosion effect on hit)"
+      }
+    },
+    {
+      "k": {
+        "zh": "护甲与盾牌",
+        "en": "Armour and shield"
+      },
+      "v": {
+        "zh": "护甲 130（重甲）；无盾，斩箭术格挡 30% 远程攻击",
+        "en": "Armour 130 (heavy); no shield, but Deflect Shots blocks 30% of missile attacks"
+      }
+    },
+    {
+      "k": {
+        "zh": "训练等级",
+        "en": "Training"
+      },
+      "v": {
+        "zh": "训练有素",
+        "en": "Trained"
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "招募来源",
+        "en": "Recruited from"
+      },
+      "v": {
+        "zh": "引雷之峰二级「鸣神祭坛」",
+        "en": "Altar of Narukami (tier 2 of the Thunder-Drawing Peak)"
+      }
+    },
+    {
+      "k": {
+        "zh": "解锁条件",
+        "en": "Unlocked by"
+      },
+      "v": {
+        "zh": "建成鸣神祭坛",
+        "en": "Building the Altar of Narukami"
+      }
+    },
+    {
+      "k": {
+        "zh": "招募时间",
+        "en": "Recruitment time"
+      },
+      "v": {
+        "zh": "2 回合",
+        "en": "2 turns"
+      }
+    },
+    {
+      "k": {
+        "zh": "数量限制",
+        "en": "Unit cap"
+      },
+      "v": {
+        "zh": "全派系上限 +2（鸣神祭坛提供）",
+        "en": "+2 faction-wide, provided by the Altar of Narukami"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack",
+      "n": {
+        "zh": "魔法攻击",
+        "en": "Magical attacks"
+      }
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "武器威力（基础／破甲）",
+        "en": "Weapon strength (base / AP)"
+      },
+      "stat": "melee_damage"
+    },
+    {
+      "k": {
+        "zh": "冲锋加成",
+        "en": "Charge bonus"
+      },
+      "stat": "charge_bonus"
+    },
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour",
+      "n": {
+        "zh": "重甲",
+        "en": "Heavy"
+      }
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "速度",
+        "en": "Speed"
+      },
+      "stat": "speed"
+    },
+    {
+      "k": {
+        "zh": "单模型生命值",
+        "en": "Health per model"
+      },
+      "stat": "hp",
+      "n": {
+        "zh": "{num_men} 人合计 {hp_total}",
+        "en": "{hp_total} across {num_men} men"
+      }
+    },
+    {
+      "k": {
+        "zh": "人数",
+        "en": "Unit size"
+      },
+      "stat": "num_men"
+    },
+    {
+      "k": {
+        "zh": "法术抗性",
+        "en": "Spell resistance"
+      },
+      "stat": "resist_magic"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "禁军",
+        "en": "Imperial Guard"
+      },
+      "desc": {
+        "zh": "承雷淬刃的百战精锐旗本",
+        "en": "Veteran elite hatamoto whose blades are tempered in thunder"
+      }
+    },
+    {
+      "name": {
+        "zh": "装备重甲",
+        "en": "Armoured"
+      },
+      "desc": {
+        "zh": "护甲 130",
+        "en": "Armour 130"
+      }
+    },
+    {
+      "name": {
+        "zh": "破甲杀伤",
+        "en": "Armour-Piercing"
+      },
+      "desc": {
+        "zh": "大太刀以破甲杀伤为主",
+        "en": "The ōdachi deals mostly armour-piercing damage"
+      }
+    },
+    {
+      "name": {
+        "zh": "斩箭术",
+        "en": "Deflect Shots"
+      },
+      "desc": {
+        "zh": "30% 远程格挡",
+        "en": "Blocks 30% of missile attacks"
+      }
+    },
+    {
+      "name": {
+        "zh": "抵御冲锋（所有冲锋）",
+        "en": "Charge Defence (all)"
+      },
+      "desc": {
+        "zh": "立定迎敌时抵消敌方冲锋加成，不附带冲锋反制",
+        "en": "Negates the enemy's charge bonus when standing, without the Charge Reflection counter"
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_unit_passive_narukami_issen": {
+      "zh": "每次发起冲锋时自动生效，不限次数：冲锋期间移动速度 +40%、冲锋速度 +25%、远程抗性 +15%，引发惊骇、永不败逃",
+      "en": "Takes effect automatically on every charge, with no limit: during the charge, movement speed +40%, charge speed +25%, missile resistance +15%, causes Terror and Unbreakable"
+    },
+    "cth_npex_unit_passive_bushido": {
+      "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+      "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
+    },
+    "cth_npex_unit_passive_blade_unison": {
+      "zh": "生命值高于 25% 时常驻：近战攻击 +10、近战防御 +10，生命跌破 25% 自动失效",
+      "en": "Always on above 25% health: melee attack +10, melee defence +10; lost once health drops below 25%"
+    }
+  },
+  "attrsExtra": []
+}

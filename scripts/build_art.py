@@ -74,6 +74,11 @@ UNITS = {
     "matchlock-ashigaru": "matchlock_ashigaru/matchlock_ashigaru_full.png",
     "bow-ashigaru": "bow_ashigaru/bow_ashigaru_full.png",
     "misaki-crow": "misaki_crow/misaki_crow_full.png",
+    "wave-queller-guard": "jinjun_shen/cards_codex_20261220_r10/zhenlan_r10_bow_a_full.png",
+    "cloudpiercer-dragon-riders": "jinjun_shen/cards_codex_20261220_r12/lingxiao_r12_a1_full.png",
+    "narukami-retinue": "jinjun_nippon/cards_codex_20261220/narukami_r9a_top2_b_full.png",
+    "tachibana-samidareshu": "jinjun_nippon/cards_codex_20261219/teppo_a_full.png",
+    "kirin-horoshu": "jinjun_nippon/cards_codex_20261220/kirin_r3_a_full.png",
 }
 
 # 人物：key -> `_full.png`（12:26 高清兵牌），和兵种一样同一张出人物卡与人物页大图。

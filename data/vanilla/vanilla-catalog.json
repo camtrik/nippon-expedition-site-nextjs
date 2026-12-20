@@ -4369,13 +4369,7 @@
           1,
           "wh2_dlc09_effect_ability_cooldown_djafs_incantation_of_cursed_blades",
           "character_to_character_own",
-          -50.0
-        ],
-        [
-          1,
-          "wh2_dlc09_effect_ability_miscast_djafs_incantation_of_cursed_blades_upgraded",
-          "character_to_character_own",
-          -15.0
+          -30.0
         ],
         [
           1,
@@ -4384,13 +4378,31 @@
           1.0
         ],
         [
-          1,
+          2,
+          "wh2_dlc09_effect_ability_cooldown_djafs_incantation_of_cursed_blades",
+          "character_to_character_own",
+          -50.0
+        ],
+        [
+          2,
+          "wh2_dlc09_effect_ability_miscast_djafs_incantation_of_cursed_blades_upgraded",
+          "character_to_character_own",
+          -15.0
+        ],
+        [
+          2,
+          "wh2_dlc09_effect_ability_overcast_djafs_incantation_of_cursed_blades",
+          "character_to_character_own",
+          1.0
+        ],
+        [
+          2,
           "wh2_dlc09_effect_ability_wom_cost_djafs_incantation_of_cursed_blades",
           "character_to_character_own",
           -1.0
         ],
         [
-          1,
+          2,
           "wh2_dlc09_effect_ability_wom_cost_djafs_incantation_of_cursed_blades_upgraded",
           "character_to_character_own",
           -1.0
@@ -4502,12 +4514,6 @@
           "wh2_dlc09_effect_ability_cooldown_nerus_incantation_of_protection",
           "character_to_character_own",
           -30.0
-        ],
-        [
-          1,
-          "wh2_dlc09_effect_ability_enable_nerus_incantation_of_protection",
-          "character_to_character_own",
-          1.0
         ],
         [
           1,
@@ -5062,11 +5068,8 @@
         "wh2_dlc09_spell_nehekhara_sakhmets_incantation_of_the_skullstorm"
       ]
     },
-    "wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_incantation_of_cursed_blades": {
-      "name": {
-        "zh": "狄迦夫的妖刀咒[HIDDEN]",
-        "en": "Djaf's Incantation of Cursed Blades [HIDDEN]"
-      },
+    "wh2_dlc09_skill_tmb_nehekhara_lore_dummy_0_djafs_neru": {
+      "name": null,
       "desc": null,
       "icon": "icons/battle ui/ability_icons/wh2_dlc09_spell_nehekhara_djafs_incantation_of_cursed_blades.png",
       "effects": [
@@ -5075,10 +5078,17 @@
           "wh2_dlc09_effect_ability_enable_djafs_incantation_of_cursed_blades",
           "character_to_character_own",
           1.0
+        ],
+        [
+          1,
+          "wh2_dlc09_effect_ability_enable_nerus_incantation_of_protection",
+          "character_to_character_own",
+          1.0
         ]
       ],
       "unlocks_abilities": [
-        "wh2_dlc09_spell_nehekhara_djafs_incantation_of_cursed_blades"
+        "wh2_dlc09_spell_nehekhara_djafs_incantation_of_cursed_blades",
+        "wh2_dlc09_spell_nehekhara_nerus_incantation_of_protection"
       ]
     },
     "wh2_dlc09_skill_tmb_personal_10": {
@@ -14061,6 +14071,33 @@
       "desc": {
         "zh": "如果有义务要付款，请放心，这个人会找到解决办法的",
         "en": "If there's duty to be paid, rest assured that this one will find a way around it."
+      },
+      "icon": "icons/campaign ui/skills/wh2_dlc11_smuggler.png",
+      "effects": [
+        [
+          1,
+          "wh_main_effect_agent_movement_range_mod",
+          "character_to_character_own",
+          8.0
+        ],
+        [
+          1,
+          "wh_main_effect_unit_recruitment_points",
+          "force_to_province_own",
+          1.0
+        ]
+      ]
+    },
+    "wh2_dlc11_skill_cst_lord_crime_1_nag": {
+      "name": {
+        "zh": "走私犯",
+        "en": "Smuggler",
+        "_via_tr": true
+      },
+      "desc": {
+        "zh": "如果有义务要付款，请放心，这个人会找到解决办法的",
+        "en": "If there's duty to be paid, rest assured that this one will find a way around it.",
+        "_via_tr": true
       },
       "icon": "icons/campaign ui/skills/wh2_dlc11_smuggler.png",
       "effects": [
@@ -33398,7 +33435,7 @@
         "zh": "无论冬季何时消退，桦树都是最早回青的树木之一，因为它最强的力量便是生命力",
         "en": "Wherever winter retreats, the birch is amongst the first to sprout forth, for its vibrance is its greatest strength."
       },
-      "icon": "icons/campaign ui/skills/character_damage.png",
+      "icon": "icons/campaign ui/skills/battle_charge.png",
       "effects": [
         [
           1,
@@ -33448,7 +33485,7 @@
         "zh": "当柳树的好战面庞得到采纳时，它的枝叶便会垂下重叠，将一切可以造成伤害的袭来之物拒之于外",
         "en": "Once the willow’s warlike aspect is adopted, branches and leaves droop and overlap, absorbing anything that may cause harm."
       },
-      "icon": "icons/campaign ui/skills/character_defence.png",
+      "icon": "icons/campaign ui/skills/character_ward_save.png",
       "effects": [
         [
           1,
@@ -33575,7 +33612,7 @@
         "zh": "虽然战林的精灵们仍然受到自己正为女王而战的魅惑，但这个法术的副作用已受到了压制",
         "en": "Though the wargrove’s Elves remain under the enchanted delusion that they fight for their queen, the spell’s debilitations have been overcome."
       },
-      "icon": "icons/campaign ui/skills/battle_morale.png",
+      "icon": "icons/campaign ui/skills/campaign_military_spending.png",
       "effects": [
         [
           1,
@@ -122431,9 +122468,6 @@
           "agent_to_parent_army_own",
           1.0
         ]
-      ],
-      "unlocks_abilities": [
-        "wh3_dlc29_unit_passive_obliterate_the_weak"
       ]
     },
     "wh3_dlc29_skill_emp_dignitary_shared_priest_of_ulric_campaign_buff": {
@@ -210740,7 +210774,7 @@
         "zh": "鼠人施法者消失在一团绿烟之中，之后又会出现在战场的其他地方",
         "en": "The Skaven caster disappears in a puff of greenish smoke, only to reappear elsewhere on the battlefield."
       },
-      "type": "wh_type_hiding",
+      "type": "wh_type_transform",
       "source_type": "spell",
       "icon": "icons/battle ui/ability_icons/wh2_main_spell_ruin_skitterleap.png"
     },
@@ -210753,7 +210787,7 @@
         "zh": "鼠人施法者消失在一团绿烟之中，之后又会出现在战场的其他地方",
         "en": "The Skaven caster disappears in a puff of greenish smoke, only to reappear elsewhere on the battlefield."
       },
-      "type": "wh_type_hiding",
+      "type": "wh_type_transform",
       "source_type": "spell",
       "icon": "icons/battle ui/ability_icons/wh2_main_spell_ruin_skitterleap.png"
     },
@@ -222704,8 +222738,8 @@
     },
     "wh3_dlc29_army_abilities_stormvermin_menace_below": {
       "name": {
-        "zh": "地底威胁（暴风鼠）",
-        "en": "The Menace Below (Stormvermin)"
+        "zh": "{{tr:unit_abilities_onscreen_name_wh3_dlc29_endgame_crisis_the_vermintide_stormvermin_menace_below_hidden}}",
+        "en": "{{tr:unit_abilities_onscreen_name_wh3_dlc29_endgame_crisis_the_vermintide_stormvermin_menace_below_hidden}}"
       },
       "desc": {
         "zh": "凶猛的暴风鼠发动突袭，通常不会留下任何活口来讲述此事",
@@ -224562,7 +224596,7 @@
     },
     "wh3_dlc29_passive_spell_lightning_strike": {
       "name": {
-        "zh": "闪击战",
+        "zh": "闪电轰击",
         "en": "Lightning Strike"
       },
       "desc": {
@@ -224892,7 +224926,7 @@
         "zh": "灾祸领主消失在一团泛绿烟雾中，随即在战场别处重新现身",
         "en": "The Verminlord disappears in a puff of greenish smoke, only to reappear elsewhere on the battlefield."
       },
-      "type": "wh_type_hiding",
+      "type": "wh_type_transform",
       "source_type": "bound",
       "icon": "icons/battle ui/ability_icons/wh2_main_spell_ruin_skitterleap.png"
     },
@@ -225321,7 +225355,7 @@
     },
     "wh3_dlc29_unit_abilities_lightning_strike": {
       "name": {
-        "zh": "闪击战",
+        "zh": "闪电轰击",
         "en": "Lightning Strike"
       },
       "desc": {
@@ -225699,6 +225733,20 @@
       "type": "wh_type_augment",
       "source_type": "passive",
       "icon": "icons/battle ui/ability_icons/wh3_dlc29_unit_passive_mutant_rush.png"
+    },
+    "wh3_dlc29_unit_passive_nurgling_emergence_25_hidden": {
+      "name": null,
+      "desc": null,
+      "type": "wh_type_summon_unit",
+      "source_type": "passive",
+      "icon": "icons/battle ui/ability_icons/wh3_dlc25_unit_passive_nurgling_emergence.png"
+    },
+    "wh3_dlc29_unit_passive_nurgling_emergence_50_hidden": {
+      "name": null,
+      "desc": null,
+      "type": "wh_type_summon_unit",
+      "source_type": "passive",
+      "icon": "icons/battle ui/ability_icons/wh3_dlc25_unit_passive_nurgling_emergence.png"
     },
     "wh3_dlc29_unit_passive_obliterate_the_weak": {
       "name": {
@@ -263144,7 +263192,7 @@
     "wh2_dlc14_effect_reputation_recruitment_cost_reduction_pestilens": {
       "template": {
         "zh": "招募成本：瘟疫僧、瘟疫祭司、瘟疫利爪投石机、千疫巨釜与烂命鼠部队%+n%",
-        "en": "Recruitment cost: %+n% for Plague Monks and Plagueclaw Catapult units"
+        "en": "Recruitment cost: %+n% for Plague Monks, Plague Priests, Plague Claw Catapult, Cauldron of a Thousand Poxes and Pusbag units"
       },
       "icon": "icons/campaign ui/effect_bundles/treasury.png",
       "icon_negative": "icons/campaign ui/effect_bundles/treasury.png",
@@ -263343,7 +263391,7 @@
     },
     "wh2_dlc14_effect_unit_enable_attribute_immpsy_when_fighting_undead": {
       "template": {
-        "zh": "解锁属性：对抗吸血鬼伯爵、吸血鬼海岸与古墓王时解锁心理免疫技能",
+        "zh": "解锁属性：对抗亡灵派系时解锁心理免疫技能",
         "en": "Attribute: Immune to Psychology when fighting against Undead factions"
       },
       "icon": "icons/campaign ui/effect_bundles/attribute_immune_to_psychology.png",
@@ -273852,7 +273900,10 @@
       "is_positive_value_good": true
     },
     "wh2_dlc17_effect_enable_attribute_perfect_vigour_bst_minotaurs_units": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为牛头怪部队解锁体力充沛技能",
+        "en": "Attribute: Perfect Vigour for Minotaurs units"
+      },
       "icon": "icons/campaign ui/effect_bundles/attribute_fatigue_immune.png",
       "icon_negative": "icons/campaign ui/effect_bundles/attribute_fatigue_immune.png",
       "priority": "4",
@@ -289533,7 +289584,10 @@
       "is_positive_value_good": false
     },
     "wh2_main_effect_force_stat_missile_ap_skv_plagueclaw_warplightning_doomwheel_warpmagma": {
-      "template": null,
+      "template": {
+        "zh": "远程破甲杀伤：瘟疫利爪投石机、次元闪电炮、毁灭巨轮与次元毁灭喷射炮部队%+n",
+        "en": "Armour-piercing missile damage: %+n for Plague Claw Catapult, Warp Lightning Cannon, Doomwheel and Warp-Doom Magma-Cannon units"
+      },
       "icon": "icons/campaign ui/effect_bundles/armour_piercing_ranged.png",
       "icon_negative": "icons/campaign ui/effect_bundles/armour_piercing_ranged.png",
       "priority": "471",
@@ -292255,7 +292309,7 @@
     },
     "wh2_main_effect_skv_warp_unit_recruitment_cost_down": {
       "template": {
-        "zh": "招募成本：次元火焰喷射器、次元闪电炮与毁灭巨轮部队%+n%",
+        "zh": "招募成本：次元火焰喷射器、次元闪电炮、毁灭巨轮与次元毁灭喷射炮部队%+n%",
         "en": "Recruitment cost: %+n% for Warpfire Thrower, Warp Lightning Cannon, Doomwheel and Warp-Doom Magma-Cannon units"
       },
       "icon": "icons/campaign ui/effect_bundles/treasury.png",
@@ -292266,7 +292320,7 @@
     },
     "wh2_main_effect_skv_warp_unit_upkeep_down": {
       "template": {
-        "zh": "维持费：次元火焰喷射器、次元闪电炮与毁灭巨轮部队%+n%",
+        "zh": "维持费：次元火焰喷射器、次元闪电炮、毁灭巨轮与次元毁灭喷射炮部队%+n%",
         "en": "Upkeep: %+n% for Warpfire Thrower, Warp Lightning Cannon, Doomwheel and Warp-Doom Magma-Cannon units"
       },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
@@ -293618,7 +293672,7 @@
     "wh2_main_effect_upkeep_reduction_skv_plague_units": {
       "template": {
         "zh": "维持费：瘟疫僧、瘟疫祭司、瘟疫利爪投石机、千疫巨釜与烂命鼠部队%+n%",
-        "en": "Upkeep: %+n% for Plague Monks, Plague Monk Censer Bearers, Plagueclaw Catapult and Plague Priest units"
+        "en": "Upkeep: %+n% for Plague Monks, Plague Priests, Plague Claw Catapult, Cauldron of a Thousand Poxes and Pusbag units"
       },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
       "icon_negative": "icons/campaign ui/effect_bundles/military_spending.png",
@@ -295356,7 +295410,7 @@
     "wh2_twa03_effect_vigour_loss_reduction_pestilens_units": {
       "template": {
         "zh": "疲劳速率降低：瘟疫僧、瘟疫祭司、瘟疫利爪投石机、千疫巨釜与烂命鼠部队%+n%",
-        "en": "Vigour loss reduction: %+n% for Plague Monks, Plague Censer Bearers, Plague Priests and Plagueclaw Catapult units"
+        "en": "Vigour loss reduction: %+n% for Plague Monks, Plague Priests, Plague Claw Catapult, Cauldron of a Thousand Poxes and Pusbag units"
       },
       "icon": "icons/campaign ui/effect_bundles/vigour.png",
       "icon_negative": "icons/campaign ui/effect_bundles/vigour.png",
@@ -298960,7 +299014,7 @@
     },
     "wh3_dlc20_effect_ability_cloud_of_flies_aspiring_champions": {
       "template": {
-        "zh": "被动技能：野心冠军勇士与纳垢神选者部队获得『蝇之云』",
+        "zh": "被动技能：野心冠军勇士、纳垢神选者与腐毒疫王部队获得『蝇之云』",
         "en": "Passive ability: \"Cloud of Flies\" for Aspiring Champions, Chosen of Nurgle and Putrid Blightkings units"
       },
       "icon": "icons/campaign ui/effect_bundles/general_ability.png",
@@ -309949,7 +310003,7 @@
     },
     "wh3_dlc23_effect_force_stat_leadership_vs_death_and_destruction_factions": {
       "template": {
-        "zh": "领导力：对抗绿皮、斯卡文鼠人、食人魔、古墓王、吸血鬼海岸与吸血鬼伯爵时%+n",
+        "zh": "领导力：对抗绿皮、斯卡文鼠人、食人魔与亡灵派系时%+n",
         "en": "Leadership: %+n when fighting against Greenskins, Skaven, Ogres and Undead factions"
       },
       "icon": "icons/campaign ui/effect_bundles/morale.png",
@@ -329394,7 +329448,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc26_effect_ability_cooldown_eye_of_khorne": {
-      "template": null,
+      "template": {
+        "zh": "冷却速率：『恐虐之眼』%+n%",
+        "en": "Cooldown: %+n% to \"Eye of Khorne\"",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/magic_cooldown.png",
       "icon_negative": "icons/campaign ui/effect_bundles/magic_cooldown.png",
       "priority": "49",
@@ -344089,7 +344147,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc27_effect_force_stat_charge_bonus_vs_undead": {
-      "template": null,
+      "template": {
+        "zh": "冲锋加成：对抗亡灵派系时%+n%",
+        "en": "Charge bonus: %+n% when fighting against Undead factions"
+      },
       "icon": "icons/campaign ui/effect_bundles/charge.png",
       "icon_negative": "icons/campaign ui/effect_bundles/charge.png",
       "priority": "501",
@@ -345657,7 +345718,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc27_effect_force_stat_vigour_loss_reduction_vs_undead": {
-      "template": null,
+      "template": {
+        "zh": "疲劳速率降低：对抗亡灵派系时%+n%",
+        "en": "Vigour loss reduction: %+n% when fighting against Undead Factions"
+      },
       "icon": "icons/campaign ui/effect_bundles/vigour.png",
       "icon_negative": "icons/campaign ui/effect_bundles/vigour.png",
       "priority": "101",
@@ -348140,7 +348204,7 @@
       "template": null,
       "icon": null,
       "icon_negative": null,
-      "priority": "0",
+      "priority": "1",
       "category": "campaign",
       "is_positive_value_good": true
     },
@@ -353351,7 +353415,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_attribute_enable_vanguard_nag_ethereal_infantry": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为灵体步兵部队解锁先锋部署技能",
+        "en": "Attribute: Vanguard Deployment for Ethereal infantry units"
+      },
       "icon": "icons/campaign ui/effect_bundles/attribute_guerrilla_deploy.png",
       "icon_negative": "icons/campaign ui/effect_bundles/attribute_guerrilla_deploy.png",
       "priority": "600",
@@ -353833,7 +353900,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ability_cooldown_arrow_of_kurnous": {
-      "template": null,
+      "template": {
+        "zh": "冷却速率：『库诺斯之箭』%+n%",
+        "en": "Cooldown: %+n% to \"Arrow of Kurnous\"",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/magic_cooldown.png",
       "icon_negative": "icons/campaign ui/effect_bundles/magic_cooldown.png",
       "priority": "605",
@@ -353864,7 +353935,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ability_cooldown_black_ark_bombardments": {
-      "template": null,
+      "template": {
+        "zh": "冷却速率：所有黑色方舟炮击技能%+n%",
+        "en": "Cooldown: %+n% to for all Black Ark bombardment abilities"
+      },
       "icon": "icons/campaign ui/effect_bundles/magic_cooldown.png",
       "icon_negative": "icons/campaign ui/effect_bundles/magic_cooldown.png",
       "priority": "704",
@@ -354277,7 +354351,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ability_cost_lore_of_ice": {
-      "template": null,
+      "template": {
+        "zh": "魔法之风耗费：冰雪系法术%+n",
+        "en": "Winds of Magic cost: %+n for Lore of Ice spells"
+      },
       "icon": "icons/campaign ui/effect_bundles/magic_character.png",
       "icon_negative": "icons/campaign ui/effect_bundles/magic_character.png",
       "priority": "294",
@@ -354601,7 +354678,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_ability_duration_wardens_cage": {
-      "template": null,
+      "template": {
+        "zh": "效果持续：『守望者牢笼』%+n%",
+        "en": "Effect duration: %+n% for \"Warden's Cage\"",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/general_ability.png",
       "icon_negative": "icons/campaign ui/effect_bundles/general_ability.png",
       "priority": "1",
@@ -357540,7 +357621,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_ability_uses_arrow_of_kurnous": {
-      "template": null,
+      "template": {
+        "zh": "技能可用次数：『库诺斯之箭』%+n",
+        "en": "Ability number of uses: %+n for \"Arrow of Kurnous\"",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/general_ability.png",
       "icon_negative": "icons/campaign ui/effect_bundles/general_ability.png",
       "priority": "606",
@@ -358764,7 +358849,7 @@
       "template": null,
       "icon": null,
       "icon_negative": null,
-      "priority": "0",
+      "priority": "1",
       "category": "campaign",
       "is_positive_value_good": true
     },
@@ -359085,7 +359170,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_attribute_enable_devastating_flanker_ksl_melee_cavalry": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为近战骑兵部队解锁致命迂回者技能",
+        "en": "Attribute: Devastating Flanker for Melee cavalry units"
+      },
       "icon": "icons/campaign ui/effect_bundles/devastating_flanker.png",
       "icon_negative": "icons/campaign ui/effect_bundles/devastating_flanker.png",
       "priority": "646",
@@ -359182,7 +359270,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_attribute_enable_flanking_immune_cst_necrofex_colossus": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为死灵巨像部队解锁免疫侧袭技能",
+        "en": "Attribute: Immune to Flanking for Necrofex Colossus units"
+      },
       "icon": "icons/campaign ui/effect_bundles/flanking_immune.png",
       "icon_negative": "icons/campaign ui/effect_bundles/flanking_immune.png",
       "priority": "600",
@@ -359213,7 +359304,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_attribute_enable_glorious_charge_brt_knights": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为骑士部队解锁荣光冲锋技能",
+        "en": "Attribute: Glorious Charge for Knights units"
+      },
       "icon": "icons/campaign ui/effect_bundles/attribute_glorious_charge.png",
       "icon_negative": "icons/campaign ui/effect_bundles/attribute_glorious_charge.png",
       "priority": "603",
@@ -359301,7 +359395,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_attribute_enable_perfect_vigour_ksl_bears": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为熊部队解锁体力充沛技能",
+        "en": "Attribute: Perfect Vigour for Bear units"
+      },
       "icon": "icons/campaign ui/effect_bundles/attribute_fatigue_immune.png",
       "icon_negative": "icons/campaign ui/effect_bundles/attribute_fatigue_immune.png",
       "priority": "620",
@@ -359409,7 +359506,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_attribute_enable_unbreakable_bst_ungor_gor_bestigor_rank7": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为劣角兽、角兽与大角兽部队（至少[[img:rank7]][[/img]]7级）解锁永不战败技能",
+        "en": "Attribute: Unbreakable for Ungor, Gor and Bestigor units ([[img:rank7]][[/img]]Rank 7 and above)",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/attribute_unbreakable.png",
       "icon_negative": "icons/campaign ui/effect_bundles/attribute_unbreakable.png",
       "priority": "320",
@@ -359440,7 +359541,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_attribute_enable_unyielding_assault_bst_ungor_gor_bestigor": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为劣角兽、角兽与大角兽部队解锁不挠袭击技能",
+        "en": "Attribute: Unyielding Assault for Ungor, Gor and Bestigor units"
+      },
       "icon": "icons/campaign ui/effect_bundles/attribute_unyielding_assault.png",
       "icon_negative": "icons/campaign ui/effect_bundles/attribute_unyielding_assault.png",
       "priority": "319",
@@ -359907,7 +360011,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_building_construction_cost_ksl_animal_den_haunted_forest_chains": {
-      "template": null,
+      "template": {
+        "zh": "建筑成本：畜厩序列与闹鬼森林建筑%+n%",
+        "en": "Construction cost: %+n% for Animal Den and Haunted Forest buildings",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/treasury.png",
       "icon_negative": "icons/campaign ui/effect_bundles/treasury.png",
       "priority": "101",
@@ -359937,7 +360045,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_building_construction_cost_mod_geomantic_buildings": {
-      "template": null,
+      "template": {
+        "zh": "建筑成本：灵脉建筑%+n%",
+        "en": "Construction cost: %+n% for Geomantic buildings"
+      },
       "icon": "icons/campaign ui/effect_bundles/treasury.png",
       "icon_negative": "icons/campaign ui/effect_bundles/treasury.png",
       "priority": "101",
@@ -360000,7 +360111,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_building_construction_time_ksl_animal_den_haunted_forest_chains": {
-      "template": null,
+      "template": {
+        "zh": "建筑时间：畜厩序列与闹鬼森林建筑%+n%",
+        "en": "Construction time: %+n% for Animal Den and Haunted Forest buildings",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/construction.png",
       "icon_negative": "icons/campaign ui/effect_bundles/construction.png",
       "priority": "110",
@@ -360710,7 +360825,7 @@
     },
     "wh3_dlc29_effect_construction_time_dwf_military_support_chains": {
       "template": {
-        "zh": "建筑时间：工程学与行会工坊建筑序列%+n%",
+        "zh": "建筑时间：工程学与行会工坊建筑序列%+n",
         "en": "Construction time: %+n for Engineering and Guild Workshops building chains"
       },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
@@ -360721,7 +360836,7 @@
     },
     "wh3_dlc29_effect_construction_time_meat_ogre_camps_town_centre": {
       "template": {
-        "zh": "建筑时间：食人魔营地城镇序列%+n%",
+        "zh": "建筑时间：食人魔营地城镇序列%+n",
         "en": "Construction Time: %+n for Ogre Camp settlement chains"
       },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
@@ -361358,7 +361473,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_def_ritual_cooldown_reduction_anath_raema": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：祭献安埃斯·莱玛%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Sacrifice to Anath Raema",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -361366,7 +361485,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_def_ritual_cooldown_reduction_sacrifice_to_khaine": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：祭献凯恩%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Sacrifice to Khaine",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -361486,7 +361609,7 @@
       "template": null,
       "icon": null,
       "icon_negative": null,
-      "priority": "0",
+      "priority": "1",
       "category": "campaign",
       "is_positive_value_good": true
     },
@@ -361610,7 +361733,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_emp_faction_chose_of_ulric_capacity_count": {
-      "template": null,
+      "template": {
+        "zh": "尤里克神选者部队招募池容量：所有部队%+n",
+        "en": "Chosen of Ulric Units pool capacity: %+n for all units"
+      },
       "icon": "icons/campaign ui/effect_bundles/merc_replen.png",
       "icon_negative": "icons/campaign ui/effect_bundles/merc_replen.png",
       "priority": "650",
@@ -361752,7 +361878,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_enable_attribute_expert_charge_defence_ksl_melee_infantry": {
-      "template": null,
+      "template": {
+        "zh": "解锁属性：为近战步兵部队解锁专擅抵御冲锋技能",
+        "en": "Attribute: Expert Charge Defence for Melee infantry units"
+      },
       "icon": "icons/campaign ui/effect_bundles/charge_reflector.png",
       "icon_negative": "icons/campaign ui/effect_bundles/charge_reflector.png",
       "priority": "645",
@@ -361794,7 +361923,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_enable_frenzy_grn_melee_infantry": {
-      "template": null,
+      "template": {
+        "zh": "被动技能：近战步兵部队获得『狂暴』",
+        "en": "Passive ability: \"Frenzy\" for Melee infantry units"
+      },
       "icon": "icons/campaign ui/effect_bundles/general_ability.png",
       "icon_negative": "icons/campaign ui/effect_bundles/general_ability.png",
       "priority": "600",
@@ -362234,7 +362366,7 @@
     },
     "wh3_dlc29_effect_force_all_campaign_unit_cap_undead": {
       "template": {
-        "zh": "部队容量：吸血鬼亡灵部队%+n%",
+        "zh": "部队容量：吸血鬼亡灵部队%+n",
         "en": "Unit capacity: %+n for Vampiric Undead units"
       },
       "icon": "icons/campaign ui/effect_bundles/unit_capacity.png",
@@ -362257,7 +362389,7 @@
     "wh3_dlc29_effect_force_army_campaign_experience_base_skv_cauldron_of_a_thousand_poxes": {
       "template": {
         "zh": "新募部队等级：千疫巨釜部队%+n",
-        "en": "Recruit rank: %+n for Cauldron of a Thousand units"
+        "en": "Recruit rank: %+n for Cauldron of a Thousand Poxes units"
       },
       "icon": "icons/campaign ui/effect_bundles/experience.png",
       "icon_negative": "icons/campaign ui/effect_bundles/experience.png",
@@ -362591,7 +362723,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_merc_capacity_gifted_units": {
-      "template": null,
+      "template": {
+        "zh": "每支军队赠礼部队容量%+n",
+        "en": "%+n Gifted Unit capacity per army"
+      },
       "icon": "icons/campaign ui/effect_bundles/merc.png",
       "icon_negative": "icons/campaign ui/effect_bundles/merc.png",
       "priority": "900",
@@ -363523,7 +363658,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_battle_healing_cap_vampire_heroes": {
-      "template": null,
+      "template": {
+        "zh": "战斗治疗上限：随军吸血鬼[[img:icon_hero]][[/img]]英雄%+n%",
+        "en": "Battle healing cap: %+n% for embedded Vampire [[img:icon_hero]][[/img]]Heroes"
+      },
       "icon": "icons/campaign ui/effect_bundles/health_character.png",
       "icon_negative": "icons/campaign ui/effect_bundles/health_character.png",
       "priority": "34",
@@ -363751,7 +363889,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_charge_bonus_add_brt_knights": {
-      "template": null,
+      "template": {
+        "zh": "冲锋加成：骑士部队%+n",
+        "en": "Charge bonus: %+n for Knights units"
+      },
       "icon": "icons/campaign ui/effect_bundles/charge.png",
       "icon_negative": "icons/campaign ui/effect_bundles/charge.png",
       "priority": "602",
@@ -364933,7 +365074,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_melee_attack_nur_plaguebearers": {
-      "template": null,
+      "template": {
+        "zh": "近战攻击：纳垢携疫者与神尊携疫者部队%+n",
+        "en": "Melee attack: %+n for Plaguebearers of Nurgle and Exalted Plaguebearers of Nurgle units"
+      },
       "icon": "icons/campaign ui/effect_bundles/melee.png",
       "icon_negative": "icons/campaign ui/effect_bundles/melee.png",
       "priority": "460",
@@ -365018,7 +365162,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_melee_attack_sla_mortal_infantry": {
-      "template": null,
+      "template": {
+        "zh": "近战攻击：色孽掠夺者、色孽混沌勇士与色孽神选者部队%+n",
+        "en": "Melee attack: %+n for Marauders of Slaanesh, Chaos Warriors of Slaanesh and Chosen of Slaanesh units"
+      },
       "icon": "icons/campaign ui/effect_bundles/melee.png",
       "icon_negative": "icons/campaign ui/effect_bundles/melee.png",
       "priority": "431",
@@ -367239,7 +367386,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_ward_save_brt_knights": {
-      "template": null,
+      "template": {
+        "zh": "特殊保护：骑士部队%+n%",
+        "en": "Ward save: %+n% for Knights units"
+      },
       "icon": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "icon_negative": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "priority": "601",
@@ -367259,7 +367409,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_ward_save_cst_necrofex_colossus": {
-      "template": null,
+      "template": {
+        "zh": "特殊保护：死灵巨像部队%+n%",
+        "en": "Ward save: %+n% for Necrofex Colossus units"
+      },
       "icon": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "icon_negative": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "priority": "581",
@@ -367300,7 +367453,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_ward_save_mistwalkers": {
-      "template": null,
+      "template": {
+        "zh": "特殊保护：所有迷雾行者部队%+n%",
+        "en": "Ward save: %+n% for all Mistwalker units"
+      },
       "icon": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "icon_negative": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "priority": "106",
@@ -367420,7 +367576,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_ward_save_wraiths_hexwraiths": {
-      "template": null,
+      "template": {
+        "zh": "特殊保护：石冢缚灵与缚灵骑士部队%n%",
+        "en": "Ward save: %n% for Cairn Wraiths and Hexwraits units"
+      },
       "icon": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "icon_negative": "icons/campaign ui/effect_bundles/resistance_ward_save.png",
       "priority": "2",
@@ -367698,7 +367857,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_force_stat_weapon_strength_rank7_no_char": {
-      "template": null,
+      "template": {
+        "zh": "武器威力：所有部队（至少[[img:rank7]][[/img]]7级）%+n%",
+        "en": "Weapon strength: %+n% for all units ([[img:rank7]][[/img]]Rank 7 and above)",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/weapon_damage.png",
       "icon_negative": "icons/campaign ui/effect_bundles/weapon_damage.png",
       "priority": "461",
@@ -369347,7 +369510,7 @@
     },
     "wh3_dlc29_effect_increased_chivalry_against_all": {
       "template": {
-        "zh": "骑士道：每场对抗野兽人、混沌勇士、混沌矮人、混沌恶魔、黑暗精灵、绿皮、诺斯卡、斯卡文鼠人、古墓王与吸血鬼伯爵的胜利令骑士道%+n",
+        "zh": "骑士道：每场对抗野兽人、混沌勇士、混沌矮人、混沌恶魔、黑暗精灵、绿皮、诺斯卡、斯卡文鼠人与亡灵派系的胜利令骑士道%+n",
         "en": "Chivalry: %+n for every victory against Beastmen, Warriors of Chaos, Chaos Dwarfs, Daemons of Chaos, Dark Elves, Greenskins, Norsca, Skaven and Undead factions"
       },
       "icon": "icons/campaign ui/effect_bundles/chivalry_positive.png",
@@ -369600,7 +369763,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_lzd_ritual_cooldown_reduction_rite_of_sotek": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：索提戈祭礼%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Rite of Sotek",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -369608,7 +369775,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_lzd_ritual_cooldown_reduction_rite_of_tzunki": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：宗奇祭礼%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Rite of Tzunki",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -369616,7 +369787,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_lzd_ritual_cost_tehenhauin_sacrifices_to_sotek": {
-      "template": null,
+      "template": {
+        "zh": "献祭祭品成本：献祭索提戈%+n%",
+        "en": "Sacrificial Offerings cost: %+n% for Sacrifices to Sotek",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/effect_rite.png",
       "icon_negative": "icons/campaign ui/effect_bundles/effect_rite.png",
       "priority": "131",
@@ -369624,7 +369799,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_lzd_tiktaqto_terradon_bombardment_abilities_increase_uses": {
-      "template": null,
+      "template": {
+        "zh": "技能可用次数：所有翼龙轰炸技能%+n",
+        "en": "Ability number of uses: %+n for all Terradon bombardment abilities"
+      },
       "icon": "icons/campaign ui/effect_bundles/general_ability.png",
       "icon_negative": "icons/campaign ui/effect_bundles/general_ability.png",
       "priority": "600",
@@ -369966,7 +370144,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_melee_attack_von_carstein_armies": {
-      "template": null,
+      "template": {
+        "zh": "近战攻击：冯·卡斯坦因吸血鬼领主麾下军队%+n%",
+        "en": "Melee attack: %+n% for armies led by von Carstein Vampire lords"
+      },
       "icon": "icons/campaign ui/effect_bundles/melee.png",
       "icon_negative": "icons/campaign ui/effect_bundles/melee.png",
       "priority": "101",
@@ -369996,7 +370177,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_melee_defence_von_carstein_armies": {
-      "template": null,
+      "template": {
+        "zh": "近战防御：冯·卡斯坦因吸血鬼领主麾下军队%+n%",
+        "en": "Melee defence: %+n% for armies led by von Carstein Vampire lords"
+      },
       "icon": "icons/campaign ui/effect_bundles/defence.png",
       "icon_negative": "icons/campaign ui/effect_bundles/defence.png",
       "priority": "102",
@@ -370048,7 +370232,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_missions_ksl_spirit_essence": {
-      "template": null,
+      "template": {
+        "zh": "灵魂精华：每回合%n",
+        "en": "Spirit Essence: %n per turn",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/spirit_essence.png",
       "icon_negative": "icons/campaign ui/effect_bundles/spirit_essence.png",
       "priority": "1",
@@ -371412,7 +371600,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_nor_ritual_cooldown_reduction_call_the_monstrous_horde": {
-      "template": null,
+      "template": {
+        "zh": "冷却速率：怪兽牧群的呼唤！（三级及以上）%+n回合",
+        "en": "Cooldown: %+n turn(s) for Call the Monstrous Horde! tier 3 and above",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -371719,7 +371911,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_pirate_cove_buildings_income_increase_dummy": {
-      "template": null,
+      "template": {
+        "zh": "海盗黑湾的走私与贸易建筑收入翻倍",
+        "en": "Doubles the income generated by Smuggling & Trade buildings in Pirate Coves"
+      },
       "icon": "icons/campaign ui/effect_bundles/income.png",
       "icon_negative": "icons/campaign ui/effect_bundles/income.png",
       "priority": "670",
@@ -372580,7 +372775,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_raise_dead_recruitment_rank_mod_zombies_skeleton_warriors": {
-      "template": null,
+      "template": {
+        "zh": "新募部队等级：通过驱役亡灵招募的僵尸、骷髅战士与骷髅矛手部队%+n",
+        "en": "Recruit rank: %+n for Zombies, Skeleton Warriors and Skeleton Spearmen units via Raise Dead"
+      },
       "icon": "icons/campaign ui/effect_bundles/experience.png",
       "icon_negative": "icons/campaign ui/effect_bundles/experience.png",
       "priority": "120",
@@ -373137,7 +373335,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_ritual_cooldown_reduction_high_elves_all_rites": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：所有祭礼%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for all Rites"
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -373145,7 +373346,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cooldown_reduction_rite_of_mastery": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：霸权祭礼%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Rite of Mastery",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -373153,7 +373358,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cooldown_reduction_rite_of_resilience": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：韧性祭礼%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Rite of Resilience",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -373161,7 +373370,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cooldown_reduction_rite_of_the_warmaster": {
-      "template": null,
+      "template": {
+        "zh": "祭礼冷却：战帅祭礼%+n回合",
+        "en": "Rite cooldown: %+n turn(s) for Rite of the Warmaster",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -373169,7 +373382,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cooldown_tyrants_demands_tier_3_4": {
-      "template": null,
+      "template": {
+        "zh": "冷却速率：洗黑钱、涉足领域、贿赂与全部收购%+n回合",
+        "en": "Cooldown: %+n turn(s) for Money Launderin', Stompin' Grounds, Bribe, Buyout",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "130",
@@ -373177,7 +373394,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cost_rite_of_allegiance": {
-      "template": null,
+      "template": {
+        "zh": "祭礼成本：效忠祭礼%+n%",
+        "en": "Rite cost: %+n% for Rite of Allegiance",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/effect_rite.png",
       "icon_negative": "icons/campaign ui/effect_bundles/effect_rite.png",
       "priority": "129",
@@ -373185,7 +373406,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cost_rite_of_mastery": {
-      "template": null,
+      "template": {
+        "zh": "祭礼成本：霸权祭礼%+n%",
+        "en": "Rite cost: %+n% for Rite of Mastery",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/effect_rite.png",
       "icon_negative": "icons/campaign ui/effect_bundles/effect_rite.png",
       "priority": "129",
@@ -373193,7 +373418,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cost_rite_of_resilience": {
-      "template": null,
+      "template": {
+        "zh": "祭礼成本：韧性祭礼%+n%",
+        "en": "Rite cost: %+n% for Rite of Resilience",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/effect_rite.png",
       "icon_negative": "icons/campaign ui/effect_bundles/effect_rite.png",
       "priority": "129",
@@ -373201,7 +373430,11 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cost_rite_of_the_warmaster": {
-      "template": null,
+      "template": {
+        "zh": "祭礼成本：战帅祭礼%+n%",
+        "en": "Rite cost: %+n% for Rite of the Warmaster",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/effect_rite.png",
       "icon_negative": "icons/campaign ui/effect_bundles/effect_rite.png",
       "priority": "129",
@@ -373255,7 +373488,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_ritual_cost_tyrants_demands": {
-      "template": null,
+      "template": {
+        "zh": "成本：暴君之令行动%+n%",
+        "en": "Cost: %+n% for Tyrant's Demands actions"
+      },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
       "icon_negative": "icons/campaign ui/effect_bundles/military_spending.png",
       "priority": "129",
@@ -373773,7 +374009,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_sla_dechala_thralls_events": {
-      "template": null,
+      "template": {
+        "zh": "奴工：每回合%+n",
+        "en": "Thralls: %+n per turn",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/icon_thralls_cost.png",
       "icon_negative": "icons/campaign ui/effect_bundles/icon_thralls_cost.png",
       "priority": "700",
@@ -374149,7 +374389,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_unit_cap_bst_monsters": {
-      "template": null,
+      "template": {
+        "zh": "部队容量：%+n\\n怪兽",
+        "en": "Unit capacity: %+n\\nMonsters"
+      },
       "icon": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "icon_negative": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "priority": "900",
@@ -374157,7 +374400,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_unit_cap_tmb_all": {
-      "template": null,
+      "template": {
+        "zh": "部队容量：%+n\\n所有部队",
+        "en": "Unit capacity: %+n\\nAll units"
+      },
       "icon": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "icon_negative": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "priority": "1",
@@ -374165,7 +374411,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_unit_cap_ungor_gor_bestigor": {
-      "template": null,
+      "template": {
+        "zh": "部队容量：%+n\\n劣角兽、角兽与大角兽部队",
+        "en": "Unit capacity: %+n\\nUngor, Gor and Bestigor units"
+      },
       "icon": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "icon_negative": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "priority": "1",
@@ -374691,7 +374940,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_upkeep_cost_reduction_mistwalkers": {
-      "template": null,
+      "template": {
+        "zh": "维持费：所有迷雾行者部队%+n%",
+        "en": "Upkeep: %+n% for all Mistwalker units"
+      },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
       "icon_negative": "icons/campaign ui/effect_bundles/military_spending.png",
       "priority": "105",
@@ -374699,7 +374951,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_upkeep_cost_reduction_rakarth_monsters": {
-      "template": null,
+      "template": {
+        "zh": "维持费：怪兽部队%+n%",
+        "en": "Upkeep: %+n% for Monster units"
+      },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
       "icon_negative": "icons/campaign ui/effect_bundles/military_spending.png",
       "priority": "105",
@@ -375025,7 +375280,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_upkeep_von_carstein_armies": {
-      "template": null,
+      "template": {
+        "zh": "维持费：冯·卡斯坦因吸血鬼领主麾下军队%+n%",
+        "en": "Upkeep: %+n% for armies led by von Carstein Vampire Lords"
+      },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
       "icon_negative": "icons/campaign ui/effect_bundles/military_spending.png",
       "priority": "103",
@@ -375184,7 +375442,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_effect_vmp_construction_time_vegeful_spirits": {
-      "template": null,
+      "template": {
+        "zh": "建筑时间：复仇之魂建筑%+n%",
+        "en": "Construction time: %+n% for Vengeful Spirits buildings"
+      },
       "icon": "icons/campaign ui/effect_bundles/turns.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "103",
@@ -375721,7 +375982,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_effect_xp_gain_increase_vs_contract": {
-      "template": null,
+      "template": {
+        "zh": "对抗合同指定敌人时部队获得经验加倍",
+        "en": "Double experience gain for units when fighting against a Contract enemy"
+      },
       "icon": "icons/campaign ui/effect_bundles/experience.png",
       "icon_negative": "icons/campaign ui/effect_bundles/experience.png",
       "priority": "611",
@@ -376231,6 +376495,14 @@
       "icon": null,
       "icon_negative": null,
       "priority": "100",
+      "category": "campaign",
+      "is_positive_value_good": true
+    },
+    "wh3_dlc29_max_unit_save_chance": {
+      "template": null,
+      "icon": null,
+      "icon_negative": null,
+      "priority": "0",
       "category": "campaign",
       "is_positive_value_good": true
     },
@@ -377064,7 +377336,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_spawning_blessed_chameleon_capacity_count": {
-      "template": null,
+      "template": {
+        "zh": "神佑变色龙与神佑变色龙潜行者的神佑孵化招募池容量：%+n",
+        "en": "Blessed Spawnings pool capacity for Blessed Chameleon Skinks and Blessed Chameleon Stalkers: %+n",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/merc_replen.png",
       "icon_negative": "icons/campaign ui/effect_bundles/merc_replen.png",
       "priority": "11",
@@ -377084,7 +377360,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_spawning_blessed_saurus_warrior_spearmen_capacity_count": {
-      "template": null,
+      "template": {
+        "zh": "神佑蜥人战士（持盾）与神佑蜥人矛兵（持盾）的神佑孵化招募池容量：%+n",
+        "en": "Blessed Spawnings pool capacity for Blessed Saurus Warriors (Shields) and Blessed Saurus Spears (Shields): %+n",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/merc_replen.png",
       "icon_negative": "icons/campaign ui/effect_bundles/merc_replen.png",
       "priority": "11",
@@ -377185,7 +377465,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_unit_cap_vmp_all": {
-      "template": null,
+      "template": {
+        "zh": "部队容量：%+n\\n[[img:bullet_point_white]]所有部队",
+        "en": "Unit capacity: %+n\\n[[img:bullet_point_white]] All units"
+      },
       "icon": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "icon_negative": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "priority": "1",
@@ -377193,7 +377476,11 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_unit_cap_vmp_ethereal": {
-      "template": null,
+      "template": {
+        "zh": "部队容量：%+n\\n[[img:bullet_point_white]]缚灵骑士\\n[[img:bullet_point_white]]石冢缚灵\\n[[img:bullet_point_white]]幽冥引擎",
+        "en": "Unit capacity: %+n\\n[[img:bullet_point_white]] Hexwraiths\\n[[img:bullet_point_white]] Cairn Wraiths\\n[[img:bullet_point_white]] Mortis Engine",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "icon_negative": "icons/campaign ui/effect_bundles/unit_capacity.png",
       "priority": "1",
@@ -377571,7 +377858,10 @@
       "is_positive_value_good": false
     },
     "wh3_dlc29_wef_wild_spirits_capacity_count": {
-      "template": null,
+      "template": {
+        "zh": "荒野精魂招募池容量：所有部队%+n",
+        "en": "Wild Spirits pool capacity: %+n for all units"
+      },
       "icon": "icons/campaign ui/effect_bundles/merc_replen.png",
       "icon_negative": "icons/campaign ui/effect_bundles/merc_replen.png",
       "priority": "680",
@@ -377579,7 +377869,10 @@
       "is_positive_value_good": true
     },
     "wh3_dlc29_wef_wild_spirits_merc_replenishment": {
-      "template": null,
+      "template": {
+        "zh": "荒野精魂招募：所有部队补员概率%+n%",
+        "en": "Wild Spirits recruitment: %+n% replenishment chance for all units"
+      },
       "icon": "icons/campaign ui/effect_bundles/merc_replen.png",
       "icon_negative": "icons/campaign ui/effect_bundles/turns.png",
       "priority": "10",
@@ -407159,7 +407452,7 @@
     },
     "wh3_main_effect_tech_rite_summon_verminlord": {
       "template": {
-        "zh": "使用支配诡谋祭礼后，一位灾祸领主将变为可招募状态",
+        "zh": "使用支配计划祭礼后，一位灾祸领主将变为可招募状态",
         "en": "After using the Dominating Scheme rite, a Verminlord will become available for recruitment"
       },
       "icon": "icons/campaign ui/effect_bundles/army.png",
@@ -431343,7 +431636,11 @@
       "is_positive_value_good": false
     },
     "wh_main_effect_force_all_campaign_upkeep_nagash": {
-      "template": null,
+      "template": {
+        "zh": "维持费：%+n%",
+        "en": "Upkeep: %+n%",
+        "_via_tr": true
+      },
       "icon": "icons/campaign ui/effect_bundles/military_spending.png",
       "icon_negative": "icons/campaign ui/effect_bundles/military_spending.png",
       "priority": "70",
@@ -439197,6 +439494,10 @@
       "en": "\\n([[img:icon_general]][[/img]]Lord)"
     },
     "character_to_army_general_own_army": {
+      "zh": "\\n（己方军队）",
+      "en": "\\n(own army)"
+    },
+    "character_to_army_general_own_army_anywhere": {
       "zh": "\\n（己方军队）",
       "en": "\\n(own army)"
     },

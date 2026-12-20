@@ -1,0 +1,261 @@
+{
+  "_comment": "来源：mod 仓库 _docs/data/units/立花五月雨众兵种设计.md；兵种名、兵牌短文、图鉴长文由 export:codex 从 loc 生成。",
+  "slug": "tachibana-samidareshu",
+  "unit": "cth_npex_jinjun_tachibana_samidareshu_0",
+  "group": "nippon",
+  "kind": "ranged",
+  "role": {
+    "zh": "禁军火器亲卫队，远距离轮射破甲 · 立花家女子铁炮队",
+    "en": "Imperial Guard gunpowder corps that volley-fires armour-piercing shot at long range · House Tachibana's female teppo corps"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "火枪步兵 · 直射远程",
+        "en": "Gunpowder infantry · direct-fire missile"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "短铳身火绳铳（铅丸命中附带碎甲）＋短刀",
+        "en": "Short-barrelled matchlock (shot applies Sunder on hit) and short blade"
+      }
+    },
+    {
+      "k": {
+        "zh": "护甲与盾牌",
+        "en": "Armour and shield"
+      },
+      "v": {
+        "zh": "护甲 90（重甲）；无盾",
+        "en": "Armour 90 (heavy); no shield"
+      }
+    },
+    {
+      "k": {
+        "zh": "训练等级",
+        "en": "Training"
+      },
+      "v": {
+        "zh": "训练有素",
+        "en": "Trained"
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "招募来源",
+        "en": "Recruited from"
+      },
+      "v": {
+        "zh": "鉄守锻冶场二级「立花铁炮所」",
+        "en": "Tachibana Teppo Foundry (tier 2 of the Tetsu Fortress Forge)"
+      }
+    },
+    {
+      "k": {
+        "zh": "解锁条件",
+        "en": "Unlocked by"
+      },
+      "v": {
+        "zh": "建成立花铁炮所",
+        "en": "Building the Tachibana Teppo Foundry"
+      }
+    },
+    {
+      "k": {
+        "zh": "招募时间",
+        "en": "Recruitment time"
+      },
+      "v": {
+        "zh": "1 回合",
+        "en": "1 turn"
+      }
+    },
+    {
+      "k": {
+        "zh": "数量限制",
+        "en": "Unit cap"
+      },
+      "v": {
+        "zh": "全派系上限 +3（立花铁炮所提供）",
+        "en": "+3 faction-wide, provided by the Tachibana Teppo Foundry"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack"
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "武器威力（基础／破甲）",
+        "en": "Weapon strength (base / AP)"
+      },
+      "stat": "melee_damage",
+      "n": {
+        "zh": "短刀",
+        "en": "Short blade"
+      }
+    },
+    {
+      "k": {
+        "zh": "冲锋加成",
+        "en": "Charge bonus"
+      },
+      "stat": "charge_bonus"
+    },
+    {
+      "k": {
+        "zh": "远程武器威力（基础／破甲）",
+        "en": "Missile strength (base / AP)"
+      },
+      "stat": "missile_damage",
+      "n": {
+        "zh": "破甲为主",
+        "en": "Mostly armour-piercing"
+      }
+    },
+    {
+      "k": {
+        "zh": "射程",
+        "en": "Range"
+      },
+      "stat": "range"
+    },
+    {
+      "k": {
+        "zh": "弹药",
+        "en": "Ammo"
+      },
+      "stat": "ammo"
+    },
+    {
+      "k": {
+        "zh": "装填时间",
+        "en": "Reload time"
+      },
+      "stat": "reload"
+    },
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour",
+      "n": {
+        "zh": "重甲",
+        "en": "Heavy"
+      }
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "速度",
+        "en": "Speed"
+      },
+      "stat": "speed"
+    },
+    {
+      "k": {
+        "zh": "单模型生命值",
+        "en": "Health per model"
+      },
+      "stat": "hp",
+      "n": {
+        "zh": "{num_men} 人合计 {hp_total}",
+        "en": "{hp_total} across {num_men} women"
+      }
+    },
+    {
+      "k": {
+        "zh": "人数",
+        "en": "Unit size"
+      },
+      "stat": "num_men"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "禁军",
+        "en": "Imperial Guard"
+      },
+      "desc": {
+        "zh": "立花家的女子铁炮队",
+        "en": "House Tachibana's female teppo corps"
+      }
+    },
+    {
+      "name": {
+        "zh": "装备重甲",
+        "en": "Armoured"
+      },
+      "desc": {
+        "zh": "护甲 90",
+        "en": "Armour 90"
+      }
+    },
+    {
+      "name": {
+        "zh": "破甲杀伤",
+        "en": "Armour-Piercing"
+      },
+      "desc": {
+        "zh": "铅丸以破甲杀伤为主",
+        "en": "The shot deals mostly armour-piercing damage"
+      }
+    },
+    {
+      "name": {
+        "zh": "远程碎甲",
+        "en": "Sundering Shot"
+      },
+      "desc": {
+        "zh": "铅丸命中使目标护甲 −15、远程格挡概率 −10 个百分点，持续 10 秒",
+        "en": "Shot that hits lowers the target's armour by 15 and missile block chance by 10 percentage points for 10 seconds"
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_ability_tachibana_samidare": {
+      "zh": "手动发动，每场 2 次，持续 20 秒、冷却 90 秒：装填技能 +35，基础与破甲远程杀伤各 +25%",
+      "en": "Activated manually, 2 uses per battle, lasting 20 seconds with a 90-second cooldown: reload skill +35, base and armour-piercing missile damage +25%"
+    },
+    "cth_npex_passive_teppo_drill": {
+      "zh": "常驻被动，静止（未移动）时启用：射击精度 +40、装填技能 +10",
+      "en": "Always on while the unit stands still: accuracy +40, reload skill +10"
+    },
+    "cth_npex_unit_passive_bushido": {
+      "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+      "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
+    }
+  },
+  "attrsExtra": []
+}

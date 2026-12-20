@@ -1,0 +1,145 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
+  "unit": "cth_npex_jinjun_narukami_0",
+  "name": {
+    "zh": "鸣神众",
+    "en": "Narukami Retinue"
+  },
+  "desc": {
+    "zh": "身经百战，剑技已臻化境的精锐旗本，磨损的阵羽织是历战之证。",
+    "en": "Battle-hardened elite Hatamoto whose swordsmanship has reached its pinnacle; their frayed jinbaori bear witness to countless campaigns."
+  },
+  "story": [
+    {
+      "zh": "雷刃旗本本已是尼朋大名麾下百战余生的近卫，而「鸣神众」则是此脉武道中最为精绝的一支。能入此列者皆是历经百战的老练旗本，所着重铠刀痕斑驳，身披的阵羽织早已在无数次血战与雷火中磨损焦裂。唯有身怀百战之功、剑技已臻化境者，方得登临引雷之峰绝顶的鸣神祭坛，在彻夜不息的雷暴中屹立不动，以血肉之躯承接天威、以天火重淬大太刀。出阵之时，他们头戴白鬃银鬼面，手持雷纹常炽的大太刀。立定迎敌则稳如磐石，纵遇重骑巨兽亦难撼其分毫；突入敌阵则披厚重札甲却迅猛如霆，身随紫电疾进破阵，刀锋所及之处雷劲透甲蚀骨，令敌手肢体麻痹、进退失据。两军阵前，但闻惊雷滚地、见那袭历经雷火磨损的紫纹羽织破阵而来，便知鸣神众已至。",
+      "en": "The Thunderblade Hatamoto are already battle-hardened retainers in the service of Nippon's daimyo, and the Narukami Retinue stands as the finest expression of their martial path. Those admitted to its ranks are seasoned veterans whose heavy armour is scarred by blades and whose jinbaori have been frayed and scorched through countless battles and storms. Only Hatamoto of proven prowess whose swordsmanship has reached its pinnacle may ascend to the Altar of Narukami atop the summit of Thunder-Drawing Peak, standing motionless through an unbroken night of lightning to endure heaven's wrath in the flesh and temper their odachi anew in celestial fire. In battle they wear white-maned silver oni masks and wield odachi ever aglow with lightning. Braced to receive a charge they stand unmoved even against heavy cavalry and great beasts; charging into the fray, they surge forward with the speed of a thunderbolt despite their heavy lamellar armour, cleaving formations amidst violet lightning whose shock pierces steel to numb limbs and rob foes of their footing. When rolling thunder sounds across the field and those scorched, purple-patterned jinbaori tear through the enemy line, all know the Narukami Retinue has arrived."
+    }
+  ],
+  "abilities": [
+    {
+      "key": "cth_npex_unit_passive_blade_unison",
+      "source": "npex",
+      "name": {
+        "zh": "人剑合一",
+        "en": "Unity of Blade and Self"
+      },
+      "desc": {
+        "zh": "能成为旗本的武士早已在剑术上登峰造极。",
+        "en": "A samurai who has risen to become a hatamoto has already mastered swordsmanship to its very peak."
+      },
+      "icon": "cth_npex_unit_passive_blade_unison.png"
+    },
+    {
+      "key": "cth_npex_unit_passive_bushido",
+      "source": "npex",
+      "name": {
+        "zh": "武士道",
+        "en": "Bushido"
+      },
+      "desc": {
+        "zh": "若无法守护应当守护之人，纵使苟活，武士亦与死人无异。",
+        "en": "A samurai who cannot protect those they are duty-bound to protect is no different from the dead, even if they cling to life."
+      },
+      "icon": "cth_npex_unit_passive_bushido.png"
+    },
+    {
+      "key": "cth_npex_unit_passive_narukami_issen",
+      "source": "npex",
+      "name": {
+        "zh": "鸣神一闪",
+        "en": "Narukami Flash"
+      },
+      "desc": {
+        "zh": "在敌军尚未察觉之际，惊雷与紫电已迎面袭来。",
+        "en": "Before the enemy can even react, rolling thunder and violet lightning are already upon them."
+      },
+      "icon": "cth_npex_unit_passive_narukami_issen.png"
+    }
+  ],
+  "attrs": [
+    {
+      "key": "causes_fear",
+      "source": "vanilla",
+      "name": {
+        "zh": "引发恐惧",
+        "en": "Causes Fear"
+      },
+      "desc": {
+        "zh": "这支部队可以对所有敌军部队引发恐惧，令附近敌军遭受领导力惩罚。同时这支部队自身也对恐惧效果免疫。恐惧惩罚不能叠加",
+        "en": "This unit frightens all enemy units, reducing their leadership when nearby. It is also immune to fear. Fear penalties do not stack."
+      },
+      "icon": "causes_fear.png"
+    },
+    {
+      "key": "charge_defense",
+      "source": "vanilla",
+      "name": {
+        "zh": "专擅抵御冲锋",
+        "en": "Expert Charge Defence"
+      },
+      "desc": {
+        "zh": "当阵列齐整时，这支部队在对抗敌军冲锋时会无视其所有的冲锋加成",
+        "en": "When bracing, this unit negates the charge bonus of any attacker."
+      },
+      "icon": "charge_defense.png"
+    },
+    {
+      "key": "fatigue_immune",
+      "source": "vanilla",
+      "name": {
+        "zh": "体力充沛",
+        "en": "Perfect Vigour"
+      },
+      "desc": {
+        "zh": "纵使执行的是最令人筋疲力尽的行动，这支部队也永远不会损失体力",
+        "en": "Even when performing the most fatiguing actions, this unit never loses vigour."
+      },
+      "icon": "fatigue_immune.png"
+    },
+    {
+      "key": "hide_forest",
+      "source": "vanilla",
+      "name": {
+        "zh": "于森林中隐蔽",
+        "en": "Hide (forest)"
+      },
+      "desc": {
+        "zh": "这支部队可以隐蔽在森林里，除非敌人走到近前，否则他们不会被发现",
+        "en": "This unit can hide in forests until enemy units get too close."
+      },
+      "icon": "hide_forest.png"
+    },
+    {
+      "key": "immune_to_psychology",
+      "source": "vanilla",
+      "name": {
+        "zh": "心理免疫",
+        "en": "Immune to Psychology"
+      },
+      "desc": {
+        "zh": "这支部队免疫心理攻击（恐惧与惊骇）",
+        "en": "The unit is immune to psychological attacks (Fear & Terror)."
+      },
+      "icon": "immune_to_psychology.png"
+    }
+  ],
+  "stats": {
+    "recruit_cost": 2500,
+    "upkeep_cost": 550,
+    "num_men": 60,
+    "melee_attack": 58,
+    "melee_defence": 42,
+    "charge_bonus": 40,
+    "leadership": 90,
+    "armour": 130,
+    "hp": 150,
+    "bonus_hp": 142,
+    "speed": 40,
+    "melee_damage": [
+      15,
+      50
+    ],
+    "melee_interval": 4,
+    "resist_magic": 25
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "_comment": "来源：mod 仓库 _docs/data/units/麒麟母衣众兵种设计.md；兵种名、兵牌短文、图鉴长文由 export:codex 从 loc 生成。",
+  "slug": "kirin-horoshu",
+  "unit": "cth_npex_jinjun_kirin_horoshu_0",
+  "group": "nippon",
+  "kind": "monster",
+  "role": {
+    "zh": "五阶禁军冲击骑兵，冲击敌阵并支援附近友军 · T5",
+    "en": "Imperial Guard shock cavalry that smashes the enemy line and supports nearby allies · T5"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "骑兵（地面怪兽骑兵） · 近战冲击",
+        "en": "Cavalry (ground monstrous cavalry) · melee shock"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "十字枪与佩刀，配合麒麟独角和铁蹄（魔法近战）",
+        "en": "Cross spear and sword, with the kirin's horn and hooves (magical melee)"
+      }
+    },
+    {
+      "k": {
+        "zh": "护甲与盾牌",
+        "en": "Armour and shield"
+      },
+      "v": {
+        "zh": "护甲 130（骑手大铠与麒麟马铠）；无盾，无远程格挡",
+        "en": "Armour 130 (rider's great armour and kirin barding); no shield and no missile block"
+      }
+    },
+    {
+      "k": {
+        "zh": "训练等级",
+        "en": "Training"
+      },
+      "v": {
+        "zh": "训练有素",
+        "en": "Trained"
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "招募来源",
+        "en": "Recruited from"
+      },
+      "v": {
+        "zh": "神兽宫二级「御麟殿」",
+        "en": "Kirin Riders' Hall (tier 2 of the Divine Beast Sanctum)"
+      }
+    },
+    {
+      "k": {
+        "zh": "解锁条件",
+        "en": "Unlocked by"
+      },
+      "v": {
+        "zh": "建成御麟殿",
+        "en": "Building the Kirin Riders' Hall"
+      }
+    },
+    {
+      "k": {
+        "zh": "招募时间",
+        "en": "Recruitment time"
+      },
+      "v": {
+        "zh": "2 回合",
+        "en": "2 turns"
+      }
+    },
+    {
+      "k": {
+        "zh": "数量限制",
+        "en": "Unit cap"
+      },
+      "v": {
+        "zh": "全派系上限 +2（御麟殿提供）",
+        "en": "+2 faction-wide, provided by the Kirin Riders' Hall"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack",
+      "n": {
+        "zh": "魔法攻击",
+        "en": "Magical attacks"
+      }
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "武器威力（基础／破甲）",
+        "en": "Weapon strength (base / AP)"
+      },
+      "stat": "melee_damage"
+    },
+    {
+      "k": {
+        "zh": "对大型单位加成",
+        "en": "Bonus vs. large"
+      },
+      "stat": "bonus_v_large"
+    },
+    {
+      "k": {
+        "zh": "冲锋加成",
+        "en": "Charge bonus"
+      },
+      "stat": "charge_bonus"
+    },
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour",
+      "n": {
+        "zh": "重甲",
+        "en": "Heavy"
+      }
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "速度",
+        "en": "Speed"
+      },
+      "stat": "speed"
+    },
+    {
+      "k": {
+        "zh": "单模型生命值",
+        "en": "Health per model"
+      },
+      "stat": "hp",
+      "n": {
+        "zh": "{num_men} 骑合计 {hp_total}",
+        "en": "{hp_total} across {num_men} riders"
+      }
+    },
+    {
+      "k": {
+        "zh": "人数",
+        "en": "Unit size"
+      },
+      "stat": "num_men"
+    },
+    {
+      "k": {
+        "zh": "法术抗性",
+        "en": "Spell resistance"
+      },
+      "stat": "resist_magic"
+    },
+    {
+      "k": {
+        "zh": "远程抗性",
+        "en": "Missile resistance"
+      },
+      "stat": "resist_missile"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "禁军",
+        "en": "Imperial Guard"
+      },
+      "desc": {
+        "zh": "骑乘麒麟的传令亲卫",
+        "en": "Messenger guards riding kirin"
+      }
+    },
+    {
+      "name": {
+        "zh": "大型战兽",
+        "en": "Large War Beast"
+      },
+      "desc": {
+        "zh": "四骑编制，可参与攻城",
+        "en": "Four mounts per unit; can take part in sieges"
+      }
+    },
+    {
+      "name": {
+        "zh": "近战破甲",
+        "en": "Armour-Piercing Melee"
+      },
+      "desc": {
+        "zh": "近战破甲杀伤 240",
+        "en": "Melee armour-piercing damage 240"
+      }
+    },
+    {
+      "name": {
+        "zh": "迅捷如风",
+        "en": "Very Fast"
+      },
+      "desc": {
+        "zh": "速度 110",
+        "en": "Speed 110"
+      }
+    },
+    {
+      "name": {
+        "zh": "引发惊骇",
+        "en": "Causes Terror"
+      },
+      "desc": {
+        "zh": "冲入敌阵时威慑敌军",
+        "en": "Cows enemies as it charges into their ranks"
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_unit_passive_kirin_horo": {
+      "zh": "光环：35 米内其他友军领导力 +6、近战防御 +4，同名效果不叠加，不影响本队",
+      "en": "Aura: other friendly units within 35 m gain leadership +6 and melee defence +4. The effect does not stack and does not apply to the Horoshu themselves"
+    },
+    "cth_npex_unit_passive_bushido": {
+      "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",
+      "en": "Triggers once per battle when leadership is wavering: base and armour-piercing weapon damage +10%, melee attack +5 and Unbreakable, for 25 seconds"
+    },
+    "cth_npex_unit_passive_thunder_echo": {
+      "zh": "近战中充能，每 15 秒自动召来落雷轰击周围敌军，每战最多 20 次",
+      "en": "Charges while in melee and automatically calls down lightning on nearby enemies every 15 seconds, up to 20 times per battle"
+    }
+  },
+  "attrsExtra": [
+    {
+      "name": {
+        "zh": "攻城者",
+        "en": "Siege Attacker"
+      },
+      "desc": {
+        "zh": "可直接攻击城门，无需等待攻城塔或攻城锤即可发动攻城战",
+        "en": "Can attack gates, so a siege battle can be launched at once without waiting for towers or battering rams"
+      }
+    }
+  ]
+}

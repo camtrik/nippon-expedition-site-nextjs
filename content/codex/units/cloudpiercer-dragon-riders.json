@@ -1,0 +1,279 @@
+{
+  "_comment": "来源：mod 仓库 _docs/data/units/凌霄龙骧兵种设计.md；兵种名、兵牌短文、图鉴长文由 export:codex 从 loc 生成。",
+  "slug": "cloudpiercer-dragon-riders",
+  "unit": "cth_npex_jinjun_lingxiao_0",
+  "group": "fleet",
+  "kind": "monster",
+  "role": {
+    "zh": "少而大的重型飞行骑兵 · T5 · 沈长风的海龙马亲军",
+    "en": "Few but massive heavy flying cavalry · T5 · Shen Changfeng's sea-longma guard"
+  },
+  "type": [
+    {
+      "k": {
+        "zh": "兵种类别",
+        "en": "Class"
+      },
+      "v": {
+        "zh": "骑兵（飞行怪兽骑兵） · 近战",
+        "en": "Cavalry (flying monstrous cavalry) · melee"
+      }
+    },
+    {
+      "k": {
+        "zh": "武器配置",
+        "en": "Equipment"
+      },
+      "v": {
+        "zh": "长枪（魔法近战，破甲为主）",
+        "en": "Lance (magical melee, mostly armour-piercing)"
+      }
+    },
+    {
+      "k": {
+        "zh": "护甲与盾牌",
+        "en": "Armour and shield"
+      },
+      "v": {
+        "zh": "护甲 120（重甲，骑手与坐骑全套披甲）；无盾",
+        "en": "Armour 120 (heavy; rider and mount fully armoured); no shield"
+      }
+    },
+    {
+      "k": {
+        "zh": "训练等级",
+        "en": "Training"
+      },
+      "v": {
+        "zh": "训练有素",
+        "en": "Trained"
+      }
+    }
+  ],
+  "recruit": [
+    {
+      "k": {
+        "zh": "招募来源",
+        "en": "Recruited from"
+      },
+      "v": {
+        "zh": "沈长风旗舰亲卫营 V「御前凌霄台」",
+        "en": "The High Admiral's Cloudpiercer Deck (tier 5 of Shen Changfeng's flagship Guard chain)"
+      }
+    },
+    {
+      "k": {
+        "zh": "解锁条件",
+        "en": "Unlocked by"
+      },
+      "v": {
+        "zh": "建成御前凌霄台",
+        "en": "Building the High Admiral's Cloudpiercer Deck"
+      }
+    },
+    {
+      "k": {
+        "zh": "招募时间",
+        "en": "Recruitment time"
+      },
+      "v": {
+        "zh": "2 回合（沈长风水师功业 III 阶起，在她的军团中为 1 回合）",
+        "en": "2 turns (1 turn in Shen Changfeng's army from Naval Merit III)"
+      }
+    },
+    {
+      "k": {
+        "zh": "数量限制",
+        "en": "Unit cap"
+      },
+      "v": {
+        "zh": "全派系上限 +2（御前凌霄台提供）",
+        "en": "+2 faction-wide, provided by the High Admiral's Cloudpiercer Deck"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "k": {
+        "zh": "近战攻击",
+        "en": "Melee attack"
+      },
+      "stat": "melee_attack",
+      "n": {
+        "zh": "魔法攻击",
+        "en": "Magical attacks"
+      }
+    },
+    {
+      "k": {
+        "zh": "近战防御",
+        "en": "Melee defence"
+      },
+      "stat": "melee_defence"
+    },
+    {
+      "k": {
+        "zh": "武器威力（基础／破甲）",
+        "en": "Weapon strength (base / AP)"
+      },
+      "stat": "melee_damage"
+    },
+    {
+      "k": {
+        "zh": "对大型单位加成",
+        "en": "Bonus vs. large"
+      },
+      "stat": "bonus_v_large"
+    },
+    {
+      "k": {
+        "zh": "冲锋加成",
+        "en": "Charge bonus"
+      },
+      "stat": "charge_bonus"
+    },
+    {
+      "k": {
+        "zh": "护甲",
+        "en": "Armour"
+      },
+      "stat": "armour",
+      "n": {
+        "zh": "重甲",
+        "en": "Heavy"
+      }
+    },
+    {
+      "k": {
+        "zh": "领导力",
+        "en": "Leadership"
+      },
+      "stat": "leadership"
+    },
+    {
+      "k": {
+        "zh": "速度",
+        "en": "Speed"
+      },
+      "stat": "speed",
+      "n": {
+        "zh": "飞行 {fly_speed}",
+        "en": "Flying {fly_speed}"
+      }
+    },
+    {
+      "k": {
+        "zh": "单模型生命值",
+        "en": "Health per model"
+      },
+      "stat": "hp",
+      "n": {
+        "zh": "{num_men} 骑合计 {hp_total}",
+        "en": "{hp_total} across {num_men} riders"
+      }
+    },
+    {
+      "k": {
+        "zh": "人数",
+        "en": "Unit size"
+      },
+      "stat": "num_men"
+    },
+    {
+      "k": {
+        "zh": "法术抗性",
+        "en": "Spell resistance"
+      },
+      "stat": "resist_magic"
+    },
+    {
+      "k": {
+        "zh": "物理抗性",
+        "en": "Physical resistance"
+      },
+      "stat": "resist_physical"
+    }
+  ],
+  "traits": [
+    {
+      "name": {
+        "zh": "禁军",
+        "en": "Imperial Guard"
+      },
+      "desc": {
+        "zh": "沈长风的海龙马亲军",
+        "en": "Shen Changfeng's sea-longma guard"
+      }
+    },
+    {
+      "name": {
+        "zh": "装备重甲",
+        "en": "Armoured"
+      },
+      "desc": {
+        "zh": "护甲 120",
+        "en": "Armour 120"
+      }
+    },
+    {
+      "name": {
+        "zh": "魔法攻击",
+        "en": "Magical Attacks"
+      },
+      "desc": {
+        "zh": "长枪是魔法伤害",
+        "en": "The lance deals magical damage"
+      }
+    },
+    {
+      "name": {
+        "zh": "对抗大型单位",
+        "en": "Anti-Large"
+      },
+      "desc": {
+        "zh": "长枪对大型单位有加成",
+        "en": "The lance grants a bonus against large targets"
+      }
+    },
+    {
+      "name": {
+        "zh": "可以飞行",
+        "en": "Flying"
+      },
+      "desc": {
+        "zh": "能越过地形和城墙",
+        "en": "Flies over terrain and walls"
+      }
+    }
+  ],
+  "effects": {
+    "cth_npex_fb_unit_passive_guard_bearing_ex": {
+      "zh": "生命值高于 25% 时常驻：近战攻击 +16、近战防御 +16、近战武器基础与破甲杀伤各 +20%；生命跌破 25% 自动失效",
+      "en": "Always on above 25% health: melee attack +16, melee defence +16, base and armour-piercing melee damage +20%; lost once health drops below 25%"
+    },
+    "cth_npex_unit_passive_lingxiao_skywave": {
+      "zh": "撞入近战的瞬间自动触发，90 秒冷却：自正前方推出一道浪墙，被扫过的敌军受 40 基础／20 破甲魔法伤害，不伤己方",
+      "en": "Triggers on its own the moment the unit hits melee, with a 90-second cooldown: pushes out a wall of water ahead of the unit, dealing 40 base / 20 armour-piercing magical damage to enemies it sweeps over, never to friendly units"
+    },
+    "cth_npex_unit_passive_lingxiao_tidecall": {
+      "zh": "近战中自动充能，首轮在接战 15 秒后，此后每 15 秒一轮，整场至多 24 轮：每轮在交战敌军周围落下 12 道浪涌，直击 180 破甲魔法伤害，落点周围再溅 10 破甲魔法伤害，不伤己方",
+      "en": "Charges automatically while in melee, the first round after 15 seconds of combat and then one every 15 seconds, at most 24 rounds per battle: each round drops 12 surges around the engaged enemies, each dealing 180 armour-piercing magical damage with 10 armour-piercing splash around the impact, never harming friendly units"
+    },
+    "wh3_main_unit_passive_battle_harmony_yang": {
+      "zh": "阴阳宁和生效时：近战攻击 +4、近战防御 +4、领导力 +4",
+      "en": "While in Battle Harmony: melee attack +4, melee defence +4, leadership +4"
+    }
+  },
+  "attrsExtra": [
+    {
+      "name": {
+        "zh": "攻城者",
+        "en": "Siege Attacker"
+      },
+      "desc": {
+        "zh": "可直接攻击城门，无需等待攻城塔或攻城锤即可发动攻城战",
+        "en": "Can attack gates, so a siege battle can be launched at once without waiting for towers or battering rams"
+      }
+    }
+  ]
+}

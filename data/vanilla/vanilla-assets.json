@@ -86,7 +86,9 @@
         "units/lishan-dual-swords.json",
         "units/lishan-single-sword.json",
         "units/matchlock-ashigaru.json",
+        "units/narukami-retinue.json",
         "units/shiokaze-land-ship.json",
+        "units/tachibana-samidareshu.json",
         "units/tamed-cold-ones.json",
         "units/teppo-samurai.json",
         "units/tide-guard.json",
@@ -127,12 +129,16 @@
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
         "units/axe-guard.json",
+        "units/cloudpiercer-dragon-riders.json",
         "units/hatamoto-raijin.json",
         "units/jinjing-riders.json",
         "units/leviathan.json",
+        "units/narukami-retinue.json",
+        "units/tachibana-samidareshu.json",
         "units/tamed-cold-ones.json",
         "units/teppo-samurai.json",
         "units/tide-guard.json",
+        "units/wave-queller-guard.json",
         "units/yari-samurai.json"
       ]
     },
@@ -177,13 +183,16 @@
         "from": "game ui pack"
       },
       "referenced_by": [
+        "units/cloudpiercer-dragon-riders.json",
         "units/empyrean-guard.json",
         "units/hatamoto-raijin.json",
         "units/jinjing-riders.json",
+        "units/kirin-horoshu.json",
         "units/kirin.json",
         "units/kunikuzushi-oni.json",
         "units/leviathan.json",
         "units/misaki-crow.json",
+        "units/narukami-retinue.json",
         "units/shiokaze-land-ship.json",
         "units/tamed-cold-ones.json"
       ]
@@ -207,6 +216,7 @@
         "from": "game ui pack"
       },
       "referenced_by": [
+        "units/kirin-horoshu.json",
         "units/kirin.json",
         "units/leviathan.json",
         "units/misaki-crow.json"
@@ -232,6 +242,7 @@
       },
       "referenced_by": [
         "units/leviathan.json",
+        "units/narukami-retinue.json",
         "units/yari-ashigaru.json",
         "units/yari-samurai.json"
       ]
@@ -255,7 +266,8 @@
         "from": "game ui pack"
       },
       "referenced_by": [
-        "units/tide-guard.json"
+        "units/tide-guard.json",
+        "units/wave-queller-guard.json"
       ]
     },
     "charge_reflection": {
@@ -278,8 +290,27 @@
       },
       "referenced_by": [
         "units/tide-guard.json",
+        "units/wave-queller-guard.json",
         "units/yari-ashigaru.json",
         "units/yari-samurai.json"
+      ]
+    },
+    "charge_reflector": {
+      "kind": "unit_bullet_point",
+      "source": "vanilla",
+      "name": {
+        "zh": "抵御冲锋（所有冲锋）",
+        "en": "Charge Defence Against All"
+      },
+      "desc": {
+        "zh": "当坚守阵地时，这支部队会无视敌方的所有[[img:icon_charge]][[/img]]冲锋加成",
+        "en": "When standing and bracing against a charge this unit will negate the enemy's [[img:icon_charge]][[/img]]charge bonus."
+      },
+      "icon": null,
+      "has_icon": false,
+      "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
+      "referenced_by": [
+        "units/narukami-retinue.json"
       ]
     },
     "cth_npex_ability_admiral_broadside": {
@@ -505,6 +536,28 @@
         "skills/shen-changfeng.json"
       ]
     },
+    "cth_npex_ability_tachibana_samidare": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "active",
+      "name": {
+        "zh": "五月雨击",
+        "en": "Samidare Volley"
+      },
+      "desc": {
+        "zh": "改良火绳铳随之轰鸣不绝，铅丸如初夏梅雨般倾泻而至。",
+        "en": "Their modified matchlocks thunder without pause, pouring down lead shot like early summer rain."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_ability_tachibana_samidare.png",
+        "size": "59x59"
+      },
+      "referenced_by": [
+        "units/tachibana-samidareshu.json"
+      ]
+    },
     "cth_npex_ability_weapon_master": {
       "kind": "unit_ability",
       "source": "npex",
@@ -598,6 +651,29 @@
         "units/floating-menagerie.json"
       ]
     },
+    "cth_npex_fb_unit_passive_guard_bearing_ex": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "禁卫之仪·云澜化生",
+        "en": "Bearing of the Guard: Cloud and Tide"
+      },
+      "desc": {
+        "zh": "亲军列阵如云，随潮而生；只要战线未崩，便寸步不让。",
+        "en": "The chosen guard stand as one, their unbroken lines rising with the tide."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_fb_unit_passive_guard_bearing_ex.png",
+        "size": "38x38"
+      },
+      "referenced_by": [
+        "units/cloudpiercer-dragon-riders.json",
+        "units/wave-queller-guard.json"
+      ]
+    },
     "cth_npex_longxiang_summon_return": {
       "kind": "unit_ability",
       "source": "npex",
@@ -665,6 +741,7 @@
         "note": "本 mod 原创图标，用 design/source 里已有的那份"
       },
       "referenced_by": [
+        "units/tachibana-samidareshu.json",
         "units/teppo-samurai.json"
       ]
     },
@@ -17670,7 +17747,8 @@
         "note": "本 mod 原创图标，用 design/source 里已有的那份"
       },
       "referenced_by": [
-        "units/hatamoto-raijin.json"
+        "units/hatamoto-raijin.json",
+        "units/narukami-retinue.json"
       ]
     },
     "cth_npex_unit_passive_bushido": {
@@ -17694,6 +17772,9 @@
       },
       "referenced_by": [
         "units/hatamoto-raijin.json",
+        "units/kirin-horoshu.json",
+        "units/narukami-retinue.json",
+        "units/tachibana-samidareshu.json",
         "units/teppo-samurai.json",
         "units/yari-cavalry.json",
         "units/yari-samurai.json"
@@ -17815,6 +17896,28 @@
         "units/yari-ashigaru.json"
       ]
     },
+    "cth_npex_unit_passive_kirin_horo": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "母衣",
+        "en": "Horo"
+      },
+      "desc": {
+        "zh": "背上鼓风张开的母衣是主将旗号的象征，只要它在硝烟中猎猎作响，身旁的友军便不会轻易退却。",
+        "en": "Billowing on the wind, the horo stands as an emblem of the commander's banner; so long as it snaps above the smoke, nearby allies will not easily give ground."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_unit_passive_kirin_horo.png",
+        "size": "38x38"
+      },
+      "referenced_by": [
+        "units/kirin-horoshu.json"
+      ]
+    },
     "cth_npex_unit_passive_lingtao_tidecall": {
       "kind": "unit_ability",
       "source": "npex",
@@ -17837,6 +17940,75 @@
       },
       "referenced_by": [
         "skills/shen-changfeng.json"
+      ]
+    },
+    "cth_npex_unit_passive_lingxiao_skywave": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "怒涛突·凌霄",
+        "en": "Raging Surge: Cloudpiercer"
+      },
+      "desc": {
+        "zh": "海龙马自云中俯冲落地，蹄下掀起一道横贯战线的巨浪。",
+        "en": "The sea-longma come down out of the cloud, and the shock of their landing throws up a wave that runs the length of the line."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/battle ui/ability_icons/wh2_dlc11_spell_deep_tidecall.png",
+        "size": "59x59",
+        "origin": "ui/battle ui/ability_icons",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/cloudpiercer-dragon-riders.json"
+      ]
+    },
+    "cth_npex_unit_passive_lingxiao_tidecall": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "天河倾·凌霄",
+        "en": "The Heavenly River Tips: Cloudpiercer"
+      },
+      "desc": {
+        "zh": "云气从天河倾下。",
+        "en": "Clouds and mist pour down from the Heavenly River."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "nippon_expedition/ui/ability_icons/unit_passive_empyrean_tidecall.png",
+        "size": "38x38",
+        "note": "本 mod 原创图标，用 design/source 里已有的那份"
+      },
+      "referenced_by": [
+        "units/cloudpiercer-dragon-riders.json"
+      ]
+    },
+    "cth_npex_unit_passive_narukami_issen": {
+      "kind": "unit_ability",
+      "source": "npex",
+      "pack": null,
+      "ability_type": "passive",
+      "name": {
+        "zh": "鸣神一闪",
+        "en": "Narukami Flash"
+      },
+      "desc": {
+        "zh": "在敌军尚未察觉之际，惊雷与紫电已迎面袭来。",
+        "en": "Before the enemy can even react, rolling thunder and violet lightning are already upon them."
+      },
+      "icon": {
+        "source": "npex",
+        "file": "icons/npex/cth_npex_unit_passive_narukami_issen.png",
+        "size": "38x38"
+      },
+      "referenced_by": [
+        "units/narukami-retinue.json"
       ]
     },
     "cth_npex_unit_passive_shiokaze_maneuver": {
@@ -17929,6 +18101,7 @@
         "note": "本 mod 原创图标，用 design/source 里已有的那份"
       },
       "referenced_by": [
+        "units/kirin-horoshu.json",
         "units/kirin.json"
       ]
     },
@@ -18989,7 +19162,8 @@
       "has_icon": false,
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
-        "units/hatamoto-raijin.json"
+        "units/hatamoto-raijin.json",
+        "units/narukami-retinue.json"
       ]
     },
     "dodge": {
@@ -19053,10 +19227,15 @@
         "from": "game ui pack"
       },
       "referenced_by": [
+        "units/cloudpiercer-dragon-riders.json",
         "units/empyrean-guard.json",
         "units/hatamoto-raijin.json",
+        "units/kirin-horoshu.json",
         "units/kirin.json",
-        "units/tide-guard.json"
+        "units/narukami-retinue.json",
+        "units/tachibana-samidareshu.json",
+        "units/tide-guard.json",
+        "units/wave-queller-guard.json"
       ]
     },
     "flaming_attacks": {
@@ -19118,6 +19297,7 @@
         "from": "game ui pack"
       },
       "referenced_by": [
+        "units/cloudpiercer-dragon-riders.json",
         "units/empyrean-guard.json",
         "units/misaki-crow.json"
       ]
@@ -19146,6 +19326,28 @@
         "units/jade-sea-sailors.json",
         "units/yari-ashigaru.json",
         "units/yari-samurai.json"
+      ]
+    },
+    "glorious_charge": {
+      "kind": "unit_attribute",
+      "source": "vanilla",
+      "name": {
+        "zh": "荣光冲锋",
+        "en": "Glorious Charge"
+      },
+      "desc": {
+        "zh": "当冲入敌方部队时：\\n[[img:bullet_point]][[/img]][[img:icon_charge]][[/img]]冲锋加成持续时间翻倍\\n[[img:bullet_point]][[/img]]敌方部队受到等同于受到侧袭时的[[img:icon_morale]][[/img]]领导力惩罚",
+        "en": "When charging into an enemy unit:\\n[[img:bullet_point]][[/img]] [[img:icon_charge]][[/img]] Charge Bonus duration is doubled.\\n[[img:bullet_point]][[/img]] Enemy units take a [[img:icon_morale]][[/img]] Leadership penalty as if they have been attacked in the flank."
+      },
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/campaign ui/skills/glorious_charge.png",
+        "size": "72x72",
+        "origin": "ui/campaign ui/skills",
+        "from": "game ui pack"
+      },
+      "referenced_by": [
+        "units/kirin-horoshu.json"
       ]
     },
     "guerrilla_deploy": {
@@ -19203,11 +19405,14 @@
         "units/lishan-dual-swords.json",
         "units/lishan-single-sword.json",
         "units/matchlock-ashigaru.json",
+        "units/narukami-retinue.json",
         "units/shiokaze-armed-company.json",
         "units/shiokaze-hand-cannons.json",
+        "units/tachibana-samidareshu.json",
         "units/tamed-cold-ones.json",
         "units/teppo-samurai.json",
         "units/tide-guard.json",
+        "units/wave-queller-guard.json",
         "units/yari-ashigaru.json",
         "units/yari-samurai.json"
       ]
@@ -19251,10 +19456,15 @@
       "referenced_by": [
         "units/akatsuki-shu-bow.json",
         "units/akatsuki-shu-katana.json",
+        "units/cloudpiercer-dragon-riders.json",
         "units/empyrean-guard.json",
         "units/hatamoto-raijin.json",
+        "units/kirin-horoshu.json",
         "units/kirin.json",
-        "units/tide-guard.json"
+        "units/narukami-retinue.json",
+        "units/tachibana-samidareshu.json",
+        "units/tide-guard.json",
+        "units/wave-queller-guard.json"
       ]
     },
     "master_ambusher": {
@@ -19379,6 +19589,7 @@
         "units/akatsuki-shu-bow.json",
         "units/akatsuki-shu-katana.json",
         "units/jinjing-riders.json",
+        "units/kirin-horoshu.json",
         "units/kirin.json"
       ]
     },
@@ -19418,6 +19629,7 @@
       "icon_missing_reason": "ui_unit_bullet_point_enums.icon_path 为空，图标由兵牌 layout 现画，没有可导出的 PNG 资产",
       "referenced_by": [
         "units/empyrean-guard.json",
+        "units/kirin-horoshu.json",
         "units/kirin.json"
       ]
     },
@@ -34724,6 +34936,7 @@
       },
       "referenced_by": [
         "units/axe-guard.json",
+        "units/cloudpiercer-dragon-riders.json",
         "units/empyrean-guard.json",
         "units/jade-sea-sailors-dual.json",
         "units/jade-sea-sailors.json",
@@ -34757,7 +34970,8 @@
         "units/jade-sea-fleet-gunners.json",
         "units/longxiang-sky-flagship.json",
         "units/mengchong-sky-frigate.json",
-        "units/tide-guard.json"
+        "units/tide-guard.json",
+        "units/wave-queller-guard.json"
       ]
     },
     "wh3_main_unit_passive_defensive_stance": {
@@ -38179,6 +38393,7 @@
       },
       "referenced_by": [
         "units/axe-guard.json",
+        "units/cloudpiercer-dragon-riders.json",
         "units/empyrean-guard.json",
         "units/jade-sea-sailors-dual.json",
         "units/jade-sea-sailors.json",
@@ -38207,7 +38422,8 @@
         "units/abyssal-grand-cannon.json",
         "units/cloud-sail.json",
         "units/jade-sea-fleet-gunners.json",
-        "units/tide-guard.json"
+        "units/tide-guard.json",
+        "units/wave-queller-guard.json"
       ]
     }
   }

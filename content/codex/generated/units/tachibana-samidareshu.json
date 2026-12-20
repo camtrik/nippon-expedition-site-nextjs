@@ -1,0 +1,125 @@
+{
+  "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
+  "unit": "cth_npex_jinjun_tachibana_samidareshu_0",
+  "name": {
+    "zh": "立花五月雨众",
+    "en": "Tachibana Samidareshu"
+  },
+  "desc": {
+    "zh": "立花家直属的女子铁炮亲卫，改良的铳火如五月梅雨般连绵不息。在家城保卫战中名声大噪后又销声匿迹。",
+    "en": "House Tachibana's personal guard of female teppo warriors, whose modified matchlocks pour forth fire as relentless as early summer rain. After winning renown in the defence of their clan's castle, they vanished from sight."
+  },
+  "story": [
+    {
+      "zh": "尼朋铁炮始终受制于火绳铳装填迟缓之弊。立花家当年在鉄守锻冶场深处辟建秘坊「立花铁炮所」，延请铸铳名家改良铳身与药池，以改良的铁炮组成了亲卫队，号「五月雨众」。她们身着黑花具足与深色阵羽织，胸前成排悬配预先定量封好的早合药筒，临阵装填击发一气呵成，射速远非寻常铁炮武士可比。昔年家城保卫战中，五月雨众铅丸如初夏梅雨般倾泻不断，以极少的人数给敌军精锐造成重创。此战令五月雨众声名远扬，然而随着尼朋内战中立花家败亡、铁炮所毁于兵火，这支亲卫也随之销声匿迹。",
+      "en": "Nipponese teppo formations have always suffered from the slow reloading of matchlocks. Years ago, House Tachibana established a hidden workshop, the Tachibana Teppo Foundry, deep within Tetsu Fortress Forge, summoning master gunsmiths to refine the barrel and priming pan and forming a personal guard armed with these improved matchlocks, known as the Samidareshu. Clad in black-patterned armour and dark jinbaori, they wear rows of pre-measured haya-go powder cartridges across their chests, loading and firing in one seamless motion at a pace far beyond ordinary Teppo Samurai. During the defence of their clan's castle, the Samidareshu loosed lead shot as ceaselessly as early summer rain, inflicting heavy losses upon the enemy's finest despite their small numbers. The battle won them widespread renown, yet when House Tachibana fell in the Nipponese civil war and the foundry burned to ruins, this guard vanished from history."
+    }
+  ],
+  "abilities": [
+    {
+      "key": "cth_npex_ability_tachibana_samidare",
+      "source": "npex",
+      "name": {
+        "zh": "五月雨击",
+        "en": "Samidare Volley"
+      },
+      "desc": {
+        "zh": "改良火绳铳随之轰鸣不绝，铅丸如初夏梅雨般倾泻而至。",
+        "en": "Their modified matchlocks thunder without pause, pouring down lead shot like early summer rain."
+      },
+      "icon": "cth_npex_ability_tachibana_samidare.png"
+    },
+    {
+      "key": "cth_npex_passive_teppo_drill",
+      "source": "npex",
+      "name": {
+        "zh": "铁炮操练",
+        "en": "Teppo Drill"
+      },
+      "desc": {
+        "zh": "装填、瞄准、击发，皆有法度。",
+        "en": "Loading, aiming, and firing all follow strict drill."
+      },
+      "icon": "cth_npex_passive_teppo_drill.png"
+    },
+    {
+      "key": "cth_npex_unit_passive_bushido",
+      "source": "npex",
+      "name": {
+        "zh": "武士道",
+        "en": "Bushido"
+      },
+      "desc": {
+        "zh": "若无法守护应当守护之人，纵使苟活，武士亦与死人无异。",
+        "en": "A samurai who cannot protect those they are duty-bound to protect is no different from the dead, even if they cling to life."
+      },
+      "icon": "cth_npex_unit_passive_bushido.png"
+    }
+  ],
+  "attrs": [
+    {
+      "key": "fatigue_immune",
+      "source": "vanilla",
+      "name": {
+        "zh": "体力充沛",
+        "en": "Perfect Vigour"
+      },
+      "desc": {
+        "zh": "纵使执行的是最令人筋疲力尽的行动，这支部队也永远不会损失体力",
+        "en": "Even when performing the most fatiguing actions, this unit never loses vigour."
+      },
+      "icon": "fatigue_immune.png"
+    },
+    {
+      "key": "hide_forest",
+      "source": "vanilla",
+      "name": {
+        "zh": "于森林中隐蔽",
+        "en": "Hide (forest)"
+      },
+      "desc": {
+        "zh": "这支部队可以隐蔽在森林里，除非敌人走到近前，否则他们不会被发现",
+        "en": "This unit can hide in forests until enemy units get too close."
+      },
+      "icon": "hide_forest.png"
+    },
+    {
+      "key": "immune_to_psychology",
+      "source": "vanilla",
+      "name": {
+        "zh": "心理免疫",
+        "en": "Immune to Psychology"
+      },
+      "desc": {
+        "zh": "这支部队免疫心理攻击（恐惧与惊骇）",
+        "en": "The unit is immune to psychological attacks (Fear & Terror)."
+      },
+      "icon": "immune_to_psychology.png"
+    }
+  ],
+  "stats": {
+    "recruit_cost": 1800,
+    "upkeep_cost": 440,
+    "num_men": 60,
+    "melee_attack": 34,
+    "melee_defence": 38,
+    "charge_bonus": 16,
+    "leadership": 90,
+    "armour": 90,
+    "hp": 110,
+    "bonus_hp": 102,
+    "speed": 36,
+    "melee_damage": [
+      22,
+      10
+    ],
+    "melee_interval": 4.2,
+    "missile_damage": [
+      8,
+      28
+    ],
+    "range": 165,
+    "ammo": 30,
+    "reload": 6
+  }
+}

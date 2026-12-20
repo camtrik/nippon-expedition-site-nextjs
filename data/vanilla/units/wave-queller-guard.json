@@ -1,0 +1,120 @@
+{
+  "unit": "cth_npex_jinjun_zhenlan_0",
+  "name_cn": "镇澜御卫",
+  "slug": "wave-queller-guard",
+  "doc": "_docs/data/units/镇澜御卫兵种设计.md",
+  "abilities": [
+    {
+      "ref": "cth_npex_fb_unit_passive_guard_bearing_ex",
+      "source": "npex"
+    },
+    {
+      "ref": "wh3_main_unit_passive_battle_harmony_yin",
+      "source": "vanilla"
+    }
+  ],
+  "attributes_from_db": [
+    {
+      "ref": "charge_defense_vs_large"
+    },
+    {
+      "ref": "charge_reflection"
+    },
+    {
+      "ref": "fatigue_immune"
+    },
+    {
+      "ref": "hide_forest"
+    },
+    {
+      "ref": "immune_to_psychology"
+    },
+    {
+      "ref": "yin"
+    }
+  ],
+  "traits_from_doc": [
+    {
+      "doc_name": "禁军",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "装备重甲",
+      "ref": "armoured",
+      "section": "特性"
+    },
+    {
+      "doc_name": "魔法攻击",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "对抗大型单位",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "远程溅射",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "抵御冲锋（大型部队）",
+      "ref": "charge_defense_vs_large",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "冲锋反制",
+      "ref": "charge_reflection",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "于森林中隐蔽",
+      "ref": "hide_forest",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "心理免疫",
+      "ref": "immune_to_psychology",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "精力充沛",
+      "ref": "fatigue_immune",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "宁和：阴",
+      "ref": "yin",
+      "section": "部队属性"
+    }
+  ],
+  "stats_from_db": {
+    "recruit_cost": 3000,
+    "upkeep_cost": 650,
+    "num_men": 60,
+    "melee_attack": 38,
+    "melee_defence": 34,
+    "charge_bonus": 16,
+    "leadership": 90,
+    "armour": 110,
+    "hp": 115,
+    "bonus_hp": 107,
+    "speed": 36,
+    "melee_damage": [
+      20,
+      40
+    ],
+    "melee_interval": 4,
+    "bonus_v_large": 30,
+    "missile_damage": [
+      12,
+      28
+    ],
+    "range": 180,
+    "ammo": 24,
+    "reload": 8,
+    "resist_magic": 35
+  }
+}

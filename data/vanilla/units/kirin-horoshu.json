@@ -1,0 +1,118 @@
+{
+  "unit": "cth_npex_jinjun_kirin_horoshu_0",
+  "name_cn": "麒麟母衣众",
+  "slug": "kirin-horoshu",
+  "doc": "_docs/data/units/麒麟母衣众兵种设计.md",
+  "abilities": [
+    {
+      "ref": "cth_npex_unit_passive_bushido",
+      "source": "npex"
+    },
+    {
+      "ref": "cth_npex_unit_passive_kirin_horo",
+      "source": "npex"
+    },
+    {
+      "ref": "cth_npex_unit_passive_thunder_echo",
+      "source": "npex"
+    }
+  ],
+  "attributes_from_db": [
+    {
+      "ref": "causes_fear"
+    },
+    {
+      "ref": "causes_terror"
+    },
+    {
+      "ref": "fatigue_immune"
+    },
+    {
+      "ref": "glorious_charge"
+    },
+    {
+      "ref": "immune_to_psychology"
+    },
+    {
+      "ref": "strider"
+    }
+  ],
+  "traits_from_doc": [
+    {
+      "doc_name": "禁军",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "大型战兽",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "破甲杀伤（近战）",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "迅捷如风",
+      "ref": "very_fast",
+      "section": "特性"
+    },
+    {
+      "doc_name": "引发惊骇",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "精力充沛",
+      "ref": "fatigue_immune",
+      "section": "特性"
+    },
+    {
+      "doc_name": "荣光冲锋",
+      "ref": "glorious_charge",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "引发恐惧、引发惊骇",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    },
+    {
+      "doc_name": "心理免疫",
+      "ref": "immune_to_psychology",
+      "section": "部队属性"
+    },
+    {
+      "doc_name": "精力充沛",
+      "ref": "fatigue_immune",
+      "section": "特性"
+    },
+    {
+      "doc_name": "全地形适行",
+      "ref": null,
+      "note": "文档里的写法在原版 loc 里查不到唯一对应，多半是本 mod 自己的说法或派生说明"
+    }
+  ],
+  "stats_from_db": {
+    "recruit_cost": 3300,
+    "upkeep_cost": 725,
+    "num_men": 4,
+    "melee_attack": 58,
+    "melee_defence": 46,
+    "charge_bonus": 80,
+    "leadership": 90,
+    "armour": 130,
+    "hp": 2592,
+    "bonus_hp": 2584,
+    "speed": 110,
+    "melee_damage": [
+      140,
+      240
+    ],
+    "melee_interval": 3.8,
+    "bonus_v_large": 20,
+    "resist_magic": 25,
+    "resist_missile": 30
+  }
+}

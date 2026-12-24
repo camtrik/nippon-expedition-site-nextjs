@@ -7,6 +7,7 @@ tags: [yinyin-compat]
 
 You only need this mod if you are also subscribed to **[Roar of the Jade Sea: Yin-Yin, the Sea Dragon](https://steamcommunity.com/sharedfiles/filedetails/?id=2989226363)**.
 
+- 2026-12-25 Updated for the Jade Sea Fleet's new faction slot in Nippon Expedition 2.0.0. Still works in older saves.
 - 2026-12-13 Shen Changfeng's flagship building slots lowered along with the main mod: 13 → 11 (new campaigns only).
 - 2026-10-09 Fixed Yin-Yin crashing on launch since 9.0.
 - 2026-10-09 Fixed Yin-Yin's armies being unable to encamp after you confederate her.

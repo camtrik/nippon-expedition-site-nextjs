@@ -38,8 +38,8 @@
           "en": "For Nippon, Land of the Rising Sun"
         },
         "note": {
-          "zh": "两个 mod 一起用时各占一个阵营位，尼朋兵种的招募建筑也补上了。要开新档。",
-          "en": "Both mods get their own faction slot, and the Nippon recruitment buildings are filled in. Needs a new campaign."
+          "zh": "两个 mod 一起用时必须装，还会补上尼朋兵种的招募建筑。没开 NRS 时存的旧档，不要中途加上。",
+          "en": "Required when you run both mods. Also fills in the Nippon recruitment buildings. Don't add them to a save started without NRS."
         }
       },
       {
@@ -118,8 +118,8 @@
           "en": "For WH3 Tech-tree Combination"
         },
         "note": {
-          "zh": "那个 mod 的震旦科技支线，玉海舰队也能点。",
-          "en": "The fleet can research that mod's Cathay tech branch."
+          "zh": "玉海舰队的自制兵种也能吃到那条震旦科技支线的加成。1.6.1 及以前开的战役还要靠它显示支线。",
+          "en": "The fleet's own units get the bonuses of that mod's Cathay tech branch. Campaigns from 1.6.1 or earlier also need it to show the branch."
         }
       },
       {

@@ -71,8 +71,8 @@
         "en": "IEE"
       },
       "note": {
-        "zh": "尼朋地图、开局布局与胜利目标都建在 IEE 上。",
-        "en": "The Nippon map, the starting layout and the victory objectives are all built on IEE."
+        "zh": "尼朋地图、开局布局、胜利目标和玉海舰队的专属阵营位都建在 IEE 上。需要最新版，IEE 没更新时选将界面不会出现玉海舰队。",
+        "en": "The Nippon map, the starting layout, the victory objectives and the fleet's own faction slot all rely on IEE. The latest version is required: with an outdated IEE, the fleet does not appear on the lord selection screen."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3007996493"
     },
@@ -88,8 +88,8 @@
         "en": "MIXER"
       },
       "note": {
-        "zh": "玉海舰队借用 MIXER 的一个预留阵营位运行。",
-        "en": "The Jade Sea Fleet runs in one of MIXER's reserved faction slots."
+        "zh": "必须订阅。1.6.1 及以前的存档可以继续玩，仍使用 MIXER 预留的阵营位。将来的版本会停止支持这些存档，届时会提前说明。",
+        "en": "Required. Saves from 1.6.1 and earlier can be continued and stay on MIXER's reserved faction slot. A future version will drop support for them, and this will be announced in advance."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2859968660"
     },
@@ -129,8 +129,8 @@
         "en": "NRS"
       },
       "note": {
-        "zh": "两者借用同一个阵营位，直接同开会互相顶掉传奇领主。装上兼容包后玉海舰队改用另一个阵营位，并补上一系列尼朋兵种招募建筑。⚠️ 需要新开存档。",
-        "en": "Both mods use the same faction slot, so running them together makes each overwrite the other's legendary lord. With the patch the Jade Sea Fleet moves to another slot, and a series of Nippon recruitment buildings is added. ⚠️ Needs a new campaign."
+        "zh": "同时使用时必须订阅兼容包。新战役里两边各用自己的阵营位，兼容包还补上一系列尼朋兵种招募建筑。⚠️ 没开 NRS 时存的旧档，不要中途加上 NRS 和兼容包，否则科技树会丢失。",
+        "en": "The patch is required when running both mods. In new campaigns each mod uses its own faction slot, and the patch also adds a series of Nippon recruitment buildings. ⚠️ Do not add NRS and the patch to a save that was started without NRS, or the technology tree will be lost."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3770643554",
       "via": {
@@ -225,8 +225,8 @@
         "en": "Tech-tree Combination"
       },
       "note": {
-        "zh": "把该 mod 给震旦做的那条 73 节点支线接进玉海舰队的科技面板。",
-        "en": "Brings that mod's 73-node Cathay branch into the Jade Sea Fleet's technology panel."
+        "zh": "玉海舰队的自制兵种会吃到该 mod 震旦支线的加成。1.6.1 及以前开的战役还要靠兼容包显示整条支线，新战役自带。",
+        "en": "The fleet's own units gain the bonuses of that mod's Cathay branch. Campaigns started on 1.6.1 or earlier also need the patch to show the branch; new campaigns already have it."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3117083206",
       "via": {
@@ -421,22 +421,6 @@
         "en": "A standalone unit and character pack for players using MIXER without IEE. Choose either this pack or the main Nippon Expedition mod."
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3831125635"
-    },
-    {
-      "key": "mixer_slot",
-      "group": "conflict",
-      "name": {
-        "zh": "占用同一 MIXER 借位槽的 mod",
-        "en": "Mods using the same MIXER slot"
-      },
-      "short": {
-        "zh": "同一借位槽",
-        "en": "Same MIXER slot"
-      },
-      "note": {
-        "zh": "本 mod 借用 MIXER 预留槽位 `mixer_nip_nipponese_expedition` 运行，与占用同一槽位的 mod 冲突。",
-        "en": "This mod runs on the MIXER reserved slot `mixer_nip_nipponese_expedition` and conflicts with any mod that uses the same slot."
-      }
     },
     {
       "key": "nippon_owners",

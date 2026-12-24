@@ -7,6 +7,7 @@ tags: [wwd-compat]
 
 You only need this mod if you are also subscribed to **[Walking with Dragons (DEER24 Cathay)](https://steamcommunity.com/sharedfiles/filedetails/?id=2789903784)**.
 
+- 2026-12-25 Updated for the Jade Sea Fleet's new faction slot in Nippon Expedition 2.0.0. Still works in older saves.
 - 2026-12-24 Walking with Dragons' Imperial Guard bonuses now apply to the five new Imperial Guard units, and its melee bonuses for the sea guards also apply to the Wave-Queller Guard.
 - 2026-10-19 New event chain, **Aid for Fu-Chow**: once Serena's Chapter I is complete, if Fu-Chow has fallen to a foreign enemy and the treasury holds at least 5000, the *Fu-Chow in Peril* dilemma appears.
     - Choose **Relieve Fu-Chow**: 5000 is deducted; you gain Supply Line Support for 1 turn and Forces Sent to Aid for 5 turns. A Fleet Admiral's army (5 Jade Sea Warriors, 5 Fleet Gunners, 1 Abyssal Grand Cannon) appears off Fu-Chow, war is declared on its current owner, and the *Retake Fu-Chow* mission is issued.

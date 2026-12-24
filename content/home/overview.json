@@ -77,8 +77,8 @@
           "en": "Required"
         },
         "note": {
-          "zh": "提供尼朋和其他新区域的地图。",
-          "en": "Provides the map of Nippon and the other new regions."
+          "zh": "提供尼朋和其他新区域的地图，还有玉海舰队的专属阵营位。要用最新版。",
+          "en": "Provides the map of Nippon and the other new regions, plus the Jade Sea Fleet's own faction slot. Needs the latest version."
         }
       },
       {
@@ -112,8 +112,8 @@
           "en": "Required"
         },
         "note": {
-          "zh": "玉海舰队占的是 MIXER 预留的阵营位。",
-          "en": "The Jade Sea Fleet takes one of MIXER's reserved faction slots."
+          "zh": "1.6.1 及以前的存档还在用它预留的阵营位。",
+          "en": "Saves from 1.6.1 and earlier still use its reserved faction slot."
         }
       },
       {

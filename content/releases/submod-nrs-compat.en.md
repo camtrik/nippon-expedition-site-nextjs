@@ -7,6 +7,8 @@ tags: [nrs-compat]
 
 You only need this mod if you are also subscribed to **[Nippon, Land of the Rising Sun](https://steamcommunity.com/sharedfiles/filedetails/?id=3770643554)**.
 
+- 2026-12-25 Updated for Nippon Expedition 2.0.0: in new campaigns each mod uses its own faction slot, with no slot swap. Campaigns started earlier with this patch stay on the slot they used and can be continued.
+    - ⚠️ Do not add NRS and this patch to a Jade Sea Fleet save that was started without NRS, or the technology tree will be lost.
 - 2026-12-24 Synced with Nippon Expedition 1.6.1: base faction potential of the AI-controlled Jade Sea Fleet 210 → 270.
 - 2026-12-13 Updated for Nippon Expedition 1.5.0: factions in swapped slots can also use the Star and Moon Compass and the help panel pages.
 - 2026-11-22 Other Cathay factions permanently unlock the corresponding Nippon recruitment buildings when they, a military ally, or one of their vassals holds the required settlement.

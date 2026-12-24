@@ -473,8 +473,8 @@
   "tree": {
     "subject": "yin-ling",
     "note": {
-      "zh": "68 个节点：1 条个人专属线「御兽之道」、1 条深渊与生命混合法术线、5 种专属坐骑与顶栏技能，其余为震旦通用线。",
-      "en": "68 nodes in total: her unique Path of the Beastmaster line, a hybrid Lore of the Deep & Life spell line, 5 unique mounts and top-row passives, plus standard Cathayan lines."
+      "zh": "69 个节点：1 条个人专属线「御兽之道」、1 条深渊与生命混合法术线、5 种专属坐骑与顶栏技能，其余为震旦通用线。",
+      "en": "69 nodes in total: her unique Path of the Beastmaster line, a hybrid Lore of the Deep & Life spell line, 5 unique mounts and top-row passives, plus standard Cathayan lines."
     },
     "branches": [
       {
@@ -507,8 +507,8 @@
           "en": "Mounts & Unique Skills"
         },
         "sub": {
-          "zh": "顶栏 · 5 种海兽与灵兽坐骑及「依食于野」",
-          "en": "Top row · 5 sea-beast and spirit mounts plus Living Off the Land"
+          "zh": "顶栏 · 5 种海兽与灵兽坐骑、「依食于野」与「登峰造极」",
+          "en": "Top row · 5 sea-beast and spirit mounts, Living Off the Land and Beyond the Summit"
         }
       }
     ]

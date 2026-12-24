@@ -3015,6 +3015,7 @@
         "skills/ibuki-lord.json",
         "skills/ibuki.json",
         "skills/miko.json",
+        "skills/ryuka.json",
         "skills/samurai-taisho-black.json",
         "skills/samurai-taisho.json",
         "skills/sayo-lord.json",
@@ -3024,7 +3025,8 @@
         "skills/shen-changfeng.json",
         "skills/tachibana-naotora-lord.json",
         "skills/tachibana-naotora.json",
-        "skills/ye-qingshuang.json"
+        "skills/ye-qingshuang.json",
+        "skills/yin-ling.json"
       ],
       "effects": [
         {
@@ -11449,12 +11451,12 @@
           "scope": "general_to_force_own",
           "value": 10.0,
           "text": {
-            "zh": "冲锋加成：麒麟部队+10\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Charge bonus: +10 for Kirin units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "冲锋加成：麒麟与麒麟母衣众部队+10\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Charge bonus: +10 for Kirin and Kirin Horoshu units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "冲锋加成：麒麟部队%+n",
-            "en": "Charge bonus: %+n for Kirin units"
+            "zh": "冲锋加成：麒麟与麒麟母衣众部队%+n",
+            "en": "Charge bonus: %+n for Kirin and Kirin Horoshu units"
           },
           "priority": 500,
           "icon": {
@@ -11472,12 +11474,12 @@
           "scope": "general_to_force_own",
           "value": 6.0,
           "text": {
-            "zh": "近战攻击：麒麟部队+6\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Melee attack: +6 for Kirin units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "近战攻击：麒麟与麒麟母衣众部队+6\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Melee attack: +6 for Kirin and Kirin Horoshu units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "近战攻击：麒麟部队%+n",
-            "en": "Melee attack: %+n for Kirin units"
+            "zh": "近战攻击：麒麟与麒麟母衣众部队%+n",
+            "en": "Melee attack: %+n for Kirin and Kirin Horoshu units"
           },
           "priority": 500,
           "icon": {
@@ -11495,12 +11497,12 @@
           "scope": "general_to_force_own",
           "value": 4.0,
           "text": {
-            "zh": "近战防御：麒麟部队+4\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Melee defence: +4 for Kirin units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "近战防御：麒麟与麒麟母衣众部队+4\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Melee defence: +4 for Kirin and Kirin Horoshu units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "近战防御：麒麟部队%+n",
-            "en": "Melee defence: %+n for Kirin units"
+            "zh": "近战防御：麒麟与麒麟母衣众部队%+n",
+            "en": "Melee defence: %+n for Kirin and Kirin Horoshu units"
           },
           "priority": 500,
           "icon": {
@@ -14454,12 +14456,12 @@
           "scope": "general_to_force_own",
           "value": 10.0,
           "text": {
-            "zh": "武器威力：潮汐禁卫与云霄禁卫部队+10%\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Weapon strength: +10% for Tide Guard and Empyrean Guard\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "武器威力：潮汐禁卫、镇澜御卫、云霄禁卫与凌霄龙骧部队+10%\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Weapon strength: +10% for Tide Guard, Wave-Queller Guard, Empyrean Guard and Cloudpiercer Dragon Riders\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "武器威力：潮汐禁卫与云霄禁卫部队%+n%",
-            "en": "Weapon strength: %+n% for Tide Guard and Empyrean Guard"
+            "zh": "武器威力：潮汐禁卫、镇澜御卫、云霄禁卫与凌霄龙骧部队%+n%",
+            "en": "Weapon strength: %+n% for Tide Guard, Wave-Queller Guard, Empyrean Guard and Cloudpiercer Dragon Riders"
           },
           "priority": 461,
           "icon": {
@@ -14477,12 +14479,12 @@
           "scope": "general_to_force_own",
           "value": 10.0,
           "text": {
-            "zh": "远程威力：潮汐禁卫部队+10%\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Missile strength: +10% for Tide Guard\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "远程威力：潮汐禁卫与镇澜御卫部队+10%\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Missile strength: +10% for Tide Guard and Wave-Queller Guard\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "远程威力：潮汐禁卫部队%+n%",
-            "en": "Missile strength: %+n% for Tide Guard"
+            "zh": "远程威力：潮汐禁卫与镇澜御卫部队%+n%",
+            "en": "Missile strength: %+n% for Tide Guard and Wave-Queller Guard"
           },
           "priority": 540,
           "icon": {
@@ -16117,12 +16119,12 @@
           "scope": "agent_to_parent_army_own",
           "value": 15.0,
           "text": {
-            "zh": "武器威力：雷刃旗本部队+15%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
-            "en": "Weapon strength: +15% for Thunderblade Hatamoto units\\n([[img:icon_hero]][[/img]]Hero's army)"
+            "zh": "武器威力：雷刃旗本与鸣神众部队+15%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Weapon strength: +15% for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_hero]][[/img]]Hero's army)"
           },
           "template": {
-            "zh": "武器威力：雷刃旗本部队%+n%",
-            "en": "Weapon strength: %+n% for Thunderblade Hatamoto units"
+            "zh": "武器威力：雷刃旗本与鸣神众部队%+n%",
+            "en": "Weapon strength: %+n% for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 461,
           "icon": {
@@ -16140,12 +16142,12 @@
           "scope": "agent_to_parent_army_own",
           "value": 10.0,
           "text": {
-            "zh": "冲锋加成：雷刃旗本部队+10\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
-            "en": "Charge bonus: +10 for Thunderblade Hatamoto units\\n([[img:icon_hero]][[/img]]Hero's army)"
+            "zh": "冲锋加成：雷刃旗本与鸣神众部队+10\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Charge bonus: +10 for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_hero]][[/img]]Hero's army)"
           },
           "template": {
-            "zh": "冲锋加成：雷刃旗本部队%+n",
-            "en": "Charge bonus: %+n for Thunderblade Hatamoto units"
+            "zh": "冲锋加成：雷刃旗本与鸣神众部队%+n",
+            "en": "Charge bonus: %+n for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 500,
           "icon": {
@@ -16163,12 +16165,12 @@
           "scope": "agent_to_parent_army_own",
           "value": 8.0,
           "text": {
-            "zh": "特殊保护：雷刃旗本部队+8%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
-            "en": "Ward save: +8% for Thunderblade Hatamoto units\\n([[img:icon_hero]][[/img]]Hero's army)"
+            "zh": "特殊保护：雷刃旗本与鸣神众部队+8%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Ward save: +8% for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_hero]][[/img]]Hero's army)"
           },
           "template": {
-            "zh": "特殊保护：雷刃旗本部队%+n%",
-            "en": "Ward save: %+n% for Thunderblade Hatamoto units"
+            "zh": "特殊保护：雷刃旗本与鸣神众部队%+n%",
+            "en": "Ward save: %+n% for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 500,
           "icon": {
@@ -16186,12 +16188,12 @@
           "scope": "agent_to_parent_army_own",
           "value": 20.0,
           "text": {
-            "zh": "移动速度：雷刃旗本部队+20%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
-            "en": "Speed: +20% for Thunderblade Hatamoto units\\n([[img:icon_hero]][[/img]]Hero's army)"
+            "zh": "移动速度：雷刃旗本与鸣神众部队+20%\\n（[[img:icon_hero]][[/img]]英雄所在军队）",
+            "en": "Speed: +20% for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_hero]][[/img]]Hero's army)"
           },
           "template": {
-            "zh": "移动速度：雷刃旗本部队%+n%",
-            "en": "Speed: %+n% for Thunderblade Hatamoto units"
+            "zh": "移动速度：雷刃旗本与鸣神众部队%+n%",
+            "en": "Speed: %+n% for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 500,
           "icon": {
@@ -16259,12 +16261,12 @@
           "scope": "general_to_force_own",
           "value": 15.0,
           "text": {
-            "zh": "武器威力：雷刃旗本部队+15%\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Weapon strength: +15% for Thunderblade Hatamoto units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "武器威力：雷刃旗本与鸣神众部队+15%\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Weapon strength: +15% for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "武器威力：雷刃旗本部队%+n%",
-            "en": "Weapon strength: %+n% for Thunderblade Hatamoto units"
+            "zh": "武器威力：雷刃旗本与鸣神众部队%+n%",
+            "en": "Weapon strength: %+n% for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 461,
           "icon": {
@@ -16282,12 +16284,12 @@
           "scope": "general_to_force_own",
           "value": 10.0,
           "text": {
-            "zh": "冲锋加成：雷刃旗本部队+10\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Charge bonus: +10 for Thunderblade Hatamoto units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "冲锋加成：雷刃旗本与鸣神众部队+10\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Charge bonus: +10 for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "冲锋加成：雷刃旗本部队%+n",
-            "en": "Charge bonus: %+n for Thunderblade Hatamoto units"
+            "zh": "冲锋加成：雷刃旗本与鸣神众部队%+n",
+            "en": "Charge bonus: %+n for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 500,
           "icon": {
@@ -16305,12 +16307,12 @@
           "scope": "general_to_force_own",
           "value": 8.0,
           "text": {
-            "zh": "特殊保护：雷刃旗本部队+8%\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Ward save: +8% for Thunderblade Hatamoto units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "特殊保护：雷刃旗本与鸣神众部队+8%\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Ward save: +8% for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "特殊保护：雷刃旗本部队%+n%",
-            "en": "Ward save: %+n% for Thunderblade Hatamoto units"
+            "zh": "特殊保护：雷刃旗本与鸣神众部队%+n%",
+            "en": "Ward save: %+n% for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 500,
           "icon": {
@@ -16328,12 +16330,12 @@
           "scope": "general_to_force_own",
           "value": 20.0,
           "text": {
-            "zh": "移动速度：雷刃旗本部队+20%\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Speed: +20% for Thunderblade Hatamoto units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "移动速度：雷刃旗本与鸣神众部队+20%\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Speed: +20% for Thunderblade Hatamoto and Narukami Retinue units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "移动速度：雷刃旗本部队%+n%",
-            "en": "Speed: %+n% for Thunderblade Hatamoto units"
+            "zh": "移动速度：雷刃旗本与鸣神众部队%+n%",
+            "en": "Speed: %+n% for Thunderblade Hatamoto and Narukami Retinue units"
           },
           "priority": 500,
           "icon": {

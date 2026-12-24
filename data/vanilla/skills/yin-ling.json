@@ -5,7 +5,7 @@
   "set_key": "cth_npex_skill_node_set_yin_ling",
   "agent_type": "general",
   "agent_subtype": "cth_npex_yin_ling",
-  "node_count": 69,
+  "node_count": 70,
   "vanilla_skill_count": 51,
   "nodes": [
     {
@@ -1121,6 +1121,17 @@
       "points_on_creation": "0",
       "required_num_parents": "0",
       "visible_in_ui": false,
+      "parents": []
+    },
+    {
+      "node": "cth_npex_skill_node_dump",
+      "node_source": "npex",
+      "skill": "cth_npex_skill_dump",
+      "tier": 31,
+      "indent": 0,
+      "points_on_creation": "0",
+      "required_num_parents": "0",
+      "visible_in_ui": true,
       "parents": []
     }
   ]

@@ -131,20 +131,20 @@
                   "en": "Hit points: +10%"
                 },
                 {
-                  "zh": "武器威力：雷刃旗本部队+15%（英雄所在军队）",
-                  "en": "Weapon strength: +15% for Thunderblade Hatamoto units (Hero's army)"
+                  "zh": "武器威力：雷刃旗本与鸣神众部队+15%（英雄所在军队）",
+                  "en": "Weapon strength: +15% for Thunderblade Hatamoto and Narukami Retinue units (Hero's army)"
                 },
                 {
-                  "zh": "冲锋加成：雷刃旗本部队+10（英雄所在军队）",
-                  "en": "Charge bonus: +10 for Thunderblade Hatamoto units (Hero's army)"
+                  "zh": "冲锋加成：雷刃旗本与鸣神众部队+10（英雄所在军队）",
+                  "en": "Charge bonus: +10 for Thunderblade Hatamoto and Narukami Retinue units (Hero's army)"
                 },
                 {
-                  "zh": "特殊保护：雷刃旗本部队+8%（英雄所在军队）",
-                  "en": "Ward save: +8% for Thunderblade Hatamoto units (Hero's army)"
+                  "zh": "特殊保护：雷刃旗本与鸣神众部队+8%（英雄所在军队）",
+                  "en": "Ward save: +8% for Thunderblade Hatamoto and Narukami Retinue units (Hero's army)"
                 },
                 {
-                  "zh": "移动速度：雷刃旗本部队+20%（英雄所在军队）",
-                  "en": "Speed: +20% for Thunderblade Hatamoto units (Hero's army)"
+                  "zh": "移动速度：雷刃旗本与鸣神众部队+20%（英雄所在军队）",
+                  "en": "Speed: +20% for Thunderblade Hatamoto and Narukami Retinue units (Hero's army)"
                 }
               ]
             }

@@ -7,6 +7,7 @@ tags: [nrs-compat]
 
 You only need this mod if you are also subscribed to **[Nippon, Land of the Rising Sun](https://steamcommunity.com/sharedfiles/filedetails/?id=3770643554)**.
 
+- 2026-12-24 Synced with Nippon Expedition 1.6.1: base faction potential of the AI-controlled Jade Sea Fleet 210 → 270.
 - 2026-12-13 Updated for Nippon Expedition 1.5.0: factions in swapped slots can also use the Star and Moon Compass and the help panel pages.
 - 2026-11-22 Other Cathay factions permanently unlock the corresponding Nippon recruitment buildings when they, a military ally, or one of their vassals holds the required settlement.
 - 2026-10-21 Fixed the real-time character model covering Shen Changfeng's animated clip on the lord-selection screen.

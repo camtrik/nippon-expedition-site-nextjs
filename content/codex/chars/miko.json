@@ -126,8 +126,8 @@
     {
       "k": { "zh": "神隐", "en": "Spirited Away" },
       "v": {
-        "zh": "半径 35 米的结界内，每个敌方单位每秒消失一名兵模，持续 8 秒；魔风 17、冷却 54 秒。增幅：持续 16 秒，魔风 26",
-        "en": "Inside a 35 m barrier, each enemy unit loses one model every second for 8 seconds; cost 17, cooldown 54 seconds. Overcast: 16 seconds, cost 26"
+        "zh": "5 秒前摇结束时，锁定目标点 35 米内的敌军。每支被锁定的部队每秒有一名兵模受伤，持续 8 秒。离开范围仍会受伤，随后进入的敌军不受影响。消耗魔风 17，冷却 54 秒。增幅后持续 16 秒，消耗魔风 26",
+        "en": "After a 5-second cast, the spell locks onto enemy units within 35 m of the target point. One model in each affected unit takes damage every second for 8 seconds, even if the unit leaves the area. Units that enter later are unaffected. Costs 17 Winds of Magic and has a 54-second cooldown. Overcasting extends the duration to 16 seconds and costs 26 Winds of Magic"
       },
       "form": { "zh": "法术 · 高级", "en": "Spell · greater" }
     }

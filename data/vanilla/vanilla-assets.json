@@ -3020,6 +3020,7 @@
         "skills/samurai-taisho.json",
         "skills/sayo-lord.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json",
         "skills/shen-changfeng.json",
@@ -11451,12 +11452,12 @@
           "scope": "general_to_force_own",
           "value": 10.0,
           "text": {
-            "zh": "冲锋加成：麒麟与麒麟母衣众部队+10\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Charge bonus: +10 for Kirin and Kirin Horoshu units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "冲锋加成：麒麟与天阳麟卫部队+10\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Charge bonus: +10 for Kirin and Tenyo Kirin Guard units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "冲锋加成：麒麟与麒麟母衣众部队%+n",
-            "en": "Charge bonus: %+n for Kirin and Kirin Horoshu units"
+            "zh": "冲锋加成：麒麟与天阳麟卫部队%+n",
+            "en": "Charge bonus: %+n for Kirin and Tenyo Kirin Guard units"
           },
           "priority": 500,
           "icon": {
@@ -11474,12 +11475,12 @@
           "scope": "general_to_force_own",
           "value": 6.0,
           "text": {
-            "zh": "近战攻击：麒麟与麒麟母衣众部队+6\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Melee attack: +6 for Kirin and Kirin Horoshu units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "近战攻击：麒麟与天阳麟卫部队+6\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Melee attack: +6 for Kirin and Tenyo Kirin Guard units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "近战攻击：麒麟与麒麟母衣众部队%+n",
-            "en": "Melee attack: %+n for Kirin and Kirin Horoshu units"
+            "zh": "近战攻击：麒麟与天阳麟卫部队%+n",
+            "en": "Melee attack: %+n for Kirin and Tenyo Kirin Guard units"
           },
           "priority": 500,
           "icon": {
@@ -11497,12 +11498,12 @@
           "scope": "general_to_force_own",
           "value": 4.0,
           "text": {
-            "zh": "近战防御：麒麟与麒麟母衣众部队+4\\n（[[img:icon_general]][[/img]]领主军队）",
-            "en": "Melee defence: +4 for Kirin and Kirin Horoshu units\\n([[img:icon_general]][[/img]]Lord's army)"
+            "zh": "近战防御：麒麟与天阳麟卫部队+4\\n（[[img:icon_general]][[/img]]领主军队）",
+            "en": "Melee defence: +4 for Kirin and Tenyo Kirin Guard units\\n([[img:icon_general]][[/img]]Lord's army)"
           },
           "template": {
-            "zh": "近战防御：麒麟与麒麟母衣众部队%+n",
-            "en": "Melee defence: %+n for Kirin and Kirin Horoshu units"
+            "zh": "近战防御：麒麟与天阳麟卫部队%+n",
+            "en": "Melee defence: %+n for Kirin and Tenyo Kirin Guard units"
           },
           "priority": 500,
           "icon": {
@@ -13193,6 +13194,199 @@
         "cth_npex_skill_sayo_ability_shishen_kirin"
       ]
     },
+    "cth_npex_skill_serena_actions_dummy": {
+      "kind": "character_skill",
+      "source": "npex",
+      "pack": null,
+      "name": null,
+      "desc": null,
+      "icon": {
+        "source": "vanilla",
+        "file": "icons/campaign ui/skills/battle_attack.png",
+        "size": "72x72",
+        "origin": "ui/campaign ui/skills",
+        "from": "game ui pack"
+      },
+      "unlocked_at_rank": "0",
+      "level_ranks": null,
+      "referenced_by": [
+        "skills/serena-jade-sea-fleet.json"
+      ],
+      "desc_missing_reason": "loc 里没有该 key",
+      "effects": [
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_enable_engineer_assist_army_enhance_mobility",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "template": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "priority": 0,
+          "icon": null
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_enable_engineer_hinder_agent_wound",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "template": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "priority": 0,
+          "icon": null
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_enable_engineer_hinder_army_block_army",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "template": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "priority": 0,
+          "icon": null
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_enable_engineer_hinder_settlement_damage_walls",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "template": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "priority": 0,
+          "icon": null
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_enable_engineer_hinder_settlement_scout_settlement",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "[HIDDEN]",
+            "en": null
+          },
+          "template": {
+            "zh": "[HIDDEN]",
+            "en": null
+          },
+          "priority": 0,
+          "icon": null
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_enable_engineer_passive_boost_income",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "template": {
+            "zh": "[hidden]",
+            "en": null
+          },
+          "priority": 0,
+          "icon": null
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_passive_boost_income_effect_negative",
+          "effect_source": "vanilla",
+          "scope": "character_to_region_enemy_provincewide",
+          "value": -5.0,
+          "text": {
+            "zh": "所有建筑收入产值：-5%\\n（所在行省）",
+            "en": "Income from all buildings: -5%\\n(local province)"
+          },
+          "template": {
+            "zh": "所有建筑收入产值：%+n%",
+            "en": "Income from all buildings: %+n%"
+          },
+          "priority": 0,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/income.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_agent_action_passive_boost_income_effect_positive",
+          "effect_source": "vanilla",
+          "scope": "character_to_region_own_provincewide",
+          "value": 5.0,
+          "text": {
+            "zh": "所有建筑收入产值：+5%\\n（所在行省）",
+            "en": "Income from all buildings: +5%\\n(local province)"
+          },
+          "template": {
+            "zh": "所有建筑收入产值：%+n%",
+            "en": "Income from all buildings: %+n%"
+          },
+          "priority": 0,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/income.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        },
+        {
+          "level": 1,
+          "effect": "wh2_main_effect_grant_immortality_hero",
+          "effect_source": "vanilla",
+          "scope": "character_to_character_own",
+          "value": 1.0,
+          "text": {
+            "zh": "这名[[img:icon_hero]][[/img]]英雄会因行动原因而受伤，但不会因此而被击杀",
+            "en": "When normally killed in action, this [[img:icon_hero]][[/img]]Hero will be wounded instead"
+          },
+          "template": {
+            "zh": "这名[[img:icon_hero]][[/img]]英雄会因行动原因而受伤，但不会因此而被击杀",
+            "en": "When normally killed in action, this [[img:icon_hero]][[/img]]Hero will be wounded instead"
+          },
+          "priority": 1,
+          "icon": {
+            "source": "vanilla",
+            "file": "icons/campaign ui/effect_bundles/wound_time.png",
+            "size": "24x24",
+            "origin": "ui/campaign ui/effect_bundles",
+            "from": "game ui pack"
+          }
+        }
+      ]
+    },
     "cth_npex_skill_serena_mount_armored_ithilmar_steed": {
       "kind": "character_skill",
       "source": "npex",
@@ -13217,6 +13411,7 @@
         "1": 6
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13246,6 +13441,7 @@
         "1": 13
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13275,6 +13471,7 @@
         "1": 21
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13300,6 +13497,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -13490,6 +13688,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13564,6 +13763,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -13709,6 +13909,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13784,6 +13985,7 @@
         "1": 7
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13881,6 +14083,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -13955,6 +14158,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -17904,12 +18108,12 @@
       "pack": null,
       "ability_type": "passive",
       "name": {
-        "zh": "母衣",
-        "en": "Horo"
+        "zh": "天阳威仪",
+        "en": "Majesty of Tenyo"
       },
       "desc": {
-        "zh": "背上鼓风张开的母衣是主将旗号的象征，只要它在硝烟中猎猎作响，身旁的友军便不会轻易退却。",
-        "en": "Billowing on the wind, the horo stands as an emblem of the commander's banner; so long as it snaps above the smoke, nearby allies will not easily give ground."
+        "zh": "天阳麟卫所至之处雷霆相随，只要他们仍在阵前驰骋，身旁的友军便不会轻易退却。",
+        "en": "Thunder follows wherever the Tenyo Kirin Guard ride; so long as they charge at the fore, nearby allies will not easily give ground."
       },
       "icon": {
         "source": "npex",
@@ -21656,6 +21860,7 @@
         "3": 9
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -22073,6 +22278,7 @@
       "referenced_by": [
         "skills/miko.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json",
         "skills/tachibana-naotora.json",
         "skills/ye-qingshuang.json"
@@ -22283,6 +22489,7 @@
         "3": 9
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -22597,6 +22804,7 @@
       "referenced_by": [
         "skills/miko.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -22700,6 +22908,7 @@
         "3": 9
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json"
       ],
       "effects": [
@@ -23602,6 +23811,7 @@
         "skills/ibuki.json",
         "skills/miko.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json",
         "skills/tachibana-naotora.json",
         "skills/ye-qingshuang.json"
@@ -23880,6 +24090,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -24160,6 +24371,7 @@
         "1": 3
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -24213,6 +24425,7 @@
         "1": 7
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -24266,6 +24479,7 @@
         "1": 7
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -24317,6 +24531,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -25972,6 +26187,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26166,6 +26382,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26222,6 +26439,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26439,6 +26657,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26651,6 +26870,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26706,6 +26926,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26806,6 +27027,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26906,6 +27128,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -26987,6 +27210,7 @@
         "1": 11
       },
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -27052,6 +27276,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],
@@ -29212,6 +29437,7 @@
         "skills/ibuki.json",
         "skills/miko.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena.json",
         "skills/tachibana-naotora.json",
         "skills/ye-qingshuang.json"
@@ -37246,6 +37472,7 @@
         "skills/miko.json",
         "skills/sayo-lord.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json",
         "skills/shen-changfeng.json",
@@ -37307,6 +37534,7 @@
         "skills/miko.json",
         "skills/sayo-lord.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json",
         "skills/shen-changfeng.json",
@@ -37364,6 +37592,7 @@
         "skills/miko.json",
         "skills/sayo-lord.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json",
         "skills/shen-changfeng.json",
@@ -37421,6 +37650,7 @@
         "skills/miko.json",
         "skills/sayo-lord.json",
         "skills/sayo.json",
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json",
         "skills/shen-changfeng.json",
@@ -37478,6 +37708,7 @@
       "unlocked_at_rank": "0",
       "level_ranks": null,
       "referenced_by": [
+        "skills/serena-jade-sea-fleet.json",
         "skills/serena-lord.json",
         "skills/serena.json"
       ],

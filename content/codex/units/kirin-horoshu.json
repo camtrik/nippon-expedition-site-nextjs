@@ -197,8 +197,8 @@
         "en": "Imperial Guard"
       },
       "desc": {
-        "zh": "骑乘麒麟的传令亲卫",
-        "en": "Messenger guards riding kirin"
+        "zh": "获麒麟认可的尼朋精锐武者，背负雷神连鼓或三联战旗",
+        "en": "Elite Nippon warriors chosen by the kirin, bearing thunder drums or three battle banners"
       }
     },
     {
@@ -244,8 +244,8 @@
   ],
   "effects": {
     "cth_npex_unit_passive_kirin_horo": {
-      "zh": "光环：35 米内其他友军领导力 +6、近战防御 +4，同名效果不叠加，不影响本队",
-      "en": "Aura: other friendly units within 35 m gain leadership +6 and melee defence +4. The effect does not stack and does not apply to the Horoshu themselves"
+      "zh": "35 米内的其他友军获得领导力 +6、近战防御 +4。同名光环不叠加，对本队无效",
+      "en": "Other friendly units within 35 m gain +6 leadership and +4 melee defence. The aura does not stack or affect the unit that grants it"
     },
     "cth_npex_unit_passive_bushido": {
       "zh": "士气动摇时自动激活，每场一次：基础／破甲武器杀伤 +10%、近战攻击 +5、永不败逃，持续 25 秒",

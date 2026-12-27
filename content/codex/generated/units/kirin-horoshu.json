@@ -2,17 +2,17 @@
   "_comment": "生成物，别手改。scripts/export-codex.ts 从 data/vanilla/units、unit-texts.json 与 vanilla-assets.json 生成。",
   "unit": "cth_npex_jinjun_kirin_horoshu_0",
   "name": {
-    "zh": "麒麟母衣众",
-    "en": "Kirin Horoshu"
+    "zh": "天阳麟卫",
+    "en": "Tenyo Kirin Guard"
   },
   "desc": {
-    "zh": "背负母衣、驾驭麒麟的精锐武者。他们跨乘神兽疾驰破阵，独角与枪刃间奔涌着惊雷。",
-    "en": "Elite warriors bearing horo cloaks and riding kirin into battle. Astride these divine beasts they charge through enemy lines as thunder surges between horn and spear."
+    "zh": "驾驭麒麟的尼朋精锐武者。他们跨乘神兽疾驰破阵，独角与枪刃间奔涌着惊雷。",
+    "en": "Elite Nippon warriors riding kirin into battle. Astride these divine beasts they charge through enemy lines as thunder surges between horn and spear."
   },
   "story": [
     {
-      "zh": "母衣众历来由大名麾下功勋最著的精锐武士充任，司传令护驾之职；其背负的母衣随疾驰鼓风张开，是主将旗号的象征。而麒麟性情孤高，向来唯正气之师肯相随；及至神兽宫深处的御麟殿落成，方有历代母衣众中最具勇略者得神兽认可，得以与其相随。他们身披黑漆金铠，手执十字长枪与佩刀，与座下神兽心意相通。每当绣有金日纹样的母衣在硝烟中猎猎鼓荡，武者与麒麟便已携着轰鸣的天雷纵横于敌阵深处。",
-      "en": "The Horoshu have always been chosen from among a daimyo's most decorated samurai to serve as messengers and bodyguards; billowing with the wind as they ride, the horo on their backs stands as an emblem of their lord's banner. Proud and aloof, kirin consent to accompany only righteous hosts, and it was not until the Kirin Riders' Hall was raised deep within the Divine Beast Sanctum that the boldest and shrewdest among the Horoshu earned the divine beasts' acceptance and rode alongside them. Clad in black-lacquered gold armour and armed with cross-bladed spears and swords, they move in complete accord with their mounts. Whenever those horo embroidered with golden suns snap and billow through the gunsmoke, rider and kirin are already tearing deep into the enemy's midst amid rolling thunder."
+      "zh": "麒麟性情孤高，向来唯正气之师肯相随。及至神兽宫深处的御麟殿落成，唯有尼朋大名麾下功勋最著、气节端方的精锐武者，方有机会得神兽认可，获赐「天阳麟卫」之号。他们身披黑漆金铠，手执十字长枪与佩刀，与座下麒麟心意相通。每逢决战之时，这支神兽骑兵便携着轰鸣的天雷纵横于敌阵深处，以凛然天威击碎一切来犯之敌。",
+      "en": "Proud and aloof, kirin consent to accompany only righteous hosts. When the Kirin Riders' Hall was raised deep within the Divine Beast Sanctum, only the most decorated and upright warriors in a daimyo's service earned the divine beasts' acceptance and were granted the title of Tenyo Kirin Guard. Clad in black-lacquered gold armour and armed with cross-bladed spears and swords, they move in complete accord with their mounts. In the decisive hour of battle, these divine-beast riders tear deep into the enemy's midst amid rolling thunder, shattering all who stand before them with heaven's wrath."
     }
   ],
   "abilities": [
@@ -33,12 +33,12 @@
       "key": "cth_npex_unit_passive_kirin_horo",
       "source": "npex",
       "name": {
-        "zh": "母衣",
-        "en": "Horo"
+        "zh": "天阳威仪",
+        "en": "Majesty of Tenyo"
       },
       "desc": {
-        "zh": "背上鼓风张开的母衣是主将旗号的象征，只要它在硝烟中猎猎作响，身旁的友军便不会轻易退却。",
-        "en": "Billowing on the wind, the horo stands as an emblem of the commander's banner; so long as it snaps above the smoke, nearby allies will not easily give ground."
+        "zh": "天阳麟卫所至之处雷霆相随，只要他们仍在阵前驰骋，身旁的友军便不会轻易退却。",
+        "en": "Thunder follows wherever the Tenyo Kirin Guard ride; so long as they charge at the fore, nearby allies will not easily give ground."
       },
       "icon": "cth_npex_unit_passive_kirin_horo.png"
     },

@@ -41,7 +41,7 @@
       { "k": { "zh": "冲锋加成", "en": "Charge bonus" }, "v": ["55", "90"] },
       { "k": { "zh": "生命值", "en": "Health" }, "v": ["4956", "5356"] },
       { "k": { "zh": "领导力", "en": "Leadership" }, "v": ["80", "80"] },
-      { "k": { "zh": "速度", "en": "Speed" }, "v": ["58", "95"] }
+      { "k": { "zh": "速度", "en": "Speed" }, "v": ["58", "92"] }
     ],
     "note": { "zh": "全形态魔法攻击；物理抗性 20%。", "en": "Magical attacks in both forms; 20% physical resistance." }
   },
@@ -58,8 +58,8 @@
     {
       "k": { "zh": "黑云（角色等级 8 自动获得）", "en": "Kurokumo (gained automatically at rank 8)" },
       "v": {
-        "zh": "护甲 +15、生命值 +400、冲锋 55→90、速度 58→95；立花家最出众的战马，漆黑的毛色据说与当年雷神的坐骑如出一辙",
-        "en": "Armour +15, health +400, charge 55 → 90, speed 58 → 95. The finest warhorse of the Tachibana stables, whose jet-black coat is said to match the steed the Thunder God once rode"
+        "zh": "护甲 +15、生命值 +400、冲锋 55→90、速度 58→92。立花家最出众的战马，漆黑的毛色据说与当年雷神的坐骑如出一辙",
+        "en": "Armour +15, health +400, charge 55 → 90, speed 58 → 92. The finest warhorse of the Tachibana stables, whose jet-black coat is said to match the steed the Thunder God once rode"
       }
     }
   ],

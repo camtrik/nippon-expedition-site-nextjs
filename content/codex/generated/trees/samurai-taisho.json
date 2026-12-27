@@ -143,16 +143,16 @@
               "level": 1,
               "lines": [
                 {
-                  "zh": "冲锋加成：麒麟与麒麟母衣众部队+10（领主军队）",
-                  "en": "Charge bonus: +10 for Kirin and Kirin Horoshu units (Lord's army)"
+                  "zh": "冲锋加成：麒麟与天阳麟卫部队+10（领主军队）",
+                  "en": "Charge bonus: +10 for Kirin and Tenyo Kirin Guard units (Lord's army)"
                 },
                 {
-                  "zh": "近战攻击：麒麟与麒麟母衣众部队+6（领主军队）",
-                  "en": "Melee attack: +6 for Kirin and Kirin Horoshu units (Lord's army)"
+                  "zh": "近战攻击：麒麟与天阳麟卫部队+6（领主军队）",
+                  "en": "Melee attack: +6 for Kirin and Tenyo Kirin Guard units (Lord's army)"
                 },
                 {
-                  "zh": "近战防御：麒麟与麒麟母衣众部队+4（领主军队）",
-                  "en": "Melee defence: +4 for Kirin and Kirin Horoshu units (Lord's army)"
+                  "zh": "近战防御：麒麟与天阳麟卫部队+4（领主军队）",
+                  "en": "Melee defence: +4 for Kirin and Tenyo Kirin Guard units (Lord's army)"
                 }
               ]
             }
